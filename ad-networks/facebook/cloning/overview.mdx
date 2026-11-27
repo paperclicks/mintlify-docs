@@ -22,7 +22,7 @@ When you need to move your campaigns to a different ad account — whether you'r
 
 **Test variations without rebuilding**
 
-Clone a set of ads into a different ad set to test a new destination URL, a different Facebook Page, or a different pixel — without recreating the ad creative. All identity and tracking settings can be overridden at clone time.
+Clone a set of ads into a different ad set to test a new destination URL, new ad copy, a different call to action, a different Facebook Page, or a different pixel — without recreating the ad creative. The website, ad text, identity, and tracking settings can all be overridden at clone time.
 
 ---
 
@@ -102,11 +102,32 @@ Whether the cloned campaigns start as **Active** (go live immediately) or **Paus
   <img src="/images/facebook/cloning/campaign-cloning-identity-tracking.png" alt="Identity and Tracking settings expanded — Facebook Page, Instagram account, tracking pixel" />
 </Frame>
 
-**Overwrite Website & Display URL** — replace the destination URL on every ad in the cloned campaigns. Enter a new URL and optionally a separate display link. Leave this off to keep each ad's original URL.
+**Overwrite Website & Display URL** — replace the destination URL on every ad in the cloned campaigns. Enter a new **Website URL**, click **Build a URL parameter** to add URL parameters with the URL parameter builder, and optionally enter a **Display Link**. The display link is applied to every cloned ad, even ads that didn't have one before. Leave this off to keep each ad's original URL.
 
 **Identity** — override the **Facebook Page** and **Instagram account** used for all cloned ads. This is essential when cloning to a new ad account after a restriction, where the original page may also be restricted.
 
 **Tracking** — override the **tracking pixel** for all cloned ads.
+
+**Ad text** — change the copy of every cloned ad. Turn on the switch, then fill in any of these fields:
+
+| Field | What it changes |
+| --- | --- |
+| **Headline** | The ad's headline |
+| **Description** | The ad's description |
+| **Primary text** | The ad's primary text |
+| **Call to action** | The ad's call-to-action button. Leave it on **Keep original** to keep each ad's own button. |
+
+Any field you leave empty keeps the original ad's value. A value you type replaces every variation of that field in the ad, including dynamic creative ads. Carousel cards keep their own headlines and descriptions.
+
+<Note>
+Dynamic ads need at least two variations. If your text would leave a dynamic ad with only one variation, TheOptimizer replaces the first variation and keeps the rest.
+</Note>
+
+<Tip>
+Links live in **Overwrite Website & Display URL**, not in **Ad text**. Use the two together to change both the copy and the destination of the cloned ads. Cloned ads reuse the original images and videos, so nothing is re-uploaded.
+</Tip>
+
+{/* TODO: screenshot — Clone modal, Ad Settings expanded with Overwrite Website & Display URL and Ad text turned on */}
 
 ---
 
@@ -126,7 +147,9 @@ Ad set cloning includes the same name customisation as campaigns. Additional fie
 | **Destination Campaign** | The campaign within that account to place the cloned ad set |
 | **Number of Copies** | How many copies to create for each selected ad set |
 | **Ad Set Settings** | Override the Promoted Object (Pixel, Optimized Event) |
-| **Ad Settings** | Override Identity (Facebook Page, Instagram account) and Tracking (pixel) |
+| **Ad Settings** | Override the website (**Overwrite Website & Display URL**), Identity (Facebook Page, Instagram account), Tracking (pixel), and **Ad text** for every ad in the cloned ad sets |
+
+The **Ad Settings** options work the same way as on the [campaign clone](#ad-settings).
 
 Ad sets can be cloned across campaigns and across ad accounts. You can select ad sets from multiple campaigns at once and clone them all to a single destination campaign in one operation.
 
@@ -148,6 +171,8 @@ Ad cloning requires selecting three destinations: the account, the campaign with
 | **Destination Campaign** | The campaign to place the cloned ad in |
 | **Destination Ad Set** | The ad set within that campaign |
 | **Number of Copies** | How many copies to create for each selected ad |
-| **Ad Settings** | Override Identity (Facebook Page, Instagram account) and Tracking (pixel) |
+| **Ad Settings** | Override the website (**Overwrite Website & Display URL**), Identity (Facebook Page, Instagram account), Tracking (pixel), and **Ad text** of the cloned ads |
+
+The **Ad Settings** options work the same way as on the [campaign clone](#ad-settings).
 
 This is the most granular cloning operation. A common use is filtering ads in the Campaign Manager by performance, selecting winners, and cloning them all directly into a destination ad set inside your scaling campaign.

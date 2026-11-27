@@ -58,11 +58,21 @@ Other helpers vary by network, for example:
 
 ## How to Access Campaign Creator
 
-**Campaign Creator** is accessible from the **left-hand navigation menu**. Go to **Campaigns → Create** to open the **Campaign Launcher**, which shows a card for each ad network you can launch campaigns on.
+**Campaign Creator** is accessible from the **left-hand navigation menu**. Go to **Campaigns → Create** to open the **Bulk Launcher**, which shows a card for every ad network the Campaign Creator supports.
 
 <Frame>
-  ![The Campaign Launcher](/images/campaign-launcher.png)
+  ![The Bulk Launcher](/images/campaign-launcher.png)
 </Frame>
+
+{/* TODO: screenshot — new Bulk Launcher layout: network cards on top, Recent uploads list below (replace /images/campaign-launcher.png) */}
+
+Each card shows where that network stands:
+
+- Ready to launch — a highlighted card with no note under the name. Click it to open the creator.
+- **Accounts off** — the network is connected, but every ad account on it is switched off. Click the card to open **Integrations** and switch an ad account on.
+- **Connect** — the network isn't connected yet. Click the card to open **Integrations** and connect it.
+
+Networks whose creator is still in beta show **Beta** under their name. On a phone, tap **Launch campaigns** and pick the network from the list.
 
 Click a card and the creator opens in a **side sheet** over the page. The sheet holds the whole flow — the campaign / ad set / ad tree on the left, the settings in the middle, **My Space** and **Variation Preview** on the right, and the three steps (**Create Campaign**, **Review Variations**, **Add Automation & Publish**) along the bottom. Click **Quick Tour** at the top for a guided walkthrough, and the **×** to close the sheet.
 
@@ -70,9 +80,9 @@ Click a card and the creator opens in a **side sheet** over the page. The sheet 
   ![The Facebook campaign creator in its side sheet](/images/campaign-creator-sheet.png)
 </Frame>
 
-If you have a connected ad network the launcher doesn't build for yet, a **Want to launch … campaigns?** link appears next to the cards so you can tell us you'd like it.
+If you have a connected ad network the launcher doesn't build for yet, a dashed **Request a launcher** card appears after the network cards so you can tell us you'd like it.
 
-Once you've launched campaigns, the same page lists your launches and their statuses — the **Campaign Creation Queue** described below.
+Once you've launched campaigns, the **Recent uploads** list below the cards shows your latest uploads. Each row shows the campaign name, its ad account, a status badge, and when you submitted it, in your device's time zone. Click a row to see its details, or click **See all** to open the full **Campaign Creation Queue** described below.
 
 ---
 
@@ -139,7 +149,7 @@ The workflow is the same across all native ad networks:
 
 Every campaign created through TheOptimizer — whether through the interactive interface or via Excel — is processed asynchronously through the **Campaign Creation Queue**. Campaigns are not launched instantly; they are queued and submitted to the traffic source in order.
 
-Access the Queue from the **Campaign Creator** main page by clicking **See full list** at the bottom. This opens a panel showing the full list of jobs with the following details:
+Access the Queue from the **Bulk Launcher** by clicking **See all** next to **Recent uploads**. This opens a panel showing the full list of jobs with the following details:
 
 | Column | What it shows |
 |---|---|

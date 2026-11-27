@@ -13,7 +13,9 @@ Presets are different from [templates](/ad-networks/facebook/campaign-uploader/t
 
 Presets belong to your workspace. You find them in the creator's **My Space** panel, on the **Presets** tab.
 
-{/* TODO: screenshot — My Space → Presets tab in the Facebook Campaign Creator, showing a few preset cards with their level badges and the Search presets / Manage / New preset bar */}
+<Frame>
+  <img src="/images/fb-presets-my-space.png" alt="The Presets tab in My Space, with Search presets, Manage and New preset above a list of preset cards showing their level badges and Apply preset" />
+</Frame>
 
 ---
 
@@ -63,7 +65,9 @@ You can't change the level after you create the preset.
   </Step>
 </Steps>
 
-{/* TODO: screenshot — the preset editor: name and description at the top, the "Where this preset applies" card (Ad accounts, Ad account, Level), then the Campaign / Ad set / Ad settings tabs with setting cards */}
+<Frame>
+  <img src="/images/fb-presets-editor.png" alt="The preset editor: preset name, Where this preset applies with Ad accounts and Level set to All levels, and the Campaign, Ad set and Ad settings tabs above the setting cards" />
+</Frame>
 
 <Tip>
   To start from settings you already run, click **Copy from campaign**, **Copy from ad set**, or **Copy from ad** at the top of a settings tab. Pick an existing campaign, ad set, or ad from any of your Facebook ad accounts, and the tab fills with its settings.
@@ -83,10 +87,14 @@ You can also save a preset while you build a campaign. Edit any setting on a ste
 
 When you create a new Facebook campaign, the **Create on Facebook** dialog asks what to create. Choose **Create new campaign**, then:
 
-- **Start from scratch** — pick the campaign type and set everything in the creator.
+- **Start from scratch** — set everything in the creator, starting with the campaign type.
 - **Start from a preset** — pick one of your **All levels** presets for all ad accounts. Use **Search presets** to find it. The creator fills the campaign, ad set, and ad as soon as you pick an ad account.
 
-{/* TODO: screenshot — Create on Facebook dialog with "Start from a preset" selected and the list of presets below it */}
+If you haven't saved a preset yet, **Start from a preset** offers **Create a preset** instead. It opens the preset editor on top of the dialog, and the preset you save comes back already selected.
+
+<Frame>
+  <img src="/images/fb-presets-create-dialog.png" alt="The Create on Facebook dialog with Create new campaign and Start from a preset selected, and the presets listed below" />
+</Frame>
 
 New campaigns also fill on their own when you pick an ad account in **Select Ad Account**: the creator uses the ad account's own **All levels** preset. If the account has several, it uses the one marked **Auto-fill**.
 
@@ -120,7 +128,9 @@ Settings a preset filled are marked with a star on their step card. Hover the st
 
 If you change a setting a preset filled, or set something the preset left empty, an **Update preset** button appears on the card. Click it to review what will be saved, then click **Update** to save your changes back into the preset. Drafts the preset already filled keep their settings. Only the preset's owner sees **Update preset**.
 
-{/* TODO: screenshot — a creator level with the "Filled from the preset …" banner, a step card with preset stars, and the Update preset button */}
+<Frame>
+  <img src="/images/fb-presets-filled-banner.png" alt="The Filled from the preset banner at the top of the campaign level, the same note under the ad account, and a step card with its preset star and an Update preset button" />
+</Frame>
 
 ---
 
@@ -128,13 +138,15 @@ If you change a setting a preset filled, or set something the preset left empty,
 
 You can also fill a level from something you already run. When nothing has filled a level, its banner shows **Load settings from an existing campaign** (or ad set, or ad). If the level already loaded settings, click **Change** in its banner to pick another, or **Remove** to undo it.
 
-The **Load settings** dialog lists your existing campaigns, ad sets, or ads, with the ones that spent most at the top. Search by name or ID, or click **Filters** to narrow the list:
+The **Load settings** dialog lists your existing campaigns, ad sets, or ads, with the ones that spent most at the top. Archived ones aren't listed. Search by name or ID, or click **Filters** to narrow the list. The filters follow the account structure, starting with the ad account:
 
-- **Campaigns** — by objective, ad account, and status.
-- **Ad sets** — by campaign, status, performance goal, bid strategy, and **Charged for**.
-- **Ads** — by campaign, ad set, and status.
+- **Campaigns** — by ad account, objective, and status.
+- **Ad sets** — by ad account, campaign, status, performance goal, bid strategy, and **Charged for**.
+- **Ads** — by ad account, campaign, ad set, and status.
 
-Ad sets and ads load from the campaign's ad account, so pick the ad account first. For an ad set or ad, a **Presets** tab sits beside the list when you have presets for that level, so you can pick a preset instead. Select one and click **Confirm**.
+The list opens already filtered to the campaign you're working in (and, for ads, to the open ad's ad set). For an ad set or ad, a **Presets** tab sits beside the list when you have presets for that level, so you can pick one of that level's presets instead. Click a row to load it.
+
+To add an ad set or ad to a campaign you already run, see [Add an ad set or ad from the Create on Facebook dialog](/ad-networks/facebook/campaign-uploader/existing-campaign#add-an-ad-set-or-ad-from-the-create-on-facebook-dialog).
 
 When you add a new ad set or ad to a campaign you already run, the **Create on Facebook** dialog has the same **Load settings from** option.
 

@@ -1,0 +1,89 @@
+---
+title: "Google Drive"
+description: "Connect Google Drive and import images, videos, and spreadsheets straight into the Media Library, the Campaign Creator, and other file uploads — without downloading them first."
+sidebarTitle: "Google Drive"
+---
+
+Connect Google Drive to import your creatives and files directly from your Drive. Instead of downloading images and videos to your computer and uploading them again, you pick them in Google Drive and TheOptimizer imports them for you.
+
+<Note>
+TheOptimizer only sees the files you pick. It can't browse or open anything else in your Google Drive.
+</Note>
+
+---
+
+## Connect Google Drive
+
+<Steps>
+  <Step title="Open the Google Drive card">
+    From the left-hand menu, go to **Connections → Integrations** and scroll to the **Media** section. Click the **Google Drive** card.
+  </Step>
+  <Step title="Connect your Google account">
+    Click **Connect new account** and sign in with Google. When Google asks for permissions, allow access to the Google Drive files you use with the app.
+  </Step>
+  <Step title="Check the account">
+    You return to **Integrations**, and the Google Drive accounts panel shows a card for the account you connected, with its email and status.
+  </Step>
+</Steps>
+
+{/* TODO: screenshot — Integrations → Media → Google Drive accounts panel with "Connect new account" and one connected account card */}
+
+You can connect more than one Google account. Click **Connect new account** again to add another.
+
+### Manage connected accounts
+
+Each account card offers these actions:
+
+- **Active switch** — while an account is **Active**, its files are available for import. Switch it off to pause it; the card then shows **Paused**.
+- **Reconnect** — signs in to the same Google account again. Use it if the connection stops working.
+- **Disconnect** — the bin icon removes the account. Media you already imported stays in your library, and you can connect the account again at any time.
+
+<Warning>
+If the card says **Drive access wasn't granted**, click **Reconnect**. On Google's permission screen, tick **See, edit, create, and delete only the specific Google Drive files you use with this app**.
+</Warning>
+
+---
+
+## Import files from Google Drive
+
+<Steps>
+  <Step title="Open the Google Drive option">
+    Click **Google Drive** or **Import from Google Drive** wherever you upload files (see [Where you can import from Google Drive](#where-you-can-import-from-google-drive)).
+  </Step>
+  <Step title="Pick the account">
+    Click the card of the Google account you want to browse. To add one, click **Add another account**.
+  </Step>
+  <Step title="Choose files in Google's picker">
+    Google's own file picker opens. Browse **My Drive**, **Shared with me**, or your shared drives and select your files. The picker only shows file formats that the place you're importing into accepts.
+  </Step>
+  <Step title="Review and import">
+    TheOptimizer shows the files you picked, each with a preview, its format, size, and aspect ratio (for example 1:1, 9:16, or 1.91:1). Click a file to see a larger preview. Remove any file you don't want, or click **Choose other files** to pick again. Then click **Import N files**.
+  </Step>
+</Steps>
+
+{/* TODO: screenshot — Google Drive review screen with picked files as square previews, their format, size and aspect ratio, and the Import button */}
+
+If no Google Drive account is connected yet, the dialog offers **Connect Google Drive**. It opens **Integrations** in a new tab, so the campaign you're building stays open. After you connect, click **I've connected it** to load the account.
+
+Google Sheets files are imported as `.xlsx` (or `.csv` where only CSV is accepted). If a file can't be downloaded, TheOptimizer names it so you can pick it again.
+
+---
+
+## Where you can import from Google Drive
+
+| Where | What you can import |
+| --- | --- |
+| **Media Library** — the Media section | Click **Import from Google Drive** next to the upload button. Images and videos go straight into your library. |
+| **Media Library** — upload screen | Click **Import from Google Drive** next to **Add Media from URL**. |
+| **Campaign Creator** — image and video dialogs | Open the **Google Drive** tab. The dialog's button reads **Import N files** and shows **Importing x of N…** while it runs. Imported files land selected in **Uploaded Media**, ready for your ads. |
+| **Bulk Launcher** Excel upload | Import your filled-in `.xlsx` bulk sheet. |
+| **Google Ads** products upload | Import a `.xlsx`, `.csv`, or `.tsv` product file. |
+| **Smart lists** and **Taboola** audiences | Import a `.csv` or `.txt` list. |
+| **Manual stats update** | Import a `.csv` file. |
+| **Playbooks** and AI image reference images | Import PNG, JPEG, or WEBP images. |
+
+Each place accepts the same formats from Google Drive as it does from your computer.
+
+<Tip>
+Keep your creative team's exports in a shared Google Drive folder. Media buyers can then import them straight into the Campaign Creator without passing files around.
+</Tip>
