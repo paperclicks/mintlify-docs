@@ -37,6 +37,10 @@ Available placeholders include Targeting, Placement, Budget, Bid Amount, Bid Str
 
 **Group names** — inserts the name you gave each variation group (e.g., "Budget $25" or "US Audience"). This is one of the most useful placeholders because group names are under your control — meaningful group names produce meaningful campaign names automatically.
 
+<Tip>
+  Group names, campaign and ad set names and targeting values also work as variables in an ad's URL parameters, so your tracker receives the same labels your names use. See [URL parameters and variables](/ad-networks/facebook/campaign-uploader/simple-campaign#url-parameters-and-variables).
+</Tip>
+
 **Nested names** — lets you include the ad set name inside the campaign name, or the ad name inside the ad set name. The system resolves these at generation time, so each campaign's name can include the ad set it contains.
 
 **Cross-level placeholders** — you can reference group names from a different level in a template. For example, when building the **Ad Set naming template**, you can insert the **Ad (Creative) group name** as a placeholder. This means an ad set that contains ads from the "EN" creative group will include "EN" in its name automatically, even though the creative group belongs to a lower level. This is useful for keeping all levels of your campaign structure consistently named when groups span levels.

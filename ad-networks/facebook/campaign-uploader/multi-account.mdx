@@ -25,18 +25,53 @@ If your strategy involves testing the same campaigns across multiple Facebook ad
   ></iframe>
 </div>
 
+## Launch on other ad accounts
+
+The quickest way is the **Also launch on other ad accounts** link on the **Select Ad Account** card. It makes a copy of the campaign for each account you pick and matches each copy to that account.
+
 <Steps>
   <Step title="Build your full campaign structure">
-    Complete your campaign configuration, including any groups, Restructuring settings, and other options.
+    Complete your campaign configuration, including the ad account, any groups, Restructuring settings, and other options.
   </Step>
+  <Step title="Pick the other ad accounts">
+    On the **Select Ad Account** card, click **Also launch on other ad accounts**. In **Launch on another ad account**, search for and tick the accounts you want, then click **Continue**.
+  </Step>
+  <Step title="Match account settings">
+    Facebook Pages, Instagram accounts, pixels, and audiences belong to one ad account. In **Match account settings**, TheOptimizer matches what it can for each copy: an item shared with the other account, one with the same name there, or one from that account's [preset](/ad-networks/facebook/campaign-uploader/presets). Choose the rest for each account. Rows marked **Needs a choice** still need a pick.
+  </Step>
+  <Step title="Create the copies">
+    Click **Create 1 copy** (or **Create N copies**). Each account gets its own campaign, with this campaign's ad sets and ads, right under it in the campaign tree.
+  </Step>
+  <Step title="Review and publish">
+    Open each copy and change anything that should differ for that account. Then click **Publish**. All copies launch together. Each campaign structure goes to its own ad account and shows up separately in the Campaign Creation Queue.
+  </Step>
+</Steps>
+
+{/* TODO: screenshot — the Launch on another ad account dialog on its Match account settings step, with the account list on the right and a page/pixel row marked "Needs a choice" */}
+
+If nothing in the campaign belongs to one ad account yet, the copies are ready as soon as you click **Continue**.
+
+Once copies exist, the link reads **Also on N other accounts · Add more**. Use it to add more accounts later.
+
+<Note>
+  If another account uses a different currency, the match step tells you. You can set that account's budgets in its own currency there, or go ahead with the same amounts.
+</Note>
+
+---
+
+## Duplicate the campaign manually
+
+You can also copy the structure yourself:
+
+<Steps>
   <Step title="Duplicate the top-level campaign">
     In the left panel, click the three-dot menu (⋯) on the top-level campaign and click **Duplicate**. This creates an exact copy of the entire structure — campaign, ad sets, ads, all variation groups, and Restructuring settings.
   </Step>
   <Step title="Change the Ad Account on the duplicated copy">
-    Click the duplicated campaign and change the **Ad Account** to the new account you want to launch in.
+    Click the duplicated campaign and change the **Ad Account** to the new account you want to launch in. The creator removes any Facebook Page, Instagram account, pixel, or audience the new account can't use.
   </Step>
   <Step title="Update account-specific fields if needed">
-    If the new account uses different Facebook Pages, Instagram Accounts, or Pixels, navigate to the ad set and ad levels to update those fields.
+    If the new account uses different Facebook Pages, Instagram Accounts, or Pixels, go to the ad set and ad levels to pick that account's own.
   </Step>
   <Step title="Repeat for additional accounts">
     Repeat the duplication and account-change steps for as many ad accounts as needed.
@@ -49,3 +84,7 @@ If your strategy involves testing the same campaigns across multiple Facebook ad
 <Note>
   If your Facebook Pages, Instagram Accounts, and Pixels are shared across ad accounts, you typically only need to change the ad account selection — everything else carries over automatically.
 </Note>
+
+<Tip>
+  Need an ad account that isn't in the list? Click **Manage ad accounts** at the bottom of the **Select Ad Account** dropdown to open your Facebook ad accounts without leaving the creator. See [Manage ad accounts & profiles](/ad-networks/facebook/integration/manage-accounts).
+</Tip>

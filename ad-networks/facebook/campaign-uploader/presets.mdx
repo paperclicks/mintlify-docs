@@ -1,0 +1,173 @@
+---
+title: "Campaign presets"
+description: "Save the settings you use most — budget, bidding, targeting, placements, naming, ad text — as presets, then fill new Facebook campaigns, ad sets, and ads with them in one click or automatically per ad account."
+sidebarTitle: "Presets"
+---
+
+A **preset** is a saved set of settings for the Facebook Campaign Creator. Use presets for the settings you repeat on every launch: objective, budget and bidding, conversion location, locations and demographics, placements, naming, ad text, call to action, URL parameters, and so on. When you start a new campaign, or open a campaign, ad set, or ad in the creator, you fill it from a preset instead of setting everything again.
+
+Presets are different from [templates](/ad-networks/facebook/campaign-uploader/templates):
+
+- A **template** is a snapshot of a whole build. That includes every group, variation, and Restructuring setting, plus automation assignments. Apply one to rebuild the same structure.
+- A **preset** holds only settings, with no structure, creatives, or groups. It can fill all three levels or just one. It can also fill an ad account's new drafts automatically.
+
+Presets belong to your workspace. You find them in the creator's **My Space** panel, on the **Presets** tab.
+
+{/* TODO: screenshot — My Space → Presets tab in the Facebook Campaign Creator, showing a few preset cards with their level badges and the Search presets / Manage / New preset bar */}
+
+---
+
+## Preset levels and ad accounts
+
+Each preset has a **level** and a set of **ad accounts**. You choose both in the **Where this preset applies** section of the preset editor.
+
+**Level** decides which settings the preset saves:
+
+| Level | What it fills |
+|---|---|
+| **All levels** | The campaign, its ad sets, and its ads |
+| **Campaign** | Only the campaign |
+| **Ad set** | Only an ad set |
+| **Ad** | Only an ad |
+
+You can't change the level after you create the preset.
+
+**Ad accounts** decides who can use the preset:
+
+- **All ad accounts** — every Facebook ad account can use it. Budgets and bids are entered without a currency and apply in each ad account's own currency.
+- **Specific ad account** — only the ad account you pick can use it. This option also lets the preset save that account's own settings: its Facebook Page and Instagram account (**Identity**), its pixel (**Pixel & event**, **Tracking pixel**), and its custom audiences. In a preset for all ad accounts, these cards are disabled.
+
+<Note>
+  An **All levels** preset for a specific ad account is that account's preset. When you pick the ad account on a new campaign, the preset fills the campaign automatically. If an account has several **All levels** presets, the one marked **Auto-fill** is used. See [Start a new campaign from a preset](#start-a-new-campaign-from-a-preset).
+</Note>
+
+---
+
+## Create a preset
+
+<Steps>
+  <Step title="Open the Presets tab">
+    In the Facebook Campaign Creator, open the **My Space** panel on the right and click the **Presets** tab. Then click **New preset**.
+  </Step>
+  <Step title="Name the preset">
+    Type a **Preset name**. Optionally click **Add description** to say what the preset is for, such as "US Sales — CBO, Advantage+ placements".
+  </Step>
+  <Step title="Choose where it applies">
+    In **Where this preset applies**, pick **All ad accounts** or **Specific ad account**, then choose the **Level**. For a specific ad account, choose the **Ad account**. If that account already has an **All levels** preset, tick **Use this preset for the account's new drafts** to make this one fill its new campaigns.
+  </Step>
+  <Step title="Set the settings">
+    The settings are grouped in tabs: **Campaign settings**, **Ad set settings**, and **Ad settings**. A preset for a single level shows only that level's tab. Open a card to set it, for example **Objective**, **Budget**, **Conversion**, **Locations**, **Placements**, **Naming & tags**, **Ad text**, or **URL parameters**. Leave a card empty to keep the creator's own default for it.
+  </Step>
+  <Step title="Save">
+    Click **Create preset**.
+  </Step>
+</Steps>
+
+{/* TODO: screenshot — the preset editor: name and description at the top, the "Where this preset applies" card (Ad accounts, Ad account, Level), then the Campaign / Ad set / Ad settings tabs with setting cards */}
+
+<Tip>
+  To start from settings you already run, click **Copy from campaign**, **Copy from ad set**, or **Copy from ad** at the top of a settings tab. Pick an existing campaign, ad set, or ad from any of your Facebook ad accounts, and the tab fills with its settings.
+</Tip>
+
+Preset text fields work the same way as in the creator. **Ad text** can hold variables such as the ad set's location or the campaign name. **URL parameters** take the same variables in custom parameters. See [URL parameters and variables](/ad-networks/facebook/campaign-uploader/simple-campaign#url-parameters-and-variables).
+
+In an **Ad set** preset, **Conversion location** lists the locations each campaign objective supports, including **On your ad** with its engagement type for [Engagement ad sets](/ad-networks/facebook/campaign-uploader/simple-campaign#engagement-ad-sets). If you apply the preset to an ad set whose campaign objective doesn't offer that location or performance goal, those two settings are skipped and the rest still apply.
+
+### Create a preset from a step card
+
+You can also save a preset while you build a campaign. Edit any setting on a step card in the creator, such as **Budget & Schedule** or **Placements**, on a campaign, ad set, or ad that no preset has filled. A **Create preset** button appears on the card. Click it to open the preset editor at that level, already holding the card's settings. Name it and click **Create preset**.
+
+---
+
+## Start a new campaign from a preset
+
+When you create a new Facebook campaign, the **Create on Facebook** dialog asks what to create. Choose **Create new campaign**, then:
+
+- **Start from scratch** — pick the campaign type and set everything in the creator.
+- **Start from a preset** — pick one of your **All levels** presets for all ad accounts. Use **Search presets** to find it. The creator fills the campaign, ad set, and ad as soon as you pick an ad account.
+
+{/* TODO: screenshot — Create on Facebook dialog with "Start from a preset" selected and the list of presets below it */}
+
+New campaigns also fill on their own when you pick an ad account in **Select Ad Account**: the creator uses the ad account's own **All levels** preset. If the account has several, it uses the one marked **Auto-fill**.
+
+A line under the ad account says which preset filled the draft, such as **Filled from the preset US Sales, for My Ad Account**. Click **Remove** to take it back out.
+
+Some details when a preset fills a draft:
+
+- **Only untouched drafts fill.** Once you edit a new draft, picking another ad account no longer fills it from a preset.
+- **Switching ad accounts cleans up.** If you change the ad account, the creator removes any Page, Instagram account, pixel, or audience the new account can't use, and tells you so. Pick the new account's own in the steps below. An untouched draft then fills from the new account's preset.
+- **Budgets follow the currency.** A preset saved for one currency applies to an account in another currency without its budgets. The creator tells you when this happens.
+- **Skipped settings are flagged.** If a setting can't be applied to the account, for example a pixel the account can't use, the creator tells you how many were skipped so you can set them yourself.
+
+---
+
+## Apply a preset in the creator
+
+Open the **Presets** tab in **My Space** on any level. It lists the presets for the level you have open, plus your **All levels** presets on the campaign level. You see presets for all ad accounts and presets for the draft's ad account. Each card shows the preset's level, the settings it holds, and who it's shared with.
+
+Click **Apply preset** on a card:
+
+- A **Campaign**, **Ad set**, or **Ad** preset fills the campaign, ad set, or ad you have open.
+- An **All levels** preset asks where to apply it. Choose **All levels** to fill the campaign, its ad sets, and its ads, or **Only the current level** to fill just the level you have open. Then click **Apply**.
+
+The card shows **Applied to this draft** once the preset has filled part of it.
+
+### See where a preset applied
+
+A banner at the top of each level shows where that level's settings came from: **Filled from the preset "Name"**, with the number of its settings on this level. Click **Remove** to take the preset out of every level. Each level goes back to the settings it held before.
+
+Settings a preset filled are marked with a star on their step card. Hover the star to see which preset each setting came from.
+
+If you change a setting a preset filled, or set something the preset left empty, an **Update preset** button appears on the card. Click it to review what will be saved, then click **Update** to save your changes back into the preset. Drafts the preset already filled keep their settings. Only the preset's owner sees **Update preset**.
+
+{/* TODO: screenshot — a creator level with the "Filled from the preset …" banner, a step card with preset stars, and the Update preset button */}
+
+---
+
+## Load settings from an existing campaign, ad set, or ad
+
+You can also fill a level from something you already run. When nothing has filled a level, its banner shows **Load settings from an existing campaign** (or ad set, or ad). If the level already loaded settings, click **Change** in its banner to pick another, or **Remove** to undo it.
+
+The **Load settings** dialog lists your existing campaigns, ad sets, or ads, with the ones that spent most at the top. Search by name or ID, or click **Filters** to narrow the list:
+
+- **Campaigns** — by objective, ad account, and status.
+- **Ad sets** — by campaign, status, performance goal, bid strategy, and **Charged for**.
+- **Ads** — by campaign, ad set, and status.
+
+Ad sets and ads load from the campaign's ad account, so pick the ad account first. For an ad set or ad, a **Presets** tab sits beside the list when you have presets for that level, so you can pick a preset instead. Select one and click **Confirm**.
+
+When you add a new ad set or ad to a campaign you already run, the **Create on Facebook** dialog has the same **Load settings from** option.
+
+---
+
+## Manage presets
+
+Click **Manage** on the **Presets** tab, or **See all presets** when the open level has none, to open the **Presets** sheet. It lists every preset in your workspace, for all levels and all ad accounts.
+
+- Use **Search presets** and the level filter (**Any level**, **All levels**, **Campaign**, **Ad set**, **Ad**) to find a preset.
+- Click **New preset** to create one.
+- Click **Edit** on a row to change it, or open the row's menu (**⋯**) to **Edit with Jade**, **Duplicate**, **Share with team…**, or **Delete**.
+
+Deleting a preset removes it for everyone it's shared with. Drafts it already filled keep their settings.
+
+On a preset card in **My Space**, the menu also offers **Use for new drafts**. Use it to make an **All levels** preset the one that auto-fills its ad account's new campaigns.
+
+---
+
+## Share presets with your team
+
+Presets are private to whoever creates them until they're shared. The main user and workspace admins can share their presets:
+
+1. Open the preset's menu and click **Share with team…**.
+2. Tick the team members who should see it, or tick **Everyone on the team**.
+3. Click **Save**.
+
+Team members you share with can apply or duplicate the preset, but only you can change it. To edit a teammate's preset, duplicate it first. To make a preset private again, clear every team member and save.
+
+---
+
+## Build presets with Jade
+
+When you have no presets yet, the **Presets** sheet offers a prompt: **Or describe a preset for Jade to build**. Describe your usual settings in plain English and [Jade](/jade/overview) creates the preset. For example: "Sales campaigns in the US, CBO at 100 a day, Advantage+ placements, ads paused."
+
+You can also ask Jade in the copilot at any time to create a preset or change an existing one. Use **Edit with Jade** from a preset's menu to start the conversation from that preset. Jade only changes presets you own.

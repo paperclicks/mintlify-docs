@@ -101,6 +101,7 @@
                     ]
                   },
                   "ad-networks/facebook/campaign-uploader/naming-templates",
+                  "ad-networks/facebook/campaign-uploader/presets",
                   "ad-networks/facebook/campaign-uploader/templates",
                   "ad-networks/facebook/campaign-uploader/automation-review"
                 ]

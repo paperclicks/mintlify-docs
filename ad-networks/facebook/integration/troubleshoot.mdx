@@ -1,11 +1,21 @@
 ---
 title: "Troubleshoot a Facebook Connection"
-description: "Fix common Facebook integration issues — token expiry, missing ad accounts, missing Pages, sync delays, and automation not firing."
+description: "Fix common Facebook integration issues — a declined permission, token expiry, missing ad accounts, missing Pages, sync delays, and automation not firing."
 ---
 
 import { ArcadePopoutModal } from '/snippets/arcade-popout-modal.mdx';
 
 import { ArcadeVideoButton } from '/snippets/arcade-video-button.mdx';
+
+## Connection Cancelled or Permission Declined
+
+**Symptom:** After the Facebook login screen, TheOptimizer shows "The connection was cancelled or a permission was declined" or "Not every permission we need was granted."
+
+**Cause:** You closed the Facebook screen before finishing, or unticked one of the permissions TheOptimizer asks for.
+
+**Fix:** Click **Connect** again and allow every permission requested. TheOptimizer needs all of them to read your campaigns and act on them.
+
+---
 
 ## Token Expired / Re-authentication Required
 

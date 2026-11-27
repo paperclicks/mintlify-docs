@@ -7,7 +7,7 @@ import { ArcadePopoutModal } from '/snippets/arcade-popout-modal.mdx';
 
 import { ArcadeVideoButton } from '/snippets/arcade-video-button.mdx';
 
-To open the Facebook Campaign Creator, go to **Campaigns → Create** in the left-hand navigation menu and click the **Facebook** card. This opens the launcher in a full-screen dialog.
+To open the Facebook Campaign Creator, go to **Campaigns → Create** in the left-hand navigation menu and click the **Facebook** card. The **Create on Facebook** dialog asks how to start: choose **Create new campaign**, then **Start from scratch** or **Start from a preset** (see [Presets](/ad-networks/facebook/campaign-uploader/presets)). The launcher then opens in a full-screen dialog. If you have an unfinished draft, TheOptimizer first asks **Resume your draft?**
 
 ---
 
@@ -19,7 +19,7 @@ To open the Facebook Campaign Creator, go to **Campaigns → Create** in the lef
 
 **Right panel — My Space & Variation Preview.** Two tabs:
 
-- **My Space** — contextual helpers that change based on which level you are on. At the campaign level you see saved templates. At the ad set level you see recently used targeting configurations you can apply with one click. At the ad level you see your most recently active ads that you can reuse.
+- **My Space** — contextual helpers that change based on which level you are on. At the campaign level you see your saved **Templates**. At the ad set level, **Suggestions** shows recently used targeting configurations you can apply with one click. At the ad level, **Ad Suggestions** shows your most recently active ads that you can reuse. Every level also has a **Presets** tab for applying your saved settings — see [Presets](/ad-networks/facebook/campaign-uploader/presets).
 - **Variation Preview** — a live counter showing how many campaigns, ad sets, and ads will be created based on your current configuration, including any groups and restructuring settings you have applied.
 
 ---
@@ -43,6 +43,8 @@ If you have previously saved a campaign template, you do not need to configure e
 From there, you typically only need to swap in new creatives, adjust a budget, or update the ad account.
 
 See [Save Your Work as a Template & Reuse](/ad-networks/facebook/campaign-uploader/templates) for details on creating and managing templates.
+
+A template saves one whole campaign build. To reuse your usual settings — objective, budget, targeting, naming, tracking — across many new campaigns instead, use [Presets](/ad-networks/facebook/campaign-uploader/presets).
 
 ---
 
@@ -102,11 +104,28 @@ Click on the Ad Set in the left panel tree and configure the following:
 | Field | Description |
 |---|---|
 | **Ad Set Name** | A name for the ad set, or use a naming template |
-| **Conversions Location** | Website, App, Website and App, or Calls |
+| **Conversions Location** | Where you want people to convert. The options depend on the campaign objective — for example, **Website** for Sales, or **On your ad** for Engagement |
+| **Engagement type** | Engagement campaigns with **On your ad** only. What people do on your ad — see [Engagement ad sets](#engagement-ad-sets) |
 | **Performance Goal** | For example, Maximize Number of Conversions or Maximize Value of Conversions |
 | **Pixel** | The Facebook pixel to use for optimisation |
 | **Conversion Event** | The conversion event to optimise toward |
 | **Beneficiary** | Enter the beneficiary for ad transparency. If left blank, TheOptimizer uses the default from your ad account settings |
+| **Verified advertisers** | Tick **Meta asks this ad account for a verified advertiser** when Meta rejects ad sets with "No advertiser specified", then enter the IDs Meta asks for |
+
+---
+
+### Engagement ad sets
+
+With the **Engagement** objective, you can pick **On your ad** as the **Conversions location**, just as in Ads Manager. An **Engagement type** select then appears in the **Conversions** card. The type you pick sets the performance goals you can choose from:
+
+| Engagement type | What people do | Performance goals |
+|---|---|---|
+| **Interactions** | Like and react to, comment on or share your post | **Maximize interactions** |
+| **Video plays** | Watch your video. Your ads need a video. | **Maximize ThruPlay views** or **Maximize 2-second continuous video plays** |
+
+**Event responses** and **Reminders set** also appear in the list, but you can't select them. They need a Facebook event, and you can't create event ads in the Campaign Creator yet.
+
+{/* TODO: screenshot — Conversions card with On your ad selected and the Engagement type select open */}
 
 ---
 
@@ -234,17 +253,60 @@ With the **Single image or video** format, each uploaded image or video generate
 | **Description** | Optional additional text. Add one or more variations. |
 | **Call to Action** | Select from available options (Learn More, Shop Now, etc.) |
 
+**Variables in ad copy** — **Primary Text**, **Headline** and **Description** take variables, so one line of copy reads right in every ad. Type **@** to open the variable list, pick a group and then a variable, and it appears as a chip; you can also type the token, such as `{{location}}`. When the ad is published, each variable becomes that ad's own value in words — for example, "Hello people from {{location}}" becomes "Hello people from Texas" on an ad set targeting Texas.
+
+The ad copy takes the **Campaign**, **Ad set**, **Ad** and **Date** variables listed under [URL parameters and variables](#url-parameters-and-variables), except the IDs (**Ad account ID**, **TheOptimizer account ID**, **User ID**) and the **Facebook parameters**, which only work in URLs. If a variable has no value for an ad, the creator shows an error on that ad before you can launch.
+
+{/* TODO: screenshot — Primary text with a {{location}} chip and the @ variable list open */}
+
 **Destination:**
 
 | Field | Notes |
 |---|---|
 | **Destination URL** | The landing page for the ad |
 | **Pixel** | The tracking pixel for this ad |
-| **URL Parameters** | Add tracking parameters for third-party trackers |
+| **URL parameters** | In the **Tracking** card. Tracking parameters added to the destination URL for your tracker. Type **@** to insert variables — see [URL parameters and variables](#url-parameters-and-variables) |
 
 <Tip>
   For the best workflow, upload and tag your creatives in the **Creative Library** first, then come back to the Campaign Creator and filter by tag. This is especially useful when your creative team and media buying team are separate — creatives upload and tag assets, media buyers pull them in by tag.
 </Tip>
+
+---
+
+### URL parameters and variables
+
+The **URL parameters** field in the **Tracking** card takes variables, so one set of parameters works for every ad you generate. Type **@**, or click the **@** button in the field, to open the variable list. Pick a group, then a variable. You can also type after **@** to search all variables. Each variable shows its token and an example value, and appears as a chip in the field.
+
+For example, `utm_source=facebook&acc={{ad_account_id}}&adset={{adset_name}}&cid={{campaign.id}}`.
+
+{/* TODO: screenshot — Tracking card with the URL parameters field and the @ variable list open on its groups */}
+
+Variables come in two kinds:
+
+- **Filled when the ad is published** — TheOptimizer replaces these with each ad's own value. Spaces and special characters are URL-encoded, so the URL stays valid.
+- **Filled when the ad is shown** — the **Facebook parameters** group. These stay in the URL as Meta's own dynamic parameters, and Facebook fills them in for each impression.
+
+| Group | Variables |
+|---|---|
+| **Campaign** | **Ad account ID** (`{{ad_account_id}}`, the account's Meta ID), **TheOptimizer account ID** (`{{optimizer_account_id}}`), **Campaign budget group**, **Campaign name**, **Ad account name** |
+| **Ad set** | **Targeting group**, **Placement group**, **Ad set budget group**, **Ad set name**, **Location**, **Countries**, **Cities**, **Regions**, **Age range**, **Gender**, **Language**, **Device** |
+| **Ad** | **Identity group**, **Creative group**, **Destination group**, **Facebook page**, **Instagram account**, **Media name**, **Website**, **Call to action**, **Ad number** |
+| **Date** | **Date**, **Weekday**, **Month**, **Year** — the day the ad is published |
+| **You** | **User ID** (`{{user_id}}`) — the ID of the TheOptimizer user who publishes the ad |
+| **Facebook parameters** | **Campaign ID** (`{{campaign.id}}`), **Ad set ID** (`{{adset.id}}`), **Ad ID** (`{{ad.id}}`), **Campaign name** (`{{campaign.name}}`), **Ad set name** (`{{adset.name}}`), **Ad name** (`{{ad.name}}`), **Placement** (`{{placement}}`), **Site source** (`{{site_source_name}}`) |
+
+<Note>
+  If a variable has no value for an ad — for example, **Cities** on an ad set that targets only countries — the creator shows an error on that ad. Set the value on its ad set, or remove the variable from the URL parameters. Facebook parameters never trigger this error.
+</Note>
+
+**Build URL parameters** — click **Build URL parameters** below the field to fill in the parameters one by one instead of typing them. The dialog has two sections:
+
+- **Parameters** — the UTM rows (**Campaign source**, **Campaign medium**, **Campaign name** and **Campaign content**). Each takes a fixed value or one of Facebook's dynamic parameters, such as `{{ad.id}}`.
+- **Custom parameters** — click **Add parameter** to add a row, then enter its **Name** and **Value**. When you click into the value, the variable list opens with every variable above. Type to filter it, and pick a variable to insert it as a chip. Typing **@** also opens the list.
+
+The **Parameters preview** at the bottom shows the result. Click **Save** to put the parameters into the field.
+
+{/* TODO: screenshot — Build URL parameters dialog with a custom parameter whose value list is open */}
 
 ---
 
