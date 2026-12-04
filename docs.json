@@ -510,7 +510,8 @@
             "pages": [
               "campaign-creator/overview",
               "campaign-creator/groups-and-variations",
-              "campaign-creator/naming-templates"
+              "campaign-creator/naming-templates",
+              "campaign-creator/presets"
             ],
             "icon": "plus-circle"
           },
