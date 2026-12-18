@@ -26,11 +26,11 @@ Clone a set of ads into a different ad set to test a new destination URL, new ad
 
 ---
 
-## Single vs. Bulk Cloning
+## Single vs. bulk cloning
 
-**Single clone** — hover over any campaign, ad set, or ad row in the Campaign Manager to reveal the inline **Clone** button below the item name. Click it to open the clone modal for that one item.
+**Single clone**: hover over any campaign, ad set or ad row in the Campaign Manager and click **Clone** below its name. A short clone dialog opens. Click **Clone** to copy the item as it is, or **Edit & Clone** to change its settings first.
 
-**Bulk clone** — check the boxes on multiple campaigns, ad sets, or ads (even from different ad accounts or campaigns), then click **Clone** in the bulk action bar at the bottom of the screen. All selected items are cloned together in one operation.
+**Bulk clone**: check the boxes on several campaigns, ad sets or ads (even from different ad accounts or campaigns), then click **Clone** in the bulk action bar at the bottom of the screen. The **Edit & Clone** sheet (described below) opens straight away with every item you selected.
 
 <Frame>
   <img src="/images/facebook/cloning/bulk-cloning.png" alt="Bulk cloning — 10 ads selected, Clone button visible in the bulk action bar" />
@@ -38,141 +38,126 @@ Clone a set of ads into a different ad set to test a new destination URL, new ad
 
 ---
 
-## Cloning a Campaign
+## Quick clone
 
-Click **Clone** on a campaign to open the Clone Campaign modal.
-
-<Frame>
-  <img src="/images/facebook/cloning/campaign-cloning.png" alt="Clone Campaign modal — name, destination account, number of copies, campaign status" />
-</Frame>
-
-### Name
-
-The cloned campaign inherits the original name by default. Click **+ Add suffix** to append additional identifiers:
+The clone dialog copies the item with its ad sets and ads as they are. It asks only for the name, where the copy goes and how many copies to make.
 
 <Frame>
-  <img src="/images/facebook/cloning/clone-naming-options.png" alt="Name suffix options — Timestamp, Date, Account Name, Account ID, Custom text" />
+  <img src="/images/facebook/cloning/campaign-clone-quick.png" alt="Clone Campaign dialog with the campaign name, destination account, number of copies, and the Edit & Clone and Clone buttons" />
 </Frame>
 
-| Option | Example output |
+| Field | What it does |
 | --- | --- |
-| **Timestamp** | `2026-06-24T08:54:46.735Z` |
-| **Date** | `2026-06-24` |
-| **Account Name** | The ad account's display name |
-| **Account ID** | The numeric account ID |
-| **Custom text** | Any text you type |
+| **Name** | The copy's name. It starts as the original name followed by ` -Copy`. Edit it as text, or type `@` (or click the **@** button) to insert a variable. **Reset** puts the starting name back. |
+| **Destination** | Where the copy goes. A campaign needs an ad account, an ad set needs an ad account and a campaign, and an ad needs an ad account, a campaign and an ad set. |
+| **Number of copies** | How many copies to create of each item. |
 
-You can combine multiple suffixes and edit the name field directly.
+The destination starts on the item's own ad account. If that account is switched off, the destination starts empty and you pick another one, because a clone only goes into an ad account that's switched on.
 
-### Destination Account
+### Name variables
 
-Choose which ad account the cloned campaign should be created in. Defaults to the same account as the original.
+Type `@` in any name field to insert a variable that's filled in for each copy. The counters come first, then the item's own details:
 
-### Number of Copies
-
-How many copies to create for each selected campaign. Setting this to 3 with 2 campaigns selected creates 6 cloned campaigns total.
-
-### Campaign Status
-
-Whether the cloned campaigns start as **Active** (go live immediately) or **Paused** (held for review before activation).
-
-### Campaign Settings
-
-<Frame>
-  <img src="/images/facebook/cloning/campaign-cloning-schedule.png" alt="Campaign Settings expanded — Set Schedule with timezone, start date, and Adjust Budget" />
-</Frame>
-
-**Set Schedule** — optionally set a start date, end date, and time for the cloned campaign. Unlike Facebook's native scheduling, TheOptimizer lets you choose a **timezone** independent of the ad account's timezone. If your ad account is in UTC but you work in Eastern or Pacific time, you can schedule in your own timezone and the platform converts it automatically.
-
-**Adjust Budget** — override the original campaign budget for all cloned copies. Options:
-- Increase or decrease by a fixed amount or percentage
-- Set the budget to a specific value
-
-### Ad Set Settings
-
-**Promoted Object** — override the **Pixel** and **Optimized Event** for all ad sets inside the cloned campaigns. Useful when cloning to a different ad account that uses a different pixel.
-
-### Ad Settings
-
-<Frame>
-  <img src="/images/facebook/cloning/campaign-cloning-adset-ad-settings.png" alt="Ad Set Settings and Ad Settings expanded — promoted object, overwrite URL, identity, tracking" />
-</Frame>
-
-<Frame>
-  <img src="/images/facebook/cloning/campaign-cloning-identity-tracking.png" alt="Identity and Tracking settings expanded — Facebook Page, Instagram account, tracking pixel" />
-</Frame>
-
-**Overwrite Website & Display URL** — replace the destination URL on every ad in the cloned campaigns. Enter a new **Website URL**, click **Build a URL parameter** to add URL parameters with the URL parameter builder, and optionally enter a **Display Link**. The display link is applied to every cloned ad, even ads that didn't have one before. Leave this off to keep each ad's original URL.
-
-**Identity** — override the **Facebook Page** and **Instagram account** used for all cloned ads. This is essential when cloning to a new ad account after a restriction, where the original page may also be restricted.
-
-**Tracking** — override the **tracking pixel** for all cloned ads.
-
-**Ad text** — change the copy of every cloned ad. Turn on the switch, then fill in any of these fields:
-
-| Field | What it changes |
+| Group | Variables |
 | --- | --- |
-| **Headline** | The ad's headline |
-| **Description** | The ad's description |
-| **Primary text** | The ad's primary text |
-| **Call to action** | The ad's call-to-action button. Leave it on **Keep original** to keep each ad's own button. |
+| Counters | **Copy number** (1, 2, 3… for each copy), **Ad set number**, **Ad number** |
+| Campaign | **Campaign name**, **Objective**, **Ad account name** |
+| Ad set | **Ad set name**, **Countries**, **Age range**, **Gender**, **Optimization goal**, **Placements** |
+| Ad | **Ad name**, **Ad format**, **Call to action**, **Website** |
+| Date | **Date**, **Day**, **Month**, **Year** |
 
-Any field you leave empty keeps the original ad's value. A value you type replaces every variation of that field in the ad, including dynamic creative ads. Carousel cards keep their own headlines and descriptions.
+Each name only offers the variables that fit its level. For example, an ad name can use the ad set's countries, but a campaign name can't use an ad's format.
 
-<Note>
-Dynamic ads need at least two variations. If your text would leave a dynamic ad with only one variation, TheOptimizer replaces the first variation and keeps the rest.
-</Note>
+### Clone an ad into a new ad set
 
-<Tip>
-Links live in **Overwrite Website & Display URL**, not in **Ad text**. Use the two together to change both the copy and the destination of the cloned ads. Cloned ads reuse the original images and videos, so nothing is re-uploaded.
-</Tip>
+When you clone one ad, the **Ad set** field in **Destination** lets you choose **Use existing ad set** or **Create ad set**. With **Create ad set**, name the new ad set and pick an ad set under **Copy settings from**. The new ad set starts with that ad set's settings, like its audience, budget and placements. Its ads aren't copied.
 
-{/* TODO: screenshot — Clone modal, Ad Settings expanded with Overwrite Website & Display URL and Ad text turned on */}
+<Frame>
+  <img src="/images/facebook/cloning/ad-clone-new-adset.png" alt="Clone Ad dialog with Create ad set chosen in Destination and the Copy settings from picker" />
+</Frame>
+
+With more than one copy, every copy goes into one new ad set by default, or you can give each copy its own new ad set. Creating a new ad set is available when you clone a single ad.
 
 ---
 
-## Cloning an Ad Set
+## Edit & Clone
 
-Click **Clone** on an ad set to open the Clone Ad Set modal.
+Click **Edit & Clone** in the clone dialog to change the copy before it's created. The sheet keeps the name, destination and number of copies you set in the dialog. When you bulk clone, the sheet opens straight away.
+
+The sheet has three tabs, **Campaign**, **Ad sets** and **Ads**. Each one edits that level of the copy with the same cards you use in the [Campaign Creator](/ad-networks/facebook/campaign-uploader/getting-started). When you clone an ad set or an ad, the sheet shows only the levels you're cloning.
 
 <Frame>
-  <img src="/images/facebook/cloning/adset-cloning.png" alt="Clone Ad Set modal — name, destination account, destination campaign, number of copies" />
+  <img src="/images/facebook/cloning/edit-and-clone-campaign.png" alt="Edit & Clone sheet on the Campaign tab with the Campaign name, Tags, Account & copies, Schedule, Budget and Rules cards" />
 </Frame>
 
-Ad set cloning includes the same name customisation as campaigns. Additional fields:
+### Campaign tab
 
-| Field | Description |
+| Card | What it changes |
 | --- | --- |
-| **Destination Account** | The ad account to create the cloned ad set in |
-| **Destination Campaign** | The campaign within that account to place the cloned ad set |
-| **Number of Copies** | How many copies to create for each selected ad set |
-| **Ad Set Settings** | Override the Promoted Object (Pixel, Optimized Event) |
-| **Ad Settings** | Override the website (**Overwrite Website & Display URL**), Identity (Facebook Page, Instagram account), Tracking (pixel), and **Ad text** for every ad in the cloned ad sets |
+| **Campaign name** | How the copied campaign is named. Type `@` for [variables](#name-variables). |
+| **Tags** | The copy's tags in TheOptimizer. |
+| **Account & copies** | The destination ad account, the number of copies, and the **Campaign Status** the copies start in (for example, **Paused**). |
+| **Schedule** | Turn it on to set a start and end time for the copy, in a timezone you choose. Off, the copy keeps the schedule its ad sets have. |
+| **Budget** | **Adjust Budget** changes the budget from the original campaign's. **Spending limit** sets the most the copy can spend in total; leave it empty for no limit. When you clone several campaigns, one budget change applies to all of them. |
+| **Rules** | Which of the campaign's [rules](/automation/rules-guide) the copy gets. |
 
-The **Ad Settings** options work the same way as on the [campaign clone](#ad-settings).
+### Ad sets tab
 
-Ad sets can be cloned across campaigns and across ad accounts. You can select ad sets from multiple campaigns at once and clone them all to a single destination campaign in one operation.
+Changes on this tab apply to every ad set in the copy. The tab shows how many ad sets that is.
+
+<Frame>
+  <img src="/images/facebook/cloning/edit-and-clone-adsets.png" alt="Edit & Clone sheet on the Ad sets tab with the Ad set names, Tags, Status, Conversions, Budget & Schedule, Audience and Beneficiary cards" />
+</Frame>
+
+- **Ad set names**, **Tags** and **Status** set the name, tags and status of every copied ad set. **Status** can keep each ad set's own status.
+- The cards below them hold the ad set settings:
+  - **Conversions**: where the ad sets convert and what they optimize for.
+  - **Budget & Schedule**: the ad sets' budget, bidding, spending limits and hours.
+  - **Audience**: locations, demographics and custom audiences.
+  - **Beneficiary**: who the ads in the European Union benefit, and who pays for them.
+  - **Placements**, and **Devices and platforms**.
+
+Settings that all the ad sets share are filled in. Settings that differ between them are empty. Anything you change goes to every ad set.
+
+When you clone an ad set, you can change its budget from its own: set a new one, or increase or decrease it. When you clone several ad sets, one budget change applies to all of them, as long as each has its own budget of the same kind.
+
+### Ads tab
+
+Changes on this tab apply to every ad in the copy.
+
+<Frame>
+  <img src="/images/facebook/cloning/edit-and-clone-ads.png" alt="Edit & Clone sheet on the Ads tab with the Ad names, Tags, Status, Identity, Ad text, Destination and Tracking cards" />
+</Frame>
+
+- **Ad names**, **Tags** and **Status** set the name, tags and status of every copied ad. **Status** can keep each ad's own.
+- **Identity** changes the Facebook Page and Instagram account. This matters when you clone to a new ad account after a restriction, where the original page may be restricted too.
+- **Ad text** changes the primary text, headline and description. Choose **Add to the ad's texts** to keep each ad's own texts and add yours, up to five of each, or **Replace the ad's texts** to use only the texts you type. With **Replace**, a field you leave empty keeps the ad's own text.
+- **Destination** changes the website URL, display link and call to action.
+- **Tracking** changes the pixel and the URL parameters.
+
+As on the other tabs, settings that all the ads share are filled in, and a change goes to every ad. Where the ads differ, the card says so and each ad keeps its own value unless you set one. Cloned ads reuse the original images and videos, so nothing is re-uploaded.
+
+Click **Clone** at the bottom of the sheet when you're done. If something stops the clone, such as a required field that's empty, the sheet says why next to the **Clone** button.
 
 ---
 
-## Cloning an Ad
+## Clone results
 
-Click **Clone** on an ad to open the Clone Ad modal.
+A results dialog lists what was created for each copy: the campaign, ad sets and ads, each with the original it came from and its new Facebook ID. A status badge on each copy shows whether it's done.
+
+While a clone is still running, you don't have to wait for it: click **Run in background** at the bottom of the dialog, or just close it. The clone keeps going, and you're notified when it's done.
 
 <Frame>
-  <img src="/images/facebook/cloning/ad-cloning.png" alt="Clone Ad modal — name, destination account, destination campaign, destination ad set, number of copies" />
+  <img src="/images/facebook/cloning/clone-results.png" alt="Clone finished dialog listing the copied campaign, two ad sets and their ads with their new Facebook IDs" />
 </Frame>
 
-Ad cloning requires selecting three destinations: the account, the campaign within it, and the ad set within that campaign. Fields:
+You can open the results again later from the notification bell or from the link in the clone email. If a level of the copy is empty, the results say why. A clone only counts as failed when nothing was created.
 
-| Field | Description |
-| --- | --- |
-| **Destination Account** | The ad account to create the cloned ad in |
-| **Destination Campaign** | The campaign to place the cloned ad in |
-| **Destination Ad Set** | The ad set within that campaign |
-| **Number of Copies** | How many copies to create for each selected ad |
-| **Ad Settings** | Override the website (**Overwrite Website & Display URL**), Identity (Facebook Page, Instagram account), Tracking (pixel), and **Ad text** of the cloned ads |
+---
 
-The **Ad Settings** options work the same way as on the [campaign clone](#ad-settings).
+## Ad sets and ads
 
-This is the most granular cloning operation. A common use is filtering ads in the Campaign Manager by performance, selecting winners, and cloning them all directly into a destination ad set inside your scaling campaign.
+Ad sets and ads clone the same way as campaigns:
+
+- **Ad sets** can be cloned across campaigns and across ad accounts. Select ad sets from several campaigns at once and clone them all into one destination campaign. To clone several ad sets into another ad account, pick a campaign in that account.
+- **Ads** are the most granular clone. A common use is filtering ads in the Campaign Manager by performance, selecting the winners, and cloning them all into an ad set in your scaling campaign. To clone several ads into another ad account or campaign, pick an ad set there.

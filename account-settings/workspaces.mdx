@@ -1,0 +1,215 @@
+---
+title: "Workspaces"
+description: "Split your organization into workspaces, one per client, brand or team, each with its own ad accounts, rules, reports and people. Switch between them, move ad accounts, and see everything at once in All workspaces."
+sidebarTitle: "Workspaces"
+---
+
+A workspace is a separate space inside your organization, with its own ad accounts, campaigns, rules, reports, dashboards and people. Agencies typically create one per client; in-house teams, one per brand or market. Everyone sees only the workspaces they're in, so a client's media buyer never sees another client's accounts.
+
+Every organization starts with one workspace, its **default workspace**. If you never create another, nothing changes for you: everything you do happens there.
+
+<Note>
+  How many workspaces you can have depends on your plan. See [Billing & Subscription](/account-settings/billing) for what your plan includes.
+</Note>
+
+---
+
+## Switch between workspaces
+
+The workspace you're in is named at the left of the top bar. Click it, or press **⌘O** (Mac) / **Ctrl+O** (Windows), to open the switcher.
+
+<Frame>
+  ![The workspace switcher with All workspaces, three workspaces and the New workspace and Manage workspaces buttons](/images/workspaces/workspace-switcher.png)
+</Frame>
+
+- **Find a workspace…** filters the list as you type.
+- Each workspace shows your role there. The current one has a check mark; the others show a shortcut, **⌘1** to **⌘9**, that works while the switcher is open.
+- **All workspaces**, at the top, shows every workspace at once. See [All workspaces](#all-workspaces) below.
+- At the bottom, **+** creates a workspace and the settings button opens **Settings → Workspaces**.
+
+When you switch, the page reloads in the new workspace and a message confirms the switch. A team member who is only in one workspace sees its name, without the menu.
+
+### What belongs to a workspace
+
+| Each workspace has its own | Shared by the whole organization |
+| --- | --- |
+| Ad accounts and the campaigns in them | Logins to ad networks and trackers |
+| Rules, rule groups and smart lists | The column catalogue and custom metrics |
+| Saved reports, share links, views and dashboards | Tracker configurations, GA fields, custom conversions and custom fields |
+| Campaign Creator templates and presets | The reporting currency |
+| Scheduled tasks and Jade chats | |
+| Notification destinations | |
+| Ad Library reports, folders and notes, and Inspiration boards | |
+| Members, their roles and their ad account access | |
+
+Each ad account lives in exactly one workspace. A tracker can be shared by several.
+
+Jade keeps each workspace's chats with it. If you open a chat from another workspace, Jade offers to switch you there or to start a new chat where you are.
+
+---
+
+## Create a workspace
+
+Only the organization's owner and organization admins can create workspaces.
+
+<Steps>
+  <Step title="Open New workspace">
+    In the switcher, click **+**. Or go to **Settings → Workspaces** and click **New workspace**.
+  </Step>
+  <Step title="Name it">
+    Type a name, such as the client's, and click **Create workspace**. The new workspace opens straight away.
+  </Step>
+  <Step title="Move ad accounts into it">
+    A new workspace starts empty. [Move ad accounts](#move-ad-accounts-between-workspaces) into it from another workspace, or connect an ad network from **Integrations** while you're in it.
+  </Step>
+</Steps>
+
+When your organization has reached the number of workspaces your plan includes, the **+** button is dimmed and **Settings → Workspaces** shows your plan's limit with an **Upgrade** link instead of **New workspace**.
+
+---
+
+## Manage workspaces
+
+Go to **Settings → Workspaces** to see every workspace in your organization, with its number of ad accounts, trackers and members, and your role in it. The current workspace and the default workspace are marked.
+
+<Frame>
+  ![Settings, Workspaces page listing three workspaces with their ad accounts, trackers, members and your role](/images/workspaces/settings-workspaces.png)
+</Frame>
+
+Click a workspace to open it. Its page has:
+
+- **Switch to this workspace**, and a **…** menu with **Rename** and **Archive**.
+- A members line, with a link to the workspace's **Members & access**.
+- An **Ad accounts** tab, listing the workspace's ad accounts, with **Move ad accounts here**.
+- A **Trackers** tab, with **Add trackers** and **Remove**. Removing a tracker from one workspace keeps it in the others.
+- The workspace's move history.
+
+<Frame>
+  ![A workspace's page with its ad accounts, the Move ad accounts here button and the members line](/images/workspaces/workspace-detail.png)
+</Frame>
+
+### Archive a workspace
+
+Workspaces aren't deleted; they're archived. Nobody can open an archived workspace, and its trackers stay available in your other workspaces. You can restore it at any time.
+
+Before you can archive a workspace, switch to another one and move its ad accounts out. The default workspace can't be archived.
+
+To see archived workspaces, click **Archived** on **Settings → Workspaces**. Open one and click **Restore** to bring it back.
+
+### The default workspace
+
+New ad accounts land in the default workspace when they're synced, for example after you connect a new profile. From there you can keep them, or move them to another workspace.
+
+To change the default, go to **Settings → Organization settings** and pick another workspace under **Default workspace**. Confirm that new ad accounts will land there, then click **Make default**. Nobody's role changes.
+
+<Frame>
+  ![Organization settings with the default workspace, the reporting currency and the settings shared by every workspace](/images/workspaces/organization-settings.png)
+</Frame>
+
+---
+
+## Move ad accounts between workspaces
+
+Moving an ad account takes it out of its current workspace and puts it in another. The rules, reports and lists that use only the moving accounts go with them.
+
+<Steps>
+  <Step title="Open the move dialog">
+    Open the workspace you want to move accounts into, in **Settings → Workspaces**, and click **Move ad accounts here**. You can also start from **Integrations** in **All workspaces**: select the accounts and click **Move to workspace…**.
+  </Step>
+  <Step title="Pick the ad accounts">
+    Search by name or ID, or filter by traffic source, tag or profile. Each account shows the workspace it's in now. Click **Continue**.
+
+    <Frame>
+      ![Move ad accounts dialog with the account picker, filters and one account selected](/images/workspaces/move-ad-accounts-pick.png)
+    </Frame>
+  </Step>
+  <Step title="Review what moves">
+    The review shows what happens before anything changes:
+
+    - **Moves with them**: the rules, rule groups, smart lists, saved reports, share links, views, dashboards, custom groups, Ad Library reports and folders, scheduled tasks and presets that use only these ad accounts. They keep running as they are, in the new workspace.
+    - **Stays**: Campaign templates stay in their workspace. Reports, dashboards and scheduled tasks that also use other ad accounts stay too, and stop showing the moved accounts.
+    - **Uses ad accounts on both sides**: rules, rule groups and smart lists that use moving and staying accounts. For each one, **Create a copy in** the new workspace is ticked by default: the copy gets the moving accounts and the original keeps the rest. Untick it and the item stays where it is, without the moving accounts.
+    - **Access**: who loses access to the accounts, including pending invitations. Members of the old workspace can't see the accounts once they move.
+
+    <Frame>
+      ![Review step of the move, showing the account moving from Rivera Media to BrightHome Solar, what moves and stays, and who loses access](/images/workspaces/move-ad-accounts-review.png)
+    </Frame>
+  </Step>
+  <Step title="Move">
+    Click **Move N ad accounts**. A message confirms how many accounts and items moved and how many were split, with an **Undo** button for a few seconds.
+  </Step>
+</Steps>
+
+If something blocks the move, the review lists it under **Blocking the move**: for example, a campaign launch that's still running, or an item that uses more ad accounts than can be split in one go. Fix it, then try again.
+
+### Undo a move
+
+Every move is listed in the workspace's move history. You can undo the most recent one: the accounts and the items that moved with them go back, and people who lost access get it back. Copies that were split off are merged back into their originals.
+
+---
+
+## All workspaces
+
+**All workspaces**, at the top of the switcher, shows the whole organization at once. It's available to the owner and organization admins when there's more than one workspace.
+
+Lists such as rules, reports and campaigns show every workspace's items, with a **Workspace** column so you can tell them apart.
+
+<Frame>
+  ![Rules in All workspaces, with a Workspace column](/images/workspaces/all-workspaces-rules.png)
+</Frame>
+
+Nothing is created in All workspaces itself. When you create a rule, report, smart list, dashboard, campaign or any other item, TheOptimizer first asks **Create in which workspace?**, switches you there, and continues where you left off. Inviting a team member asks which workspace to invite them into.
+
+<Frame>
+  ![Create in which workspace dialog with three workspaces and Continue in Rivera Media](/images/workspaces/create-in-which-workspace.png)
+</Frame>
+
+Settings that belong to one workspace, such as notification destinations and scheduled tasks, show the default workspace's in All workspaces, read-only. Click **Choose workspace** to switch to one and change its own.
+
+---
+
+## Copy items to another workspace
+
+Rules, Campaign Creator templates and presets can be copied to another workspace. The original stays where it is.
+
+- **Rules**: use **Copy to workspace…** on the rule's row and pick the workspace. Ad accounts aren't copied: the copy starts inactive, and you choose its ad accounts in the other workspace.
+- **Templates**: **Keep its ad account** is the default, so the settings stay as they are. You can also pick an ad account of the same platform in the other workspace. Rules the template attaches stay in the original workspace.
+- **Presets**: pick one of the other workspace's Facebook ad accounts, or every Facebook ad account. The pixel, page, Instagram account and audiences are tied to the original ad account, so they're cleared in the copy.
+
+<Frame>
+  ![Copy rule to another workspace dialog with BrightHome Solar selected](/images/workspaces/copy-rule-to-workspace.png)
+</Frame>
+
+---
+
+## People and roles
+
+Roles work at two levels.
+
+**In the organization:**
+
+| Role | What it allows |
+| --- | --- |
+| **Owner** | Everything, including billing. Only the owner can make someone an organization admin |
+| **Organization admin** | The same access as the owner in every workspace, except billing and ownership: every workspace and All workspaces, each workspace's members, moving ad accounts, creating and archiving workspaces, the default workspace and organization settings |
+
+**In each workspace**, members are **Standard**, **Editor** or **Admin**. A person can have a different role in each workspace they're in. See [Members & access](/account-settings/team-members) for what each role does and how to invite people.
+
+**Settings → People** lists everyone in the organization and the workspaces they're in. From there you can:
+
+- Invite someone, or add an existing member to another workspace with **Add existing member**.
+- Make someone an **Organization admin**, or set them back to **None**, in the **Organization role** column (owner only).
+- Turn someone's sign-in off or on, and resend or revoke a pending invitation.
+- Select several people to add them to a workspace, or remove them from one.
+
+<Frame>
+  ![Settings, People page listing members, the workspaces they are in and their organization role](/images/workspaces/people.png)
+</Frame>
+
+---
+
+## Facebook campaigns and workspaces
+
+The Facebook Campaign Creator only launches on ad accounts in the workspace you're in. If a template's ad account has since moved to another workspace, the launch stops and asks you to pick an ad account.
+
+**Integrations** in a workspace lists the connections that reach the workspace's ad accounts. Logins themselves are managed for the whole organization.
