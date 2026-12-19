@@ -52,6 +52,7 @@
               "integrations/custom-events",
               "integrations/google-analytics",
               "integrations/google-drive",
+              "integrations/dropbox",
               "integrations/upload-csv",
               {
                 "group": "Bring Your Own Data",
@@ -565,8 +566,9 @@
             "group": "Account & Settings",
             "pages": [
               "account-settings/overview",
-              "account-settings/notifications",
+              "account-settings/workspaces",
               "account-settings/team-members",
+              "account-settings/notifications",
               "account-settings/profile",
               "account-settings/security",
               "account-settings/billing"

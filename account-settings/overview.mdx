@@ -1,31 +1,59 @@
 ---
 title: "Account & Settings"
-description: "Where to find your notification settings, team members, personal profile, security options, and subscription — and who in your team can see each one."
+description: "How Settings is organized — what's yours, what belongs to the workspace you're in, and what applies to the whole organization — and who can see each page."
 sidebarTitle: "Overview"
 ---
 
-Everything that belongs to your account rather than to a campaign lives behind the profile menu in the top-right corner of the app. Click your avatar to open it.
+Click your avatar in the top-right corner to open the profile menu. It holds **Settings**, **Billing**, the **Theme** switch and **Logout**.
 
 <Frame>
   ![The profile menu](/images/theme-menu.png)
 </Frame>
 
-| Menu item | What you manage there |
-| --- | --- |
-| **Profile** | Your name and email, password, sign-in methods, two-factor authentication, active sessions, and your KPI metrics |
-| **Settings** | Where alerts are delivered (email, Slack, Telegram) and who is on your team |
-| **Billing** | Your plan, covered ad spend, payment methods, invoices, and cancellation |
-| **Theme** | Light, Dark, or System (follows your operating system). See [Light, dark or system theme](/finding-your-way#light-dark-or-system-theme) |
+Settings is grouped by who a setting applies to. The header of each page says which scope you're in: **You**, **Workspace** followed by the workspace's name, or **Organization · applies to every workspace**.
 
-## What each section covers
+<Frame>
+  ![Settings with the You, Workspace and Organization groups in the left navigation](/images/workspaces/settings-workspaces.png)
+</Frame>
+
+| Group | Page | What you manage there |
+| --- | --- | --- |
+| **You** | **Profile & security** | Your name, password, sign-in methods, two-factor authentication, active sessions, your KPIs and where revenue comes from. See [Profile](/account-settings/profile) and [Security](/account-settings/security) |
+| | **MCP & API keys** | Connections from AI tools and your API keys |
+| | **In-app alerts** | What shows in your notification bell, and when |
+| **Workspace** | **Members & access** | Who can open the workspace, their role there and which of its ad accounts they see. See [Members & access](/account-settings/team-members) |
+| | **Notifications** | Where the workspace's alerts go: email, Slack and Telegram. See [Notification settings](/account-settings/notifications) |
+| | **Ad accounts & trackers** | The workspace's ad accounts and trackers, and moving ad accounts into it. See [Workspaces](/account-settings/workspaces#move-ad-accounts-between-workspaces) |
+| **Organization** | **Workspaces** | Every workspace in the organization. See [Workspaces](/account-settings/workspaces) |
+| | **People** | Everyone in the organization, the workspaces they're in and their organization role |
+| | **Organization settings** | The default workspace, the reporting currency, and the settings shared by every workspace |
+| | **Billing** | Your plan, payment methods, invoices and cancellation. See [Billing & Subscription](/account-settings/billing) |
+
+## Who can see what
+
+Every item stays in the Settings navigation for everyone. One you can't use is greyed out, and hovering it says why.
+
+- **You** pages are available to everyone. Each person manages their own.
+- **Notifications** is available to everyone in the workspace.
+- **Members & access** and **Ad accounts & trackers** are for the workspace's admins.
+- The **Organization** pages are for the owner and organization admins.
+- **Billing** is for the owner only.
+
+<Note>
+  Inviting team members requires a plan that includes team seats. If your plan doesn't, **Members & access** shows an upgrade prompt instead of the member list.
+</Note>
 
 <CardGroup cols={2}>
-  <Card title="Notification Settings" icon="bell" href="/account-settings/notifications">
-    Connect email, Slack, and Telegram destinations and choose which alerts go to each one.
+  <Card title="Workspaces" icon="layer-group" href="/account-settings/workspaces">
+    Split your organization by client or team, switch between workspaces, and move ad accounts.
   </Card>
 
-  <Card title="Team Members" icon="users" href="/account-settings/team-members">
-    Invite teammates, set their role — Standard, Editor, or Admin — and control which ad accounts each one can access.
+  <Card title="Members & access" icon="users" href="/account-settings/team-members">
+    Invite teammates, set their role, and control which ad accounts each one can access.
+  </Card>
+
+  <Card title="Notification Settings" icon="bell" href="/account-settings/notifications">
+    Connect email, Slack, and Telegram destinations and choose which alerts go to each one.
   </Card>
 
   <Card title="Profile" icon="user" href="/account-settings/profile">
@@ -40,15 +68,3 @@ Everything that belongs to your account rather than to a campaign lives behind t
     Change plan, manage cards, download invoices, and see how much ad spend your plan covers.
   </Card>
 </CardGroup>
-
-## Who can see what
-
-TheOptimizer distinguishes between the **main account holder** — the person who signed up and owns the subscription — and **team members** invited into that account.
-
-- **Billing** is visible to the main account holder only. Team members do not see the menu item at all.
-- **Team** settings are available to the main account holder and to team members with the **Admin** role. Other team members see them only on plans that include multi-user access.
-- **Profile** and **Notifications** are available to everyone. Each person manages their own.
-
-<Note>
-  Inviting team members requires a plan that includes multi-user access. If your plan is single-user, opening the **Team** tab shows an upgrade prompt instead of the team list.
-</Note>

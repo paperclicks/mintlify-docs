@@ -4,7 +4,9 @@ description: "Read account and integration alerts in the app, and send rule exec
 sidebarTitle: "Notification Settings"
 ---
 
-Notification settings decide where TheOptimizer reaches you when something happens: a rule fires, an ad account stops syncing, or the platform spots something worth acting on. You configure them under **Settings → Notifications**.
+Notification settings decide where TheOptimizer reaches you when something happens: a rule fires, an ad account stops syncing, or the platform spots something worth acting on. You configure them under **Settings → Notifications**, in the **Workspace** group.
+
+Each workspace has its own destinations: alerts about a workspace's ad accounts go to the destinations set up in that workspace. What shows in your own notification bell, and when, is set separately, in **Settings → In-app alerts** under **You**.
 
 {/* TODO: screenshot — Settings page, Notifications tab, showing the Email / Slack / Telegram channel cards */}
 
@@ -13,6 +15,10 @@ Notification settings decide where TheOptimizer reaches you when something happe
 TheOptimizer surfaces notifications **inside the app**, in the notification area of the top bar. Anything affecting a connected integration — a restricted ad account, an expired token, missing API permissions, a failed sync — appears there as soon as it is detected, with a badge on unread items.
 
 This is on by default and needs no setup. It exists because integration problems fail quietly: the dashboard keeps showing the last numbers it successfully pulled, so a broken connection can go unnoticed for days while rules run against stale data.
+
+To choose which alerts reach your bell, go to **Settings → In-app alerts**. You can turn **Account issue detected**, **Account issue resolved** and the **Weekly account summary** on or off, and set **Quiet hours** so notifications arrive only within the hours you choose. These settings are yours alone.
+
+The bell shows the notifications for the workspace you're in, plus those about the organization as a whole. In **All workspaces**, it shows every workspace's, each labelled with its workspace.
 
 {/* TODO: screenshot — top bar notification area with an unread badge and the notification panel open */}
 

@@ -133,6 +133,49 @@ See [Manage Ad Accounts & Profiles](/ad-networks/facebook/integration/manage-acc
 
 ---
 
+## Share an integration link
+
+When someone else has access to the ad accounts, such as an agency you rent accounts from or a VA, you don't need their Facebook login. Share an integration link instead. They sign in with Facebook and choose what to share, and TheOptimizer imports the ad accounts into your account. They can't see anything else in your account.
+
+<Note>
+Only the account owner can share an integration link.
+</Note>
+
+<Steps>
+  <Step title="Open the integration links">
+    Go to **Connections → Integrations**, click the **Facebook** card, then open **Profiles**. Click **Share integration link**, then **New integration link**. You can also start from the Facebook connect dialog: click **No admin access? Share an integration link instead**.
+  </Step>
+  <Step title="Choose what they can do">
+    - **Add new ad accounts**: they pick the accounts in Facebook, and TheOptimizer imports all of them.
+    - **Reconnect connections**: they refresh connections you already have. Tick the connections, or **All connections**. They can use their own Facebook profile or Business; a connection comes back once its ad accounts are reachable through what they connect. With every connection selected, you can also tick **Include connections added later**, which keeps the link usable until it expires.
+
+    You can choose both.
+  </Step>
+  <Step title="Set up the link">
+    - **Connection type**: **They choose**, **Facebook profile** or **Business account**.
+    - **Link expires**: **In 24 hours**, **In 3 days**, **In 7 days** or **In 30 days**.
+    - **Can be used**: **Once**, or **Until it expires**.
+    - **Message (optional)**: a note they see when they open the link.
+  </Step>
+  <Step title="Create and share the link">
+    Click **Create link**. The link is shown only once, so copy it now and share it with the person completing the integration. They open it, choose a profile or a business account, and click **Continue with Facebook**. The ad accounts they share are imported at the next sync.
+  </Step>
+</Steps>
+
+<Frame>
+  <img src="/images/facebook/integration/integration-link-new.png" alt="New integration link dialog with Add new ad accounts, Reconnect connections, Connection type, Link expires, Can be used and Message" />
+</Frame>
+
+### Track your integration links
+
+Click **Share integration link** in the profiles dialog to see the links you created. Each one shows what it's for and its status: **Waiting**, **Opened, not finished**, **Connected**, **Expired** or **Revoked**, and what it connected. Click **Revoke** to stop a link from working.
+
+<Frame>
+  <img src="/images/facebook/integration/integration-links.png" alt="Integration links list with one link opened but not finished and one that refreshed a connection" />
+</Frame>
+
+---
+
 ## Custom Events
 
 Beyond the standard Facebook events, TheOptimizer can import **any custom event** — and its revenue — from your Facebook integration. Sync them from the **Custom Events** tab inside the integration, and use them in reporting, as conditions in rules, and in custom metrics.
