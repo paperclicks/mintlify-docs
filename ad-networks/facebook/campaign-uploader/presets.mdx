@@ -81,6 +81,8 @@ Preset text fields work the same way as in the creator. **Ad text** can hold var
 
 In an **Ad set** preset, **Conversion location** lists the locations each campaign objective supports, including **On your ad** with its engagement type for [Engagement ad sets](/ad-networks/facebook/campaign-uploader/simple-campaign#engagement-ad-sets). If you apply the preset to an ad set whose campaign objective doesn't offer that location or performance goal, those two settings are skipped and the rest still apply.
 
+In an **Ad set** preset, or in the ad set settings of an **All levels** preset, **Locations** can hold a ZIP or postal code list for Facebook ad set targeting. From 20 ZIP codes on, the preset editor shows the list as one bulk row. ZIP code targeting is not available when a Special Ad Category is set. See [Add ZIP codes in bulk](/ad-networks/facebook/campaign-uploader/simple-campaign#add-zip-codes-in-bulk).
+
 ### Save a preset from a step card
 
 You can also save a preset while you build a campaign. Edit any setting on a step card in the creator, such as **Budget & Schedule** or **Placements**, on a campaign, ad set, or ad that no preset has filled. A **Save as preset** button appears on the card. Click it to open the preset editor at that level, already holding the card's settings. Name it and click **Create preset**.
@@ -115,7 +117,7 @@ Some details when a preset fills a draft:
 
 ## Apply a preset in the creator
 
-Open the **Presets** tab in **My Space** on any level. It lists the presets for the level you have open, plus your **All levels** presets on the campaign level. You see presets for all ad accounts and presets for the draft's ad account. Each card shows the preset's level, the settings it holds, and who it's shared with.
+Open the **Presets** tab in **My Space** on any level. It lists the presets for the level you have open, plus your **All levels** presets on the campaign level. You see presets for all ad accounts and presets for the draft's ad account. Each card shows the preset's level, the settings it holds, and who it's shared with. A long ZIP list shows as its count, for example `1,900 ZIP codes`.
 
 Click **Apply preset** on a card:
 
@@ -187,3 +189,5 @@ Team members you share with can apply or duplicate the preset, but only you can 
 When you have no presets yet, the **Presets** sheet offers a prompt: **Or describe a preset for Jade to build**. Describe your usual settings in plain English and [Jade](/jade/overview) creates the preset. For example: "Sales campaigns in the US, CBO at 100 a day, Advantage+ placements, ads paused."
 
 You can also ask Jade in the copilot at any time to create a preset or change an existing one. Use **Edit with Jade** from a preset's menu to start the conversation from that preset. Jade only changes presets you own.
+
+Facebook **Ad set** presets, and the ad set settings of an **All levels** preset, can hold ZIP and postal code lists. Ask Jade to add, read, or remove ZIP codes on a preset you own. Adding a ZIP code replaces its country in the preset's locations. Clearing ZIP codes keeps your other targeted locations. ZIP code targeting is not available when a Special Ad Category is set.
