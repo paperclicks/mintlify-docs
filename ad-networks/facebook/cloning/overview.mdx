@@ -100,7 +100,7 @@ The sheet has three tabs, **Campaign**, **Ad sets** and **Ads**. Each one edits 
 | **Tags** | The copy's tags in TheOptimizer. |
 | **Account & copies** | The destination ad account, the number of copies, and the **Campaign Status** the copies start in (for example, **Paused**). |
 | **Schedule** | Turn it on to set a start and end time for the copy, in a timezone you choose. Off, the copy keeps the schedule its ad sets have. |
-| **Budget** | **Adjust Budget** changes the budget from the original campaign's. **Spending limit** sets the most the copy can spend in total; leave it empty for no limit. When you clone several campaigns, one budget change applies to all of them. |
+| **Budget** | **Adjust Budget** changes the budget from the original campaign's. **Spending limit** sets the most the clone can spend in total; leave it empty for no limit. For campaigns with their own budget (Advantage campaign budget), **Bid strategy** sets how Meta bids for the campaign's ad sets. If the new strategy requires a bid amount or ROAS goal that the ad sets don't have, **Clone** stays disabled until you enter it on the **Ad sets** tab. Switching to a bid cap also turns off **Incremental** attribution on the campaign's ad sets. When you clone several campaigns, one budget change applies to all of them. |
 | **Rules** | Which of the campaign's [rules](/automation/rules-guide) the copy gets. |
 
 ### Ad sets tab
@@ -135,6 +135,7 @@ Changes on this tab apply to every ad in the copy.
 - **Identity** changes the Facebook Page and Instagram account. This matters when you clone to a new ad account after a restriction, where the original page may be restricted too.
 - **Ad text** changes the primary text, headline and description. Choose **Add to the ad's texts** to keep each ad's own texts and add yours, up to five of each, or **Replace the ad's texts** to use only the texts you type. With **Replace**, a field you leave empty keeps the ad's own text.
 - **Destination** changes the website URL, display link and call to action.
+- **Creative settings** shows and edits **Multi-advertiser** (`On` / `Off`), **AI disclosure** (`Disclose` / `Do not disclose`), and Meta's Advantage+ creative enhancements. Only settings you change are sent — where selected ads differ, the card shows **Mixed** (or names the differing enhancements) and each ad keeps its own setting unless you set one. Ads showing an existing post keep the post's settings.
 - **Tracking** changes the pixel and the URL parameters.
 
 As on the other tabs, settings that all the ads share are filled in, and a change goes to every ad. Where the ads differ, the card says so and each ad keeps its own value unless you set one. Cloned ads reuse the original images and videos, so nothing is re-uploaded.
