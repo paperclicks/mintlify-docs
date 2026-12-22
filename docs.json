@@ -210,7 +210,13 @@
                       "ad-networks/taboola/campaign-uploader/campaign-groups",
                       "ad-networks/taboola/campaign-uploader/build-a-campaign",
                       "ad-networks/taboola/campaign-uploader/variations-and-publish",
-                      "ad-networks/taboola/campaign-uploader/excel-upload"
+                      "ad-networks/taboola/campaign-uploader/excel-upload",
+                      {
+                        "group": "Cloning Campaigns & Ads",
+                        "pages": [
+                          "ad-networks/taboola/cloning/overview"
+                        ]
+                      }
                     ]
                   }
                 ]

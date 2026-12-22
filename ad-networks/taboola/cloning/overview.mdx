@@ -1,0 +1,139 @@
+---
+title: "Cloning Campaigns & Ads"
+description: "Clone Taboola campaigns and ads, one at a time or in bulk, and change budget, audience, ad text, and destination in Edit & Clone before the clones are created."
+sidebarTitle: "Cloning"
+---
+
+Clone Taboola campaigns and ads from the Campaign Manager. You can clone an item as it is, or use **Edit & Clone** to change its settings before the clones are created. Taboola has two levels: **Campaign** and **Ads**. There is no ad set or ad group level.
+
+---
+
+## When to use cloning
+
+- **Move a winner to another ad account.** Clone the campaign into the new account and pick that account's campaign group, conversions, and audiences in the same step.
+- **Test a new audience, ad text, or landing page.** Clone a campaign that works and change only what you want to test.
+- **Clone several campaigns at once.** Select them together and make each change once for all of them.
+- **Clone winning ads on their own.** Filter ads in the Campaign Manager, select the winners, and clone them into the same campaign or another one.
+
+---
+
+## Single vs. bulk cloning
+
+**Single clone**: hover over a campaign or ad in the Campaign Manager and click **Clone** below its name. In the dialog, click **Clone** to clone the item as it is, or **Edit & Clone** to change its settings first.
+
+**Bulk clone**: check the boxes on several campaigns or ads, then click **Clone** in the bulk action bar at the bottom of the screen. If you don't see it, click **⋯** in the bar. The **Edit & Clone** sheet opens with every item you selected.
+
+---
+
+## Where the clones go
+
+| You clone | Where it can go |
+| --- | --- |
+| **Campaign** | The same ad account or another Taboola ad account. |
+| **Ad** | The same campaign or another campaign in the same ad account. |
+
+An ad stays in its own ad account. To clone an ad into another ad account, clone its campaign.
+
+Campaign groups, conversions, lookalike audiences, and custom audiences belong to an ad account. When you clone a campaign into another ad account, pick ones from that account. Marketplace audiences, topics, and sites are shared across the Taboola network.
+
+<Note>
+A campaign always stays in a campaign group. In another ad account, Taboola puts the clone in a group of its own unless you pick a group from that account.
+</Note>
+
+---
+
+## Edit & Clone
+
+The sheet has two tabs: **Campaign** and **Ads**. A change on a tab applies to every item of that level in the clone. When you clone an ad on its own, the sheet shows only the **Ads** tab.
+
+Settings that all the selected items share are filled in. Settings that differ show **Mixed**. Each item keeps its own value unless you set a new one. Only the fields you change are sent.
+
+### Campaign tab
+
+| Card | What it changes |
+| --- | --- |
+| **Campaign name** | How the cloned campaigns are named. Type `@` to insert a token. |
+| **Tags** | The clones' tags in TheOptimizer. |
+| **Account & copies** | The **Destination Account**, the **Number of copies**, and the **Campaign Status** the clones start in (**Active** or **Paused**). |
+| **Budget & bidding** | **Campaign group**, **Budget**, **Bid strategy**, **Ad delivery**, **SpendGuard**, and **Conversions**. |
+| **Schedule** | **Start**, **End**, and **Ad delivery schedule** hours. |
+| **Audience** | **Locations**, **Marketplace audiences**, **Lookalike audiences**, **Custom audiences**, and **Topics**. |
+| **Devices & placements** | **Devices**, **Inventory type**, **Connection**, **Operating systems**, **Browsers**, **Where should your ads run?**, **Site exclusion**, and **Brand safety**. |
+| **Brand & tracking** | **Brand name**, **Tracking parameters**, **Third-party tags**, and **Comments**. |
+| **Rules** | Which of the campaign's [rules](/automation/rules-guide) the clones get. Shown when the campaign has rules. |
+
+#### Name tokens
+
+Type `@` in **Campaign name** to insert a token that's filled in for each clone:
+
+| Group | Tokens |
+| --- | --- |
+| Numbers | **Copy number** (1, 2, 3… for each clone) |
+| Campaign | **Campaign name**, **Objective**, **Ad account name** |
+| Date | **Date**, **Day**, **Month**, **Year** |
+
+The name starts as the original name followed by ` -Copy`. **Reset** puts that starting name back.
+
+#### Budget & bidding
+
+- **Campaign group** keeps the clone in the original group unless you pick another. Groups belong to the destination ad account.
+- **Budget** sets Daily, Monthly, or Lifetime spend, and a spending limit on a daily budget. A campaign whose group shares out the budget has no budget of its own, so this field is hidden for that campaign. When you clone several campaigns and some take their budget from a group, a budget set here skips those campaigns.
+- **Bid strategy** is **Maximize conversions**, **Target CPA**, or **Bid control** (**Enhanced CPC** or **Fixed CPC**). **Target CPA** is unavailable for Reach or Engagement campaigns.
+- **Ad delivery** is **Best ads first**, or **Evenly (A/B test)** with an end date 3 to 30 days after the start. An A/B test can't run with **Target CPA**.
+- **SpendGuard** stops bidding on sites that spend without converting.
+- **Conversions** are what Taboola counts as the campaign's result. A campaign in a group uses the group's conversions, so this field is hidden for that campaign.
+
+#### Schedule
+
+- **Start** and **End** set when the clone runs. A clone whose start date has passed starts today. If the original campaign's end date has passed, pick a new end date or no end date.
+- **Ad delivery schedule** is **24/7**, or **Specific days or hours** with a time zone.
+
+#### Audience
+
+- **Locations** include or exclude countries, regions, cities, or postal codes.
+- **Marketplace audiences**, **Lookalike audiences**, and **Custom audiences** include or exclude the people the campaign reaches. A clone in another ad account needs that account's own lookalike and custom audiences.
+- **Topics** reach people by what they are reading.
+
+#### Devices & placements
+
+- **Devices** are Desktop, Mobile, and Tablet.
+- **Inventory type** is All, Web, or App.
+- **Connection** is All connections or Wi-Fi only.
+- **Operating systems** and **Browsers** include or exclude.
+- **Where should your ads run?** uses all Taboola publishers, or a selection from Taboola's supply list.
+- **Site exclusion** blocks sites. Search for a site, or paste a list of site names.
+- **Brand safety** uses DoubleVerify or Integral Ad Science, the segments to avoid, and a risk level for each.
+
+#### Brand & tracking
+
+- **Brand name** is shown under each ad of the campaign.
+- **Tracking parameters** are added to each ad's link. Pick Taboola tokens such as `{site}` and `{campaign_id}`.
+- **Third-party tags** are pixels Taboola calls on an impression, a viewable impression, or a click. Taboola loads each tag when it makes the clone, and refuses the clone if a tag doesn't load.
+- **Comments** are notes seen in Realize only.
+
+### Ads tab
+
+Changes on this tab apply to every ad in the clone. The tab shows how many ads that is. Taboola ads have no name of their own: the headline is the ad.
+
+- **Tags** and **Status** set the tags and status of the cloned ads. **Status** can keep each ad's own status.
+- **Ad text** changes the **Headline**, **Description**, and **Call to action**. The headline is also the ad's name in reports. Where the ads have different headlines, each keeps its own unless you set one.
+- **Destination** changes the **Website URL**. The campaign's tracking parameters are added to it.
+- **Ad details** changes the **Creative name** (seen in Realize and its reports) and **AI-generated content**. Turn the disclosure on when AI made the ad's image, video, or text.
+
+Where the ads have different settings, each one keeps its own unless you set a new one. Cloned ads reuse the original images and videos.
+
+When you clone an ad on its own, pick the destination **Campaign** in the same ad account.
+
+Click **Clone** at the bottom of the sheet when you're done. If something stops the clone, such as a required field that's empty, the sheet says why next to the **Clone** button.
+
+---
+
+## Clone results
+
+A **Clone finished** notification tells you when the clone is done. Open it from the notification bell to see **Clone results**.
+
+The **Clone results** dialog lists what was created for each clone: the campaign and its ads, each with the original it came from and its new Taboola ID. A status badge on each clone shows whether it's done.
+
+While a clone is still running, you don't have to wait for it: click **Run in background** at the bottom of the dialog, or close it. The clone keeps going, and you're notified when it's done.
+
+You can open the results again later from the notification bell. If a level of the clone is empty, the results say why. A clone only counts as failed when nothing was created.
