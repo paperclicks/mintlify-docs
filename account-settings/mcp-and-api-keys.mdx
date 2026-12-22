@@ -12,6 +12,10 @@ Each connected app acts as you, with the access you grant. An API key works in o
 
 The **Connect an AI app** card shows the **Server URL**. Click **Copy server URL**, then add that URL in your AI app as a custom MCP server or connector.
 
+<Frame>
+  ![The Connect an AI app card with the server URL, the app tabs and the steps for Claude](/images/mcp/connect-ai-app.png)
+</Frame>
+
 The card has setup steps for Claude, ChatGPT, Gemini, Hermes Agent, Perplexity, and Le Chat. Pick **Other app** if yours is not listed. Any app that takes a custom MCP server and signs in with OAuth can connect. If the app cannot sign in, create an API key instead.
 
 The usual flow:
@@ -22,11 +26,31 @@ The usual flow:
 
 When the connection succeeds, the app appears under **Connected apps**.
 
+Some apps limit who can add a custom connector:
+
+| App | What to know |
+|---|---|
+| **Claude** | Works on any plan. On Team and Enterprise, an Owner adds it first |
+| **ChatGPT** | Business, Enterprise, or Edu. On Pro it can look things up but not make changes |
+| **Gemini** | US only, 18 or older, with a personal Google account |
+| **Le Chat** | On team plans, only admins can add connectors |
+| **Hermes Agent** | On a server without a browser, use an API key instead |
+
+Once connected, try asking:
+
+- Which campaigns lost money yesterday?
+- Compare ROI by ad account this week vs last week
+- Pause ad sets with CPA over $40
+
 ## Choose write permissions
 
 The authorization screen at `/connect` always allows **View your data**: reports, campaigns, rules, and ad accounts.
 
 Turn on **Make changes** if the app should pause campaigns, edit budgets, bids, and rules. With **Make changes** on, **Where it can make changes** lists each platform and **TheOptimizer itself** (rules, automations, saved reports, share links, and account settings). Everything is ticked by default.
+
+<Frame>
+  ![The authorization screen, with Make changes on and a checkbox for each platform](/images/mcp/choose-write-access.png)
+</Frame>
 
 - Leave every item ticked to allow changes on all of them.
 - Untick a platform to block changes there. The app can still view that platform.
@@ -39,6 +63,10 @@ If the app is not verified by TheOptimizer, the screen says so. Continue only if
 ## View and remove connected apps
 
 **Connected apps** lists each app, its access, when it was connected, and when it was last used. Access reads as **View only**, **View and make changes**, or **View and make changes in** followed by the platforms you allowed.
+
+<Frame>
+  ![Connected apps and API keys, with the access each one has](/images/mcp/connected-apps-api-keys.png)
+</Frame>
 
 Click **Remove** to disconnect an app. Confirm in the dialog. The app loses access within a few minutes. To use it again, connect it again from the app.
 
