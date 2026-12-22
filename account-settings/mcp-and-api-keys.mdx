@@ -1,0 +1,65 @@
+---
+title: "MCP & API keys"
+description: "Connect an AI app to TheOptimizer over MCP, choose where it can make changes, review or remove connected apps, and create or revoke API keys."
+sidebarTitle: "MCP & API keys"
+---
+
+**Settings → MCP & API keys** is where you connect an AI app to TheOptimizer, see which apps already have access, and manage API keys for scripts and agents that cannot sign in. Open it from **Settings**, under **You**.
+
+Each connected app acts as you, with the access you grant. An API key works in one workspace.
+
+## Connect an AI app
+
+The **Connect an AI app** card shows the **Server URL**. Click **Copy server URL**, then add that URL in your AI app as a custom MCP server or connector.
+
+The card has setup steps for Claude, ChatGPT, Gemini, Hermes Agent, Perplexity, and Le Chat. Pick **Other app** if yours is not listed. Any app that takes a custom MCP server and signs in with OAuth can connect. If the app cannot sign in, create an API key instead.
+
+The usual flow:
+
+1. In the AI app, add a custom MCP server or connector and paste the server URL.
+2. Choose **Connect**. Sign in to TheOptimizer if asked.
+3. On the authorization screen, choose what the app can do, then click **Allow**.
+
+When the connection succeeds, the app appears under **Connected apps**.
+
+## Choose write permissions
+
+The authorization screen at `/connect` always allows **View your data**: reports, campaigns, rules, and ad accounts.
+
+Turn on **Make changes** if the app should pause campaigns, edit budgets, bids, and rules. With **Make changes** on, **Where it can make changes** lists each platform and **TheOptimizer itself** (rules, automations, saved reports, share links, and account settings). Everything is ticked by default.
+
+- Leave every item ticked to allow changes on all of them.
+- Untick a platform to block changes there. The app can still view that platform.
+- Untick every item, or turn **Make changes** off, to allow viewing only.
+
+Click **Allow** to finish. To leave without connecting, click **Cancel and go back to** the app.
+
+If the app is not verified by TheOptimizer, the screen says so. Continue only if you started the connection from an app you trust.
+
+## View and remove connected apps
+
+**Connected apps** lists each app, its access, when it was connected, and when it was last used. Access reads as **View only**, **View and make changes**, or **View and make changes in** followed by the platforms you allowed.
+
+Click **Remove** to disconnect an app. Confirm in the dialog. The app loses access within a few minutes. To use it again, connect it again from the app.
+
+## Create and revoke API keys
+
+**API keys** are for scripts and agents that cannot sign in. Each key works in one workspace.
+
+<Steps>
+  <Step title="Create a key">
+    Click **Create key**. Enter a **Name**, pick a **Workspace**, choose **Read only** or **Read and write**, and set **Expires after** (30 days, 90 days, 1 year, or no expiry). Click **Create key**.
+  </Step>
+  <Step title="Save the key">
+    TheOptimizer shows the key once. Click **Copy**, store it in a secrets manager, then click **Done**. If you lose the key, create a new one.
+  </Step>
+  <Step title="Revoke a key">
+    Click **Revoke** on the key and confirm. Anything using that key stops working within a minute. This cannot be undone.
+  </Step>
+</Steps>
+
+A key stops working if you lose access to its workspace. The list shows the key's name, a short hint, workspace, access, last used date, and expiry.
+
+<Warning>
+  Treat an API key like a password. Do not paste it into chat, email, or a public repo.
+</Warning>

@@ -577,6 +577,7 @@
               "account-settings/notifications",
               "account-settings/profile",
               "account-settings/security",
+              "account-settings/mcp-and-api-keys",
               "account-settings/billing"
             ],
             "icon": "user-gear"
