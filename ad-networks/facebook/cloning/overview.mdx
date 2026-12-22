@@ -54,6 +54,8 @@ The clone dialog copies the item with its ad sets and ads as they are. It asks o
 
 The destination starts on the item's own ad account. If that account is switched off, the destination starts empty and you pick another one, because a clone only goes into an ad account that's switched on.
 
+Cloned ad sets keep their existing **First conversion** count and **Incremental** attribution settings.
+
 ### Name variables
 
 Type `@` in any name field to insert a variable that's filled in for each copy. The counters come first, then the item's own details:
@@ -111,9 +113,9 @@ Changes on this tab apply to every ad set in the copy. The tab shows how many ad
 
 - **Ad set names**, **Tags** and **Status** set the name, tags and status of every copied ad set. **Status** can keep each ad set's own status.
 - The cards below them hold the ad set settings:
-  - **Conversions**: where the ad sets convert and what they optimize for.
+  - **Conversions**: where the ad sets convert and what they optimize for. Click **Show More Options** to set **Attribution model** (`Standard` or `Incremental`) and **Conversion count** (`All conversions` or `First conversion`). **Incremental** is unavailable when an ad set or its campaign uses a bid cap. Switch the bid strategy to cost per result goal, highest volume, or min ROAS to use it. When the selected ad sets have different values, the field shows **Mixed** until you choose one.
   - **Budget & Schedule**: the ad sets' budget, bidding, spending limits and hours.
-  - **Audience**: locations, demographics and custom audiences. A long ZIP code list shows as one row with its total, and is cloned with the ad set.
+  - **Audience**: locations, demographics and custom audiences. A list of 20 or more ZIP codes shows as one row with its total, and is cloned with the ad set. A Meta location cluster appears as **Bulk locations saved in Facebook** and stays attached when you clone.
   - **Beneficiary**: who the ads in the European Union benefit, and who pays for them.
   - **Placements**, and **Devices and platforms**.
 
