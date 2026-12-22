@@ -175,7 +175,13 @@
                       "ad-networks/tiktok/campaign-uploader/getting-started",
                       "ad-networks/tiktok/campaign-uploader/build-a-campaign",
                       "ad-networks/tiktok/campaign-uploader/variations",
-                      "ad-networks/tiktok/campaign-uploader/publish-and-templates"
+                      "ad-networks/tiktok/campaign-uploader/publish-and-templates",
+                      {
+                        "group": "Cloning Campaigns, Ad Groups & Ads",
+                        "pages": [
+                          "ad-networks/tiktok/cloning/overview"
+                        ]
+                      }
                     ]
                   }
                 ]
