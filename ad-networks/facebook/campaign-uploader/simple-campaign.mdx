@@ -164,8 +164,49 @@ The Audience Controls section defines who sees your ads. Each audience group car
 
 **Locations:**
 
-- **Include** — add countries, regions, cities, or postal codes. Use the **Location Variant** field to apply a location preset (e.g., "Worldwide, country_group" to target all countries at once) or search and select specific locations.
+- **Include** — add countries, regions or cities, or [a list of ZIP codes](#add-zip-codes-in-bulk). Use the **Location Variant** field to apply a location preset (e.g., "Worldwide, country_group" to target all countries at once) or search and select specific locations.
 - **Exclude** — remove specific locations from your targeting. Useful for blocking countries where you are not set up to take orders, or removing existing customer locations from a prospecting campaign.
+
+#### Add ZIP codes in bulk
+
+Paste a ZIP code list or upload it as a CSV, to include those ZIP codes or exclude them.
+
+<Steps>
+  <Step title="Open the dialog">
+    Under **Include** or **Exclude**, click **Add ZIP codes in bulk**.
+  </Step>
+  <Step title="Add your list">
+    Paste the ZIP codes, one per line, or click **Upload CSV**. **Example CSV** downloads a file you can fill in.
+  </Step>
+  <Step title="Add them to the ad set">
+    Click **Add ZIP codes**. TheOptimizer checks each one with Facebook and adds the ones Facebook knows. Any others are listed in the dialog and not added.
+  </Step>
+</Steps>
+
+<Frame>
+  <img src="/images/facebook/zip-codes-bulk-dialog.png" alt="Add ZIP codes in bulk dialog with a pasted list of 60 ZIP codes, the accepted formats and the Ask Jade field" />
+</Frame>
+
+Each line can be in any of these formats:
+
+| Format | Example |
+|---|---|
+| Facebook ZIP key | `US:01420` |
+| ZIP code and country | `01420,US` |
+| US ZIP code | `01420` |
+| Other countries | `CA:M5V` |
+
+A `ZIP code,Country` header row is fine. An ad set takes up to 50,000 ZIP codes.
+
+**No list yet?** Type an area under **Let Jade find the ZIP codes**, such as "15 miles around Austin, TX", and click **Ask Jade**. Jade replies with a list to paste into the dialog.
+
+From 20 ZIP codes on, the ad set shows them as one row with the total. Use **Download CSV** to save the list, **Show list** to see the ZIP codes or remove single ones, and **×** to remove them all.
+
+If you load an existing ad set with a very large ZIP code list, you may see a **Bulk locations saved in Facebook** row instead. Facebook keeps that list and doesn't share the ZIP codes in it. The new ad set targets the same locations. To see or download the list, open the ad set in Ads Manager.
+
+<Note>
+  ZIP codes aren't available for campaigns in a Special Ad Category.
+</Note>
 
 **Age** — drag the Age Variant slider to set your minimum and maximum target age (18–65+).
 
