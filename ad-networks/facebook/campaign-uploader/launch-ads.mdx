@@ -1,0 +1,140 @@
+---
+title: "Launch ads"
+description: "Create Facebook ads in bulk from a sheet. Add creatives, existing posts, or catalog product sets, fill campaign, ad set, and ad fields, then publish."
+sidebarTitle: "Launch ads"
+---
+
+**Launch ads** is a sheet for creating Facebook ads in bulk. Each row is one ad. You pick the campaign and ad set for that ad, fill the ad fields, and publish.
+
+Use **Simple** (Launch ads) when you want to bulk-upload new ads or ad sets into existing campaigns, or draft new campaigns and ad sets quickly in a sheet. Use **Advanced** (Campaign Creator) when you want to build new campaigns from scratch, in bulk, or across multiple ad accounts. See [Getting started](/ad-networks/facebook/campaign-uploader/getting-started).
+
+---
+
+## Open Launch ads
+
+<Steps>
+  <Step title="Open Campaigns › Manage">
+    In the left-hand navigation, go to **Campaigns › Manage**.
+  </Step>
+  <Step title="Open Create › Simple">
+    Click **Create**, then **Simple**. **Simple** is marked **NEW**. The Launch ads sheet opens.
+  </Step>
+</Steps>
+
+Other ad networks keep their single **Create** button.
+
+---
+
+## Choose the ad network, ad account, and ad setup
+
+The header has three pickers:
+
+| Picker | What you set |
+|---|---|
+| Ad network | The ad network this sheet launches to |
+| **Ad account** | The Facebook ad account that receives the campaigns, ad sets, and ads |
+| **Ad setup** | What the ads in this draft are made from |
+
+**Ad setup** applies to the whole draft. Pick one:
+
+- **New ads** (**Create ad**) — upload or pick images and videos, and set ad text per row.
+- **Existing posts** (**Existing post** or **Use existing post**) — select existing Facebook Page posts to run as ads. You set only **Ad name** and **Ad status**.
+- **Catalog** — select a product set from your catalog. The ad uses that product set in place of uploaded media.
+
+---
+
+## Add ads to the sheet
+
+Open the **Add ads** toolbar menu, or drop files onto the page.
+
+| Option | What it does |
+|---|---|
+| **Media Library** | Pick creatives already stored in your Media Library |
+| **Upload files** | Upload images or videos from your computer |
+| **Google Drive** | Pull creatives from connected Google Drive folders |
+| **Import a spreadsheet (CSV or TSV)** | Map columns from a file into sheet rows |
+| **Paste rows** | Select a cell, then press `⌘V` or `Ctrl+V` |
+| **Add a blank ad** | Insert an empty row to fill in manually |
+
+See [Media Library](/creative-library/guide) and [Google Drive](/integrations/google-drive).
+
+---
+
+## Fill the sheet
+
+The grid has these columns:
+
+| Column | What it holds |
+|---|---|
+| **Creative**, **Post**, or **Product set** | The creative for new ads, the Page post for existing posts, or the product set for catalog ads |
+| **Campaign** | The campaign the ad belongs to. Pick an existing campaign, or draft a new one |
+| **Ad set** | The ad set the ad belongs to. Pick an existing ad set, or draft a new one |
+| **Ad** | The ad fields for that row |
+
+For new ads and catalog ads, the **Ad** column holds **Ad name**, **Primary text**, **Headline**, **Description**, **Call to action**, **Landing page**, **Facebook Page**, and **Ad status**.
+
+For existing posts, the **Ad** column holds **Ad name** and **Ad status**. The post already has its own media and text.
+
+### Ad formats
+
+On a new-ads row, set the format on the **Creative** cell:
+
+- **Single** — one image or video on the ad
+- **Carousel** — several images or videos that people swipe through
+- **Flexible** — Meta picks the best creative per person. Available for Sales and App promotion campaigns only
+
+See [Ad formats](/ad-networks/facebook/campaign-uploader/ad-formats) for how these formats work in the Campaign Creator.
+
+---
+
+## Use the toolbar
+
+After the sheet has ads, the toolbar includes:
+
+- **Undo** / **Redo** — reverse or restore the last sheet change
+- **Grid** / **Previews** — switch between the sheet grid and ad previews
+- **Expand all** / **Collapse all** — open or close the extra ad fields under each row
+- **Group** — a two-step dialog that groups uploaded images and videos into ads, and ads into ad sets
+- **Search ads** — find ads on the sheet
+- Keyboard shortcuts — open the shortcuts list from the toolbar
+
+---
+
+## Edit several ads at once
+
+Select multiple rows. A bulk selection bar appears with:
+
+- **Edit** — open the Bulk Edit dialog and change the selected ads together
+- **Group** — group the selected ads
+- Clone the selected ads
+- **Delete** — remove the selected ads from the sheet
+
+---
+
+## Write ad text with AI
+
+On **Primary text**, **Headline**, or **Description**, click **Write**. Launch ads generates three suggestions. You can add an optional instruction before it writes.
+
+Click **Use** to fill the field, or click **+** to add a variation. The AI review bar then lets you keep or drop the generated texts.
+
+<Note>
+  Write with AI uses your workspace's AI credits.
+</Note>
+
+---
+
+## Presets, drafts, and launched history
+
+**Presets** fill campaign, ad set, and ad settings you reuse. See [Campaign presets](/ad-networks/facebook/campaign-uploader/presets).
+
+**Drafts** save on the server as you work. Open **Drafts** to return to a sheet you have not published.
+
+**Launched** is the history drawer of past launches. Clone a past launch into a new draft when you want to reuse that sheet.
+
+---
+
+## Publish
+
+Click **Publish** to open the checkout dialog. The dialog validates each campaign. If a field is missing or invalid, it highlights the exact cell to fix.
+
+While ads are publishing, click **Continue in background** to close the dialog and keep working. Track the launch in **Launched**.

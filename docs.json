@@ -87,6 +87,7 @@
                 "group": "Campaign Creator",
                 "pages": [
                   "ad-networks/facebook/campaign-uploader/getting-started",
+                  "ad-networks/facebook/campaign-uploader/launch-ads",
                   "ad-networks/facebook/campaign-uploader/use-cases",
                   "ad-networks/facebook/campaign-uploader/vs-ads-manager",
                   "ad-networks/facebook/campaign-uploader/simple-campaign",
