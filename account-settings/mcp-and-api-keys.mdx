@@ -1,6 +1,6 @@
 ---
 title: "MCP & API keys"
-description: "Connect an AI app to TheOptimizer over MCP, choose where it can make changes, review or remove connected apps, and create or revoke API keys."
+description: "Connect an AI app to TheOptimizer over MCP, install the plugin, choose where it can make changes, review or remove connected apps, and create or revoke API keys."
 sidebarTitle: "MCP & API keys"
 ---
 
@@ -23,6 +23,7 @@ The usual flow:
 1. In the AI app, add a custom MCP server or connector and paste the server URL.
 2. Choose **Connect**. Sign in to TheOptimizer if asked.
 3. On the authorization screen, choose what the app can do, then click **Allow**.
+4. In ChatGPT or Claude Code, also [install TheOptimizer plugin](#install-theoptimizer-plugin), so the app knows what each ad network accepts.
 
 When the connection succeeds, the app appears under **Connected apps**.
 
@@ -31,7 +32,6 @@ Some apps limit who can add a custom connector:
 | App | What to know |
 |---|---|
 | **Claude** | Works on any plan. On Team and Enterprise, an Owner adds it first |
-| **ChatGPT** | Business, Enterprise, or Edu. On Pro it can look things up but not make changes |
 | **Gemini** | US only, 18 or older, with a personal Google account |
 | **Le Chat** | On team plans, only admins can add connectors |
 | **Hermes Agent** | On a server without a browser, use an API key instead |
@@ -41,6 +41,36 @@ Once connected, try asking:
 - Which campaigns lost money yesterday?
 - Compare ROI by ad account this week vs last week
 - Pause ad sets with CPA over $40
+
+## Install TheOptimizer plugin
+
+MCP gives your AI app access to TheOptimizer. The plugin teaches it how to use that access well.
+
+It has launch guides for Facebook, TikTok, Taboola, and Outbrain, with the fields and formats each network accepts. Your AI app uses them to check a campaign before it launches. If a network refuses something, the app can tell you which field is wrong and how to fix it, so you can continue instead of getting stuck on a generic error.
+
+The plugin includes the connection to TheOptimizer. If you start with the plugin, you don't need to add the server URL yourself.
+
+The plugin is hosted on [GitHub](https://github.com/paperclicks/theoptimizer-plugin/releases/tag/v0.3.0).
+
+<Tabs>
+  <Tab title="ChatGPT">
+    1. Open the [plugin page](https://github.com/paperclicks/theoptimizer-plugin/releases/tag/v0.3.0) and download `theoptimizer-chatgpt-plugin.zip` under **Assets**. Don't use the **Source code** files.
+    2. In ChatGPT on the web, open **Plugins**, select **Add ZIP file**, and choose the file you downloaded.
+    3. Connect TheOptimizer and sign in when asked. Then choose the workspace and where the app can make changes.
+
+    In a company workspace, an admin may need to allow plugin uploads first.
+  </Tab>
+  <Tab title="Claude Code">
+    1. Run these two commands, one at a time. You don't need to download anything:
+
+       ```
+       /plugin marketplace add paperclicks/theoptimizer-plugin
+       /plugin install theoptimizer@theoptimizer
+       ```
+
+    2. Run `/mcp`, choose **theoptimizer**, and sign in. Then choose the workspace and where Claude can make changes.
+  </Tab>
+</Tabs>
 
 ## Choose write permissions
 
