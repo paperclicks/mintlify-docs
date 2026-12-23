@@ -102,9 +102,21 @@ After the sheet has ads, the toolbar includes:
 - **Undo** / **Redo** — reverse or restore the last sheet change
 - **Grid** / **Previews** — switch between the sheet grid and ad previews
 - **Expand all** / **Collapse all** — open or close the extra ad fields under each row
-- **Group** — a two-step dialog that groups uploaded images and videos into ads, and ads into ad sets
+- **Group** — group uploaded images and videos into ads, split ads across ad sets, and spread ad sets across several campaigns
 - **Search ads** — find ads on the sheet
 - Keyboard shortcuts — open the shortcuts list from the toolbar
+
+### Group ads across ad sets and campaigns
+
+Click **Group** in the toolbar, or select rows and click **Group** in the bulk bar, to open the **Group ads** dialog.
+
+1. Choose a **Creative format** (**Standard**, **Flexible ad**, or **Carousel**).
+2. Under **Group ads in**, pick **One ad set** or **Several ad sets** and set how many ads go into each ad set.
+3. Under **Group ad sets in**, pick **One campaign** or **Several campaigns** and set how many ad sets go into each campaign. **Several campaigns** is available when your grouping creates more than one ad set. When grouping creates only one ad set, **Several campaigns** is disabled and the dialog explains why.
+4. Review **How it publishes** on the right. When you split across several campaigns, each campaign shows its `current` or `new` badge, its budget, and its ad sets. The footer counts total campaigns.
+5. Click **Apply**. The entire change is one **Undo** step.
+
+The current campaign fills first. Extra campaigns are numbered clones of the campaign and ad set your ads are already in. New ad sets and campaigns always clone the ones the ads are already in. Each cloned campaign carries the same budget as the source campaign. For example, three campaigns at USD 150/day can spend USD 450/day. **How it publishes** shows that budget on each campaign before you click **Apply**. A running ad set stays in its original campaign, and its ads get a new ad set in the cloned campaign. A drafted ad set moves with its ads. Reopening **Group ads** keeps ads in the campaigns they are already in. If a clone source cannot be read, nothing changes and the dialog explains why. To clone a different campaign or apply a preset, use the **Campaign** and **Ad set** cells on the sheet.
 
 ---
 
