@@ -1,0 +1,129 @@
+---
+title: "Cloning Campaigns, Ad Groups & Ads"
+description: "Clone Google Ads campaigns, ad groups, and ads, one at a time or in bulk, and change budget, bidding, keywords, audiences, ad text, and final URL in Edit & Clone before the clones are created."
+sidebarTitle: "Cloning"
+---
+
+Clone Google Ads campaigns, ad groups, and ads from the Campaign Manager. You can clone an item as it is, or use **Edit & Clone** to change its settings before the clones are created.
+
+Edit & Clone works with Search, Performance Max, Display, Demand Gen, Shopping, and App campaigns. You only see the settings your campaigns have. For example, keywords show for Search and Display, and asset groups show for Performance Max.
+
+---
+
+## When to use cloning
+
+- **Move a winner to another ad account.** Clone the campaign into the new account and change its budget and bidding in the same step.
+- **Test a new audience, ad text, or landing page.** Clone a campaign that works and change only what you want to test.
+- **Clone several campaigns at once.** Select them together and make each change once for all of them.
+
+---
+
+## Single vs. bulk cloning
+
+**Single clone**: hover over a campaign, ad group, or ad in the Campaign Manager and click **Clone** below its name. In the dialog, click **Clone** to clone the item as it is, or **Edit & Clone** to change its settings first.
+
+**Bulk clone**: check the boxes on several campaigns, ad groups, or ads, then choose the clone action in the bulk action bar at the bottom of the screen. If you don't see it, click **⋯** in the bar. The sheet opens with every item you selected.
+
+<Frame>
+  <img src="/images/google-ads/cloning/bulk-select-campaigns.png" alt="Three Google Ads campaigns selected in the Campaign Manager, with Clone Campaign in the bulk action bar menu" />
+</Frame>
+
+You can edit ad groups and ads for up to 20 campaigns at a time. Above that, their ad groups and ads are cloned as they are.
+
+---
+
+## Where the clones go
+
+| You clone | Where it can go |
+| --- | --- |
+| **Campaign** | The same ad account or another Google Ads ad account. |
+| **Ad group** | The same campaign or another campaign in the same ad account. |
+| **Ad** | An existing ad group or a new one, in the same ad account. |
+
+To clone an ad group or an ad into another ad account, clone its campaign.
+
+The destination campaign must be the same type. For example, an ad group from a Search campaign can't go into a Display campaign.
+
+<Note>
+Audience lists, shared lists, and conversion actions can belong to one ad account. When you clone a campaign into another ad account, the ones that account can't use are left out and listed in **Clone results**. A Shopping campaign needs a Merchant Center account that the destination ad account can use.
+</Note>
+
+---
+
+## Edit & Clone
+
+The sheet has three tabs: **Campaign**, **Ad groups**, and **Ads**. A change on a tab applies to every item of that level in the clone. When you clone an ad group or an ad, the sheet shows only the levels you're cloning.
+
+Settings that all the selected items share are filled in. Where they differ, each item keeps its own value unless you set a new one.
+
+### Campaign tab
+
+<Frame>
+  <img src="/images/google-ads/cloning/bulk-clone-campaign-tab.png" alt="Clone 3 campaigns sheet on the Campaign tab with the Account & copies and Budget cards open" />
+</Frame>
+
+| Card | What it changes |
+| --- | --- |
+| **Campaign name** | How the cloned campaigns are named. Type `@` to insert a token. |
+| **Tags** | The clones' tags in TheOptimizer. |
+| **Account & copies** | The **Destination Account**, the **Number of copies**, and the **Campaign Status** the clones start in. |
+| **Budget** | An **Average daily** or **Campaign total** budget. **Adjust Budget** changes it from the original campaign's budget. |
+| **Bidding** | The bid strategy with its targets, and the conversion goals. |
+| **Products** | The Merchant Center account and feed label, and the campaign priority. For campaigns with a product feed. |
+| **Networks** | Google Search Partners and the Google Display Network, for Search campaigns. |
+| **Locations & languages** | Included and excluded locations, presence or interest, and languages. |
+| **Negative keywords** | Campaign negative keywords and negative keyword lists. |
+| **Schedule & devices** | Start and end date, ad schedule, and device bid adjustments. |
+| **Google AI** | AI Max for Search campaigns, and final URL expansion for Performance Max. |
+| **Assets** | Sitelinks, callouts, structured snippets, and calls. |
+| **URL options** | Tracking template, final URL suffix, and custom parameters. |
+| **EU political ads** | Whether the campaign contains political advertising in the EU. |
+| **Rules** | Which of the campaign's [rules](/automation/rules-guide) the clones get. |
+
+<Warning>
+Check **Campaign Status** before you clone. When you clone several campaigns, it starts as **Active**, so the clones start running as soon as they're created. Pick **Paused** to review them first.
+</Warning>
+
+<Frame>
+  <img src="/images/google-ads/cloning/bulk-clone-bidding.png" alt="Clone 3 campaigns sheet with the Bidding card open, showing Mixed where the campaigns' bid strategies differ" />
+</Frame>
+
+- A campaign that uses a budget shared with other campaigns has no budget of its own. Give the clone its own budget in the **Budget** card.
+- Each campaign type allows its own bid strategies. If one of the selected campaigns can't use the strategy you pick, the sheet tells you.
+- If the original campaign's end date has passed, pick a new end date or none.
+
+### Ad groups tab
+
+<Frame>
+  <img src="/images/google-ads/cloning/bulk-clone-ad-groups-tab.png" alt="Clone 3 campaigns sheet on the Ad groups tab, applied to all 10 ad groups" />
+</Frame>
+
+- **Ad group names**, **Tags**, and **Status** set the name, tags, and status of every cloned ad group.
+- **Bids & ad rotation** changes the default max CPC, target CPA, target ROAS, and ad rotation.
+- **Keywords** changes the keywords and negative keywords.
+- **Audience** changes the segments, exclusions, and demographics.
+- **Channels, locations & languages** shows for Demand Gen, which keeps these settings on its ad groups.
+- **Asset group** changes a Performance Max asset group's final URL, display path, headlines, long headlines, descriptions, business name, and call to action.
+- **Signals** changes a Performance Max asset group's audience signals and search themes.
+- **URL options** sets tracking for the ad group's ads.
+
+### Ads tab
+
+<Frame>
+  <img src="/images/google-ads/cloning/bulk-clone-ads-tab.png" alt="Clone 3 campaigns sheet on the Ads tab, applied to all 9 ads, with the Texts card open" />
+</Frame>
+
+- **Tags** and **Status** set the tags and status of every cloned ad.
+- **Texts** changes the headlines, descriptions, and the other texts the ads have.
+- **Destination** changes the final URL, mobile final URL, and display path.
+- **URL options** sets tracking for these ads.
+
+Images and videos are cloned as they are.
+
+Click **Clone** at the bottom of the sheet when you're done. If something stops the clone, the sheet says why.
+
+---
+
+## Clone results
+
+A **Clone finished** notification tells you when the clone is done. Open it from the notification bell to see **Clone results**, which lists what was created and any setting Google didn't accept.

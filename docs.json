@@ -132,6 +132,12 @@
                       "ad-networks/google-ads/campaign-uploader/campaign-launcher",
                       "ad-networks/google-ads/campaign-uploader/build-a-campaign"
                     ]
+                  },
+                  {
+                    "group": "Cloning Campaigns, Ad Groups & Ads",
+                    "pages": [
+                      "ad-networks/google-ads/cloning/overview"
+                    ]
                   }
                 ]
               },
