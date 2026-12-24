@@ -1,0 +1,139 @@
+---
+title: "Cloning Campaigns, Ad Sets & Ads"
+sidebarTitle: "Cloning"
+description: "Clone NewsBreak campaigns, ad sets, and ads, one at a time or in bulk, and edit budget, schedule, bidding, surfaces, audience, ad text, destination, and tracking in Edit & Clone before the clones are created."
+---
+
+Clone NewsBreak campaigns, ad sets, and ads from the Campaign Manager. You can clone an item as it is, or use **Edit & Clone** to change its settings before the clones are created. NewsBreak has three levels: **Campaign**, **Ad sets**, and **Ads**.
+
+---
+
+## When to use cloning
+
+- **Move a winning campaign to another NewsBreak ad account.** Clone the campaign into the new account and pick that account's conversion event in the same step.
+- **Test new bids, surfaces, audiences, ad text, or landing pages.** Clone a campaign, ad set, or ad that works and change only what you want to test.
+- **Clone several campaigns, ad sets, or ads at once.** Select them together and make each change once for all of them.
+- **Clone winning ads on their own.** Clone them into the same ad set, another existing ad set, or a new ad set.
+
+---
+
+## Single vs. bulk cloning
+
+**Single clone**: hover over a campaign, ad set, or ad in the Campaign Manager and click **Clone**. Choose **Clone** to clone it as it is, or **Edit & Clone** to adjust settings first. When you clone an ad, the dialog starts on its own ad set.
+
+**Bulk clone**: select multiple campaigns, ad sets, or ads in the Campaign Manager and click **Clone** in the bulk action bar at the bottom of the screen. The **Edit & Clone** sheet opens with the campaigns, ad sets, or ads you selected.
+
+---
+
+## Where the clones go
+
+| You clone | Where it can go |
+| --- | --- |
+| **Campaign** | The same NewsBreak ad account or another NewsBreak ad account. |
+| **Ad set** | The same campaign or another campaign with the same objective in the same ad account. |
+| **Ad** | The same ad set, another existing ad set, or a new ad set in a matching-objective campaign in the same ad account. |
+
+An ad set or an ad stays in its own ad account. To clone an ad set or an ad into another ad account, clone its campaign.
+
+Conversion events belong to the destination ad account. When you clone into another ad account, pick a conversion event from that account.
+
+---
+
+## Edit & Clone
+
+The sheet has three tabs: **Campaign**, **Ad sets**, and **Ads**. A change on a tab applies to each item of that level in the clone. When you clone an ad set or an ad, the sheet shows only the levels you are cloning.
+
+Settings that the selected campaigns, ad sets, or ads share are filled in. Where they differ, each campaign, ad set, or ad keeps its own value unless you set a new one.
+
+### Campaign tab
+
+| Field | What it changes |
+| --- | --- |
+| **Campaign name** | How the cloned campaigns are named. Type `@` to insert a token. |
+| **Tags** | The clones' tags in TheOptimizer. |
+| **Rules** | Which of the campaign's [rules](/automation/rules-guide) the clones get. Shown when the campaign has rules. |
+| **Destination Account** | The NewsBreak ad account the cloned campaigns go into. |
+| **Number of copies** | How many clones to create of each selected campaign. |
+| **Campaign Status** | Whether the cloned campaigns start **Active** or **Paused**. |
+
+### Ad sets tab
+
+Changes on this tab apply to each ad set in the clone.
+
+#### Budget & schedule
+
+- **Budget type** is **Daily** or **Lifetime**.
+- **Budget** is the amount each cloned ad set spends.
+- **Schedule** sets the start and end dates. An ad set without an end date shows none.
+- **Hours** is a weekly hour grid for the hours each cloned ad set runs.
+
+#### Bidding & optimization
+
+- **Bid type** shows only the bid types NewsBreak accepts for the campaign's objective, and flags older bid types NewsBreak no longer accepts. The same objective filtering also applies in the NewsBreak Campaign Creator.
+- **Bid** is the amount for bid types that take one.
+- **Target ROAS** is the return the cloned ad sets aim for.
+- **Conversion event** is the event the cloned ad sets optimize for. Pick one from the destination ad account.
+- **Count conversions** sets how NewsBreak counts conversions.
+- **Delivery** sets how the cloned ad sets spend.
+
+#### App
+
+For app traffic campaigns, enter the **Google Play package** and **App Store URL**. NewsBreak does not return app details on read, so enter them again before cloning.
+
+#### Surfaces
+
+Leave **All surfaces** on, or pick **NewsBreak**, **Scoopz**, and **Premium partners** (all, gaming, or non-gaming). An ad set that runs only in Newsletter stays there.
+
+#### Audience
+
+- **Locations** and **Excluded locations** include or exclude states, cities, zips, and DMAs.
+- **Age**, **Gender**, **Languages**, **Interests**, **Operating systems**, **Networks**, **Manufacturers**, and **Carriers** set who the cloned ad sets reach.
+
+### Ads tab
+
+Changes on this tab apply to each ad in the clone.
+
+- **Ad text** changes the **Headline**, **Description**, **Call to action**, and **Brand name**.
+- **Destination** changes the **Website URL**.
+- **Tracking** changes the **Click tracking URLs** and **Impression tracking URLs**.
+
+Click **Clone** at the bottom of the sheet when you are done.
+
+---
+
+## Pre-send checks
+
+Before the clones are sent, the sheet shows a clear warning when:
+
+- **Ended ad sets** have an end date that has already passed. Turn on **Schedule** and set a new end date.
+- **Bid types** NewsBreak no longer accepts for the campaign's objective are still on an ad set. Pick a bid type the objective takes.
+- **Conversion events** are missing, or the conversion event is absent in the destination ad account. Pick an event from that account.
+- **App IDs** are missing on app traffic campaigns. Enter the Google Play package, the App Store URL, or both.
+
+---
+
+## Clone results
+
+A **Clone finished** notification tells you when the clone is done. Open it from the notification bell to see **Clone results**.
+
+The **Clone results** dialog lists what was created for each clone: the campaign, its ad sets, and its ads, each with the original it came from and its new NewsBreak ID. Each created item has a grey outlined level badge with NewsBreak's icon for that level.
+
+When you clone one campaign, ad set, or ad, that source appears as a plain section in the dialog. Errors and warnings appear as plain sections too.
+
+When you bulk clone several campaigns, ad sets, or ads at once, each source appears as a collapsed card. The card header shows an outcome pill: **Done**, **Partly failed**, **Failed**, **Not cloned**, or **Running**. Sources with problems sort to the top so you can spot issues first. Click a card to expand its created items and any error details.
+
+While a clone is still running, you don't have to wait for it: click **Run in background** at the bottom of the dialog, or close it. The clone keeps going, and you're notified when it's done.
+
+You can open the results again later from the notification bell. If a level of the clone is empty, the results say why. A clone only counts as failed when nothing was created.
+
+### Retry a failed clone
+
+If a clone fails or partly fails, click **Retry** on the failed clone notification in the notification bell or at the bottom of the **Clone results** dialog. You can click **Retry** from any page in the app.
+
+The clone form reopens with:
+
+- **Only what failed:** only the failed campaigns, ad sets, or ads are selected, with the clone count set to how many failed.
+- **Your previous edits restored:** names, destination account, status, schedule, budget, rules, tags, edited settings, and destination or new ad set are already filled in.
+- **Why it failed:** a **Why it failed** notice at the top of the form lists the failure reasons so you can see what to fix before cloning again.
+
+If part of the clone was already created before it failed, the form notes that cloning again creates a new clone and leaves what was already created in place. If different sources failed different numbers of times, check the clone count before submitting. Clones started before the Retry update have no saved form and reopen from the original instead.
