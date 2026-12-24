@@ -7,22 +7,18 @@ import { ArcadePopoutModal } from '/snippets/arcade-popout-modal.mdx';
 
 import { ArcadeVideoButton } from '/snippets/arcade-video-button.mdx';
 
-If all your ad accounts for a given network share the same currency, that currency symbol appears next to the cost figure in the Totals Bar and throughout the table.
+When all selected ad accounts share the same currency, amounts use that currency throughout the campaign, ad set / ad group, or ad table and in the Totals row.
 
-If you have accounts in **multiple currencies**, TheOptimizer does not perform automatic currency conversion. Instead:
+When the selected ad accounts use different currencies, the Totals row shows the row count on the left, for example `Total: 1,992`, and **Money in `<currency>`** on the right. `<currency>` is the organization's reporting currency.
 
-- The Totals Bar adds the raw values together regardless of currency
-- An asterisk (`*`) replaces the currency symbol
-- Hovering over the asterisk shows a tooltip confirming that multiple currencies are present
+Hover **Money in `<currency>`** to read why. Because those ad accounts use different currencies, the money in the Totals row is converted to that currency at the latest daily rate. Each campaign, ad set / ad group, or ad row above keeps its own account's currency.
 
-<Warning>
-  When accounts in multiple currencies are selected, treat the Totals Bar as a directional indicator — not an exact financial figure. For precise reporting, use the **Ad Accounts** filter to narrow down to accounts that share a single currency before reading the totals.
-</Warning>
+Filter by currency tag when you want unconverted figures in a single currency. See [Filtering by Currency Tag](#filtering-by-currency-tag).
 
 ---
 
 ## Filtering by Currency Tag
 
-Every ad account is automatically tagged with its currency when connected. You can use this tag in the **Ad Accounts** filter to instantly scope the view to a single currency — for example, selecting only `USD` accounts before running a report.
+Every ad account is automatically tagged with its currency when connected. You can use this tag in the **Ad Accounts** filter to instantly scope the view to a single currency, for example selecting only `USD` accounts before running a report. That filter is useful when you want unconverted figures in one currency.
 
 To add or customise account tags, go to **Integrations → Ad Network → Ad Accounts**.

@@ -22,7 +22,13 @@ The bell shows the notifications for the workspace you're in, plus those about t
 
 {/* TODO: screenshot — top bar notification area with an unread badge and the notification panel open */}
 
-Open the panel to see the full list. Selecting a notification expands it to show which integration or ad account is affected and what went wrong, so you can go straight to the connection that needs attention instead of checking each integration in turn. Notifications can be cleared once you have dealt with them.
+Open the bell to see your alerts grouped by topic: **Account issues**, **Clones**, **Scheduled**, and **Updates**. Each topic row shows its newest notification preview, its unread count, and what needs attention. **Account issues** uses `still open`, **Clones** uses `with errors`, and **Scheduled** uses `failed`. Each topic loads and counts on its own, so high-volume topics such as scheduled runs or clones do not bury account issues.
+
+Click a topic row to open it. Inside an open topic, **Show more** loads older notifications and **Show less** closes the topic. Each topic also has **Mark all as read** and **Archive all**. **Archive all** asks you to confirm with **Archive all?**, and snoozed notifications stay snoozed.
+
+A list with only one topic is not grouped, and a topic with a single notification shows as a plain row. Grouping applies in **Inbox**, **Unread**, **Snoozed**, and **Archived**.
+
+Selecting a notification expands it to show which integration or ad account is affected and what went wrong, so you can go to the connection that needs attention. Notifications can be cleared once you have dealt with them.
 
 <Tip>
   Clear the notification panel before you read performance numbers, not after. If an integration stopped syncing, the metrics you are about to optimize against are incomplete — and you would be tuning rules based on data that never arrived.
