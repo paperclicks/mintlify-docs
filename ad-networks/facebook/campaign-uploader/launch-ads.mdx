@@ -1,23 +1,38 @@
 ---
-title: "Launch ads"
-description: "Create Facebook ads in bulk from a sheet. Add creatives, existing posts, or catalog product sets, fill campaign, ad set, and ad fields, then publish."
-sidebarTitle: "Launch ads"
+title: "Ads Uploader overview"
+description: "Create Facebook ads in bulk from a sheet: add your creatives, choose existing or new campaigns and ad sets, fill in the ads, and publish."
+sidebarTitle: "Overview"
 ---
 
-**Launch ads** is a sheet for creating Facebook ads in bulk. Each row is one ad. You pick the campaign and ad set for that ad, fill the ad fields, and publish.
+The **Ads Uploader** is a sheet for creating Facebook ads in bulk. Each row is one ad. You add your creatives, choose the campaign and ad set, fill in the ad text, and publish. In the app it opens from **Create › Simple**. Earlier updates call it **Launch ads**.
 
-Use **Simple** (Launch ads) when you want to bulk-upload new ads or ad sets into existing campaigns, or draft new campaigns and ad sets quickly in a sheet. Use **Advanced** (Campaign Creator) when you want to build new campaigns from scratch, in bulk, or across multiple ad accounts. See [Getting started](/ad-networks/facebook/campaign-uploader/getting-started).
+<CardGroup cols={2}>
+  <Card title="Add ads to existing campaigns" icon="plus" href="/ad-networks/facebook/ads-uploader/existing-campaigns">
+    Put new creatives in a campaign and ad set you already have.
+  </Card>
+  <Card title="Split ads into ad sets" icon="object-group" href="/ad-networks/facebook/ads-uploader/split-into-ad-sets">
+    Choose how many ads go in each ad set.
+  </Card>
+  <Card title="Create campaigns from new ads" icon="rocket" href="/ad-networks/facebook/ads-uploader/new-campaigns">
+    Copy a campaign's settings, change what you need, and launch one or several new campaigns.
+  </Card>
+  <Card title="Edit ads in bulk" icon="pen-to-square" href="/ad-networks/facebook/ads-uploader/bulk-edit">
+    Set the campaign, ad set, ad text, and landing page for many ads at once.
+  </Card>
+</CardGroup>
+
+To test many combinations of audiences and budgets, or to launch on several ad accounts, use the Campaign Creator. See [Simple or Advanced: which one to use](/ad-networks/facebook/campaign-uploader/simple-or-advanced).
 
 ---
 
-## Open Launch ads
+## Open the Ads Uploader
 
 <Steps>
   <Step title="Open Campaigns › Manage">
     In the left-hand navigation, go to **Campaigns › Manage**.
   </Step>
   <Step title="Open Create › Simple">
-    Click **Create**, then **Simple**. **Simple** is marked **NEW**. The Launch ads sheet opens.
+    Click **Create**, then **Simple**. The sheet opens.
   </Step>
 </Steps>
 
@@ -52,7 +67,7 @@ The header has three pickers:
 Open the **Add ads** toolbar menu, or drop files onto the page.
 
 <Frame>
-  <img src="/images/facebook/launch-ads/sheet.png" alt="An empty Launch ads sheet with the Creative, Campaign, Ad set and Ad columns, and the ways to add creatives: Media library, Upload files, Google Drive and Import a spreadsheet" />
+  <img src="/images/facebook/launch-ads/sheet.png" alt="An empty Ads Uploader sheet with the Creative, Campaign, Ad set and Ad columns, and the ways to add creatives: Media library, Upload files, Google Drive and Import a spreadsheet" />
 </Frame>
 
 | Option | What it does |
@@ -108,40 +123,22 @@ After the sheet has ads, the toolbar includes:
 
 ### Group ads across ad sets and campaigns
 
-Click **Group** in the toolbar, or select rows and click **Group** in the bulk bar, to open the **Group ads** dialog.
+**Group** sets how many ads go in each ad set, and how many ad sets go in each campaign. New ad sets and campaigns copy the settings of the ones your ads are already in, including the budget. Ad sets that already run stay in their campaign.
 
-1. Choose a **Creative format** (**Standard**, **Flexible ad**, or **Carousel**).
-2. Under **Group ads in**, pick **One ad set** or **Several ad sets** and set how many ads go into each ad set.
-3. Under **Group ad sets in**, pick **One campaign** or **Several campaigns** and set how many ad sets go into each campaign. **Several campaigns** is available when your grouping creates more than one ad set. When grouping creates only one ad set, **Several campaigns** is disabled and the dialog explains why.
-4. Review **How it publishes** on the right. When you split across several campaigns, each campaign shows its `current` or `new` badge, its budget, and its ad sets. The footer counts total campaigns.
-5. Click **Apply**. The entire change is one **Undo** step.
-
-<Frame>
-  <img src="/images/facebook/launch-ads/group-campaigns.png" alt="The Group ads dialog with Several ad sets and Several campaigns selected, 1 ad per ad set and 2 ad sets per campaign, and three campaigns with their budgets under How it publishes" />
-</Frame>
-
-The current campaign fills first. Extra campaigns are numbered clones of the campaign and ad set your ads are already in. New ad sets and campaigns always clone the ones the ads are already in. Each cloned campaign carries the same budget as the source campaign. For example, three campaigns at USD 150/day can spend USD 450/day. **How it publishes** shows that budget on each campaign before you click **Apply**. A running ad set stays in its original campaign, and its ads get a new ad set in the cloned campaign. A drafted ad set moves with its ads. Reopening **Group ads** keeps ads in the campaigns they are already in. If a clone source cannot be read, nothing changes and the dialog explains why. To clone a different campaign or apply a preset, use the **Campaign** and **Ad set** cells on the sheet.
+- [Split ads into ad sets](/ad-networks/facebook/ads-uploader/split-into-ad-sets)
+- [Split the ads into several campaigns](/ad-networks/facebook/ads-uploader/new-campaigns#split-the-ads-into-several-campaigns)
 
 ---
 
 ## Edit several ads at once
 
-Select multiple rows. A bulk selection bar appears with:
-
-- **Edit** — open the Bulk Edit dialog and change the selected ads together
-- **Group** — group the selected ads
-- Clone the selected ads
-- **Delete** — remove the selected ads from the sheet
-
-<Frame>
-  <img src="/images/facebook/launch-ads/bulk-edit.png" alt="The Edit 6 ads dialog: campaign, ad set, ad name, status, Facebook Page, format, media and primary text on the left, and the ad preview on the right" />
-</Frame>
+Select the ads, then change a cell in one of them, or click **Edit** to change every field in one dialog. You can also **Group**, duplicate, or **Delete** the selected ads. See [Edit ads in bulk](/ad-networks/facebook/ads-uploader/bulk-edit).
 
 ---
 
 ## Write ad text with AI
 
-On **Primary text**, **Headline**, or **Description**, click **Write**. Launch ads generates three suggestions. You can add an optional instruction before it writes.
+On **Primary text**, **Headline**, or **Description**, click **Write**. The Ads Uploader generates three suggestions. You can add an optional instruction before it writes.
 
 Click **Use** to fill the field, or click **+** to add a variation. The AI review bar then lets you keep or drop the generated texts.
 
@@ -153,16 +150,14 @@ Click **Use** to fill the field, or click **+** to add a variation. The AI revie
 
 ## Presets, drafts, and launched history
 
-**Presets** fill campaign, ad set, and ad settings you reuse. See [Campaign presets](/ad-networks/facebook/campaign-uploader/presets).
+- **Presets** fill campaign, ad set, and ad settings you reuse. See [Presets and copied settings](/ad-networks/facebook/ads-uploader/presets-and-settings).
+- **Drafts** save as you work, so you can review and publish later.
+- **Launched** lists your past launches. Duplicate one to launch the same ads again, or fix the ads that failed.
 
-**Drafts** save on the server as you work. Open **Drafts** to return to a sheet you have not published.
-
-**Launched** is the history drawer of past launches. Clone a past launch into a new draft when you want to reuse that sheet.
+See [Drafts, publishing, and past launches](/ad-networks/facebook/ads-uploader/drafts-and-launches).
 
 ---
 
 ## Publish
 
-Click **Publish** to open the checkout dialog. The dialog validates each campaign. If a field is missing or invalid, it highlights the exact cell to fix.
-
-While ads are publishing, click **Continue in background** to close the dialog and keep working. Track the launch in **Launched**.
+Click **Review & publish** to check the campaigns, ad sets, ads, and budget before they go live. If an ad is missing something, the dialog says what to fix.

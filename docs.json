@@ -84,29 +84,46 @@
                 ]
               },
               {
-                "group": "Campaign Creator",
+                "group": "Campaign Launcher",
                 "pages": [
-                  "ad-networks/facebook/campaign-uploader/getting-started",
-                  "ad-networks/facebook/campaign-uploader/launch-ads",
-                  "ad-networks/facebook/campaign-uploader/use-cases",
-                  "ad-networks/facebook/campaign-uploader/vs-ads-manager",
-                  "ad-networks/facebook/campaign-uploader/simple-campaign",
-                  "ad-networks/facebook/campaign-uploader/ad-formats",
-                  "ad-networks/facebook/campaign-uploader/variations",
-                  "ad-networks/facebook/campaign-uploader/creative-lab",
-                  "ad-networks/facebook/campaign-uploader/multi-account",
-                  "ad-networks/facebook/campaign-uploader/existing-posts",
-                  "ad-networks/facebook/campaign-uploader/existing-campaign",
+                  "ad-networks/facebook/campaign-uploader/simple-or-advanced",
                   {
-                    "group": "Cloning Campaigns, Ad Sets & Ads",
+                    "group": "Simple: Ads Uploader",
                     "pages": [
-                      "ad-networks/facebook/cloning/overview"
+                      "ad-networks/facebook/campaign-uploader/launch-ads",
+                      "ad-networks/facebook/ads-uploader/existing-campaigns",
+                      "ad-networks/facebook/ads-uploader/split-into-ad-sets",
+                      "ad-networks/facebook/ads-uploader/new-campaigns",
+                      "ad-networks/facebook/ads-uploader/bulk-edit",
+                      "ad-networks/facebook/ads-uploader/presets-and-settings",
+                      "ad-networks/facebook/ads-uploader/drafts-and-launches"
                     ]
                   },
-                  "ad-networks/facebook/campaign-uploader/naming-templates",
-                  "ad-networks/facebook/campaign-uploader/presets",
-                  "ad-networks/facebook/campaign-uploader/templates",
-                  "ad-networks/facebook/campaign-uploader/automation-review"
+                  {
+                    "group": "Advanced: Campaign Creator",
+                    "pages": [
+                      "ad-networks/facebook/campaign-uploader/getting-started",
+                      "ad-networks/facebook/campaign-uploader/use-cases",
+                      "ad-networks/facebook/campaign-uploader/vs-ads-manager",
+                      "ad-networks/facebook/campaign-uploader/simple-campaign",
+                      "ad-networks/facebook/campaign-uploader/ad-formats",
+                      "ad-networks/facebook/campaign-uploader/variations",
+                      "ad-networks/facebook/campaign-uploader/creative-lab",
+                      "ad-networks/facebook/campaign-uploader/multi-account",
+                      "ad-networks/facebook/campaign-uploader/existing-posts",
+                      "ad-networks/facebook/campaign-uploader/existing-campaign",
+                      "ad-networks/facebook/campaign-uploader/naming-templates",
+                      "ad-networks/facebook/campaign-uploader/presets",
+                      "ad-networks/facebook/campaign-uploader/templates",
+                      "ad-networks/facebook/campaign-uploader/automation-review"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Cloning Campaigns, Ad Sets & Ads",
+                "pages": [
+                  "ad-networks/facebook/cloning/overview"
                 ]
               }
             ],
