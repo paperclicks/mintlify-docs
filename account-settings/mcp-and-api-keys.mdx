@@ -20,7 +20,7 @@ The card has setup steps for Claude, ChatGPT, Gemini, Hermes Agent, Perplexity, 
 
 **Claude** and **ChatGPT** open on **Plugin**. That is the recommended way to connect. Use **Choose how to connect** to switch to **Server URL only**. Under **Claude**, you can also pick **Plugin in Claude Code**. Follow [Install TheOptimizer plugin](#install-theoptimizer-plugin) for those steps.
 
-Gemini, Hermes Agent, Perplexity, Le Chat, and **Other app** connect with the **Server URL**.
+Gemini, Hermes Agent, Perplexity, Le Chat, and **Other app** connect with the **Server URL**. For Meta's Muse, follow [Connect Muse](#connect-muse).
 
 To connect with the server URL:
 
@@ -44,6 +44,25 @@ Once connected, try asking:
 - Which campaigns lost money yesterday?
 - Compare ROI by ad account this week vs last week
 - Pause ad sets with CPA over $40
+
+### Connect Muse
+
+You can use TheOptimizer MCP in Muse, Meta's AI agent. You set it up by asking Muse to create a custom connector.
+
+1. Open a chat in Muse and send this message:
+
+   ```text wrap
+   Create a custom connector named TheOptimizer. It is a remote MCP server that uses Streamable HTTP, at https://api.theoptimizer.io/mcp. Sign in with OAuth. Once it is connected, list the tools you can use and don't make any changes yet.
+   ```
+
+2. When Muse asks you to sign in, sign in to TheOptimizer, choose what Muse can do, then click **Allow**.
+3. Ask a question first, such as "Which campaigns lost money yesterday?", to check that the connection works.
+
+If Muse cannot complete the sign-in, [create an API key](#create-and-revoke-api-keys) and ask Muse to use it for this connector. Enter the key only when Muse asks for it in its secure prompt, never in the chat.
+
+TheOptimizer plugin is for Claude and ChatGPT, but the same launch guides are available through the MCP connection. Before you launch a campaign from Muse, ask it to read TheOptimizer's launch guide for that ad network.
+
+For how Muse handles connectors and approvals, see [Meta's help page](https://www.meta.com/help/superintelligence/1687253048996149/).
 
 ## Install TheOptimizer plugin
 
