@@ -21,7 +21,11 @@ Clone NewsBreak campaigns, ad sets, and ads from the Campaign Manager. You can c
 
 **Single clone**: hover over a campaign, ad set, or ad in the Campaign Manager and click **Clone**. Choose **Clone** to clone it as it is, or **Edit & Clone** to adjust settings first. When you clone an ad, the dialog starts on its own ad set.
 
-**Bulk clone**: select multiple campaigns, ad sets, or ads in the Campaign Manager and click **Clone** in the bulk action bar at the bottom of the screen. The **Edit & Clone** sheet opens with the campaigns, ad sets, or ads you selected.
+**Bulk clone**: check the boxes on several campaigns, ad sets, or ads in the Campaign Manager, then choose the clone action in the bulk action bar at the bottom of the screen. If you don't see it, click **⋯** in the bar. The **Edit & Clone** sheet opens with the campaigns, ad sets, or ads you selected.
+
+<Frame>
+  <img src="/images/newsbreak/cloning/bulk-select-campaigns.png" alt="Three NewsBreak campaigns selected in the Campaign Manager, with Clone Campaign in the bulk action bar menu" />
+</Frame>
 
 ---
 
@@ -56,9 +60,19 @@ Settings that the selected campaigns, ad sets, or ads share are filled in. Where
 | **Number of copies** | How many clones to create of each selected campaign. |
 | **Campaign Status** | Whether the cloned campaigns start **Active** or **Paused**. |
 
+If the selected campaigns are in different ad accounts, pick a **Destination Account** before you clone.
+
+<Warning>
+Check **Campaign Status** before you clone. When you clone several campaigns, it starts as **Active**, so the clones start running as soon as they're created. Pick **Paused** to review them first.
+</Warning>
+
 ### Ad sets tab
 
 Changes on this tab apply to each ad set in the clone.
+
+<Frame>
+  <img src="/images/newsbreak/cloning/bulk-clone-bidding.png" alt="Clone 3 campaigns sheet on the Ad sets tab, applied to all 8 ad sets, with Target CPA and a new bid set in the Bidding & optimization card" />
+</Frame>
 
 #### Budget & schedule
 
@@ -69,7 +83,7 @@ Changes on this tab apply to each ad set in the clone.
 
 #### Bidding & optimization
 
-- **Bid type** shows only the bid types NewsBreak accepts for the campaign's objective, and flags older bid types NewsBreak no longer accepts. The same objective filtering also applies in the NewsBreak Campaign Creator.
+- **Bid type** shows only the bid types NewsBreak accepts for the objective of all the selected campaigns, and flags older bid types NewsBreak no longer accepts. The same objective filtering also applies in the NewsBreak Campaign Creator.
 - **Bid** is the amount for bid types that take one.
 - **Target ROAS** is the return the cloned ad sets aim for.
 - **Conversion event** is the event the cloned ad sets optimize for. Pick one from the destination ad account.
@@ -91,7 +105,11 @@ Leave **All surfaces** on, or pick **NewsBreak**, **Scoopz**, and **Premium part
 
 ### Ads tab
 
-Changes on this tab apply to each ad in the clone.
+Changes on this tab apply to each ad in the clone. Images, videos, and logos are cloned as they are.
+
+<Frame>
+  <img src="/images/newsbreak/cloning/bulk-clone-ads-tab.png" alt="Clone 3 campaigns sheet on the Ads tab, applied to all 36 ads, with the Ad text card open" />
+</Frame>
 
 - **Ad text** changes the **Headline**, **Description**, **Call to action**, and **Brand name**.
 - **Destination** changes the **Website URL**.
