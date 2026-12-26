@@ -1,6 +1,6 @@
 ---
 title: "Frequently Asked Questions — TheOptimizer"
-description: "Answers to the most common questions about TheOptimizer — covering setup, automation, campaign creation, pricing, integrations, and troubleshooting."
+description: "Answers to the most common questions about TheOptimizer — covering setup, automation, campaign creation, cloning, AI apps, pricing, integrations, and troubleshooting."
 sidebarTitle: "FAQ"
 ---
 
@@ -18,11 +18,20 @@ This page covers the most common questions about TheOptimizer, organized by topi
   </Accordion>
 
   <Accordion title="What can TheOptimizer do for my campaigns?">
-    TheOptimizer connects your ad networks (like Facebook, TikTok, Taboola) and trackers (like ClickFlare, Voluum) in one dashboard. It lets you see accurate cost and revenue data in one place, automate optimization tasks (pausing ads, changing bids and budgets) via rules, and launch campaigns in bulk.
+    TheOptimizer connects your ad networks (like Facebook, TikTok, Google Ads, and Taboola) and trackers (like ClickFlare and Voluum) in one dashboard. You can:
+
+    - See cost and revenue side by side, across every connected ad account
+    - Automate optimization with [rules](/automation/rules-guide), such as pausing ads or changing bids and budgets
+    - [Launch](/campaign-creator/overview) and [clone](#campaign-creation-and-cloning) campaigns in bulk
+    - Ask [Jade](/jade/overview), the built-in AI copilot, about your performance and approve the changes it suggests
+    - Connect [Claude, ChatGPT, and other AI apps](/account-settings/mcp-and-api-keys) to your account
+    - Analyze your creatives in the [Ad Library](/ad-library/overview) and follow competitors in [Inspiration](/inspiration/overview)
   </Accordion>
 
   <Accordion title="Which ad networks does TheOptimizer support?">
-    TheOptimizer supports: Facebook (Meta), Google Ads, TikTok, Taboola, Outbrain, MGID, RevContent, MediaGo, BigoAds, Adskeeper, NewsBreak, YahooDSP, and Trillion (Beta).
+    TheOptimizer supports Facebook (Meta), Google Ads, TikTok, Snapchat, Taboola, Outbrain, NewsBreak, MGID, RevContent, MediaGo, BigoAds, and Adskeeper. YahooDSP and Trillion are in beta.
+
+    To see which ones you can launch campaigns on, go to [Which ad networks support campaign creation](#campaign-creation-and-cloning).
   </Accordion>
 
   <Accordion title="Can I use TheOptimizer without a third-party tracking platform?">
@@ -30,11 +39,20 @@ This page covers the most common questions about TheOptimizer, organized by topi
   </Accordion>
 
   <Accordion title="Does TheOptimizer make changes to my campaigns automatically?">
-    Only if you set up automation rules and tell it to. Nothing happens by default — you decide what the platform is allowed to do, under what conditions, and on which campaigns. You control the thresholds, time windows, and actions for every rule.
+    Only if you set it up to. Nothing happens by default. You decide what can change, and where:
+
+    - **Rules** act only on the campaigns or ad accounts you choose, when your conditions are met.
+    - **Jade** asks for your approval before every change it makes in a chat.
+    - **Scheduled tasks** only report back by default. They make changes on their own if you choose **Automatic run**, and raises above the limit you set wait for your approval.
+    - **AI apps** connected over MCP can make changes only if you allow it when you connect them.
+
+    Changes made by your team, your rules, and Jade are recorded in [Logs](/logs/overview).
   </Accordion>
 
   <Accordion title="What permissions does TheOptimizer need to access my ad accounts?">
-    For Facebook, Google Ads, and TikTok, you connect via OAuth — you log in with your account and grant standard ads management permissions. For native ad networks (Taboola, Outbrain, MGID, and others), you provide API credentials generated from within the ad network's own settings.
+    For Facebook, Google Ads, TikTok, and Snapchat, you connect via OAuth: you log in with your account and grant ads management permissions. For Facebook, you can also connect with a [System User access token](/ad-networks/facebook/integration/connect).
+
+    For native ad networks (Taboola, Outbrain, MGID, and others), you provide API credentials generated in the ad network's own settings.
   </Accordion>
 
   <Accordion title="Can I manage campaigns from multiple ad accounts in one view?">
@@ -42,11 +60,23 @@ This page covers the most common questions about TheOptimizer, organized by topi
   </Accordion>
 
   <Accordion title="How quickly does data sync after I connect my ad account?">
-    Data typically starts appearing within a few minutes. For newly added accounts, the platform pulls data for the past 30 days. Selecting a date range older than that may show no data initially.
+    The first data can take up to 30 minutes to appear. TheOptimizer also pulls the past 30 days of history, which takes 2 to 3 hours for most accounts, so you may see partial data until it finishes. Date ranges older than 30 days may show no data at first.
   </Accordion>
 
   <Accordion title="Can I invite team members to my account?">
-    Yes. How many team seats you have depends on your plan — the [Billing page](/account-settings/billing) shows how many yours includes. Admins can invite sub-users and assign them access to specific ad accounts. Sub-users only see data for the accounts assigned to them.
+    Yes. Go to **Settings → Members & access**, click **Invite team member**, and choose a role: **Standard**, **Editor**, or **Admin**. Each team member gets their own login. Standard and Editor members only see the ad accounts they have access to. See [Members & access](/account-settings/team-members).
+
+    How many team seats you have depends on your plan. Your [Billing page](/account-settings/billing) shows how many yours includes.
+  </Accordion>
+
+  <Accordion title="Can I keep clients, brands, or teams separate?">
+    Yes, with [workspaces](/account-settings/workspaces). Each workspace has its own ad accounts, rules, reports, dashboards, and members, and members only see the workspaces they're in. The organization's owner and admins can switch to **All workspaces** to see everything at once.
+
+    How many workspaces you can have depends on your plan.
+  </Accordion>
+
+  <Accordion title="Is there a mobile app?">
+    Yes, for iOS and Android. Search for **TheOptimizer** in the App Store or Google Play and sign in with your existing login. You can check performance, start and stop campaigns, change bids and budgets, ask Jade, and get push notifications. See [Mobile app](/mobile-app).
   </Accordion>
 </AccordionGroup>
 
@@ -64,7 +94,7 @@ This page covers the most common questions about TheOptimizer, organized by topi
   </Accordion>
 
   <Accordion title="What actions can automation rules take?">
-    Rules can pause or resume campaigns, ad sets, and ads; increase or decrease budgets and bids; clone campaigns; send email or Slack alerts; and more. Every action is conditional — it only fires when the conditions you define are met.
+    Rules can pause or activate campaigns, ad sets, and ads; increase or decrease budgets and bids; clone campaigns, ad sets, and ads; run campaigns only at the hours you choose; and send alerts by email, Slack, or Telegram. Every action is conditional: it only fires when the conditions you define are met. The actions available depend on the ad network.
   </Accordion>
 
   <Accordion title="My automation rule did not trigger. How do I debug it?">
@@ -83,23 +113,115 @@ This page covers the most common questions about TheOptimizer, organized by topi
 
 ---
 
-## Campaign Creator
+## Campaign creation and cloning
 
 <AccordionGroup>
   <Accordion title="Which ad networks support campaign creation from TheOptimizer?">
-    Campaign creation is supported for Facebook, Taboola, Outbrain, RevContent, MGID, and AdsKeeper. Native ad networks support both an interactive interface and an Excel bulk uploader. Facebook uses the interactive interface only.
+    You can create campaigns on ten ad networks:
+
+    | Ad network | Interactive interface | Excel upload |
+    |---|---|---|
+    | Facebook | Yes | No |
+    | Google Ads (Beta) | Yes | No |
+    | TikTok (Beta) | Yes | No |
+    | Snapchat (Beta) | Yes | No |
+    | Taboola | Yes | Yes |
+    | NewsBreak (Beta) | Yes | Yes |
+    | Outbrain | Yes | Yes |
+    | RevContent | Yes | Yes |
+    | MGID | Yes | Yes |
+    | Adskeeper | Yes | No |
+
+    Go to **Campaigns → Create** to start. Campaign creation is not available for MediaGo, BigoAds, YahooDSP, and Trillion. See the [Campaign Creator overview](/campaign-creator/overview).
   </Accordion>
 
-  <Accordion title="Why can't I create campaigns for TikTok or Google Ads from TheOptimizer?">
-    Campaign creation is not currently supported for TikTok, Google Ads, MediaGo, or some other networks. The team is working to expand coverage — check with support for the latest progress.
+  <Accordion title="Can I create TikTok and Google Ads campaigns from TheOptimizer?">
+    Yes. Both have a campaign creator, currently in beta. You add several audiences, budgets, or creatives once, and TheOptimizer builds every combination for you to review before you publish.
+
+    - [TikTok Campaign Creator](/ad-networks/tiktok/campaign-uploader/getting-started)
+    - [Google Ads Campaign Creator](/ad-networks/google-ads/campaign-uploader/campaign-launcher)
+  </Accordion>
+
+  <Accordion title="What is the difference between Simple and Advanced for Facebook?">
+    They are two ways to launch on Facebook:
+
+    - **Simple** opens the **Ads Uploader**, a sheet where each row is one ad. Use it to add many new ads to running campaigns, or to start new campaigns with settings you already use. You can also import ads from a CSV or TSV file.
+    - **Advanced** opens the **Campaign Creator**, a step-by-step builder. Use it to test several audiences, budgets, and placements, launch on several ad accounts at once, or attach rules before the campaign goes live.
+
+    See [Simple or Advanced](/ad-networks/facebook/campaign-uploader/simple-or-advanced).
   </Accordion>
 
   <Accordion title="Can I upload new ads into an existing campaign?">
-    Yes. Uploading new ads or ad sets is supported for all ad networks that support campaign creation.
+    Yes, on these ad networks:
+
+    - **Facebook**: use the [Ads Uploader](/ad-networks/facebook/ads-uploader/existing-campaigns) to add ads to running ad sets, or to put them in new ad sets.
+    - **TikTok**: add ad groups and ads to a running campaign. See [Add to existing campaigns](/ad-networks/tiktok/campaign-uploader/publish-and-templates).
+    - **Google Ads**: use **Load from an existing campaign** in the [campaign creator](/ad-networks/google-ads/campaign-uploader/campaign-launcher), then choose to add to that campaign.
+    - **Snapchat**: use **Add to an existing campaign** in the [campaign creator](/ad-networks/snapchat/campaign-uploader/campaign-creator) to add ad squads and ads.
+  </Accordion>
+
+  <Accordion title="Can I change settings while I clone campaigns?">
+    Yes, with **Edit & Clone**. Select one or more campaigns in the Campaign Manager, click **Clone**, and change settings such as budget, bid, audience, or ad text before the clones are created. A campaign can be cloned into the same ad account or another one on the same ad network.
+
+    Edit & Clone is available for:
+
+    - [Facebook](/ad-networks/facebook/cloning/overview): campaigns, ad sets, and ads
+    - [TikTok](/ad-networks/tiktok/cloning/overview): campaigns, ad groups, and ads
+    - [Google Ads](/ad-networks/google-ads/cloning/overview): campaigns, ad groups, and ads
+    - [Taboola](/ad-networks/taboola/cloning/overview): campaigns and ads
+    - [NewsBreak](/ad-networks/newsbreak/cloning/overview): campaigns, ad sets, and ads
+  </Accordion>
+
+  <Accordion title="What happens if a clone fails?">
+    You get a notification with the result. If a clone fails or partly fails, click **Retry** on the notification or in **Clone results**. You don't need to enter your changes again. See [Retry a failed clone](/ad-networks/facebook/cloning/overview#retry-a-failed-clone).
   </Accordion>
 
   <Accordion title="What happens if a campaign fails to be created?">
-    The failed action appears in the **Campaign Creator Queue** along with an error message. You can use the **Retry** button to push the campaign again, or review the error message, make the necessary fixes, and then retry.
+    The failed launch appears in the **Campaign Creation Queue** with an error message. To open it, go to **Campaigns → Create** and click **See all** next to **Recent uploads**. Click **Details** to see which item failed, or **Retry** to submit the campaign again.
+
+    If ads fail in the Facebook Ads Uploader, open **Launched** and click **Fix this launch**. See [Fix failed ads](/ad-networks/facebook/ads-uploader/drafts-and-launches#fix-failed-ads).
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Jade, AI apps, and MCP
+
+<AccordionGroup>
+  <Accordion title="What can Jade do?">
+    [Jade](/jade/overview) is TheOptimizer's built-in AI copilot. It reads your live data and can:
+
+    - Answer questions such as "Why did ROI drop yesterday?"
+    - Pause campaigns or change bids and budgets, with your approval
+    - Draft rules, and build reports and dashboards
+    - Find ZIP and postal codes for Facebook targeting
+    - Run recurring checks as [scheduled tasks](/jade/scheduled-tasks), with results in the app, by email, or in Slack and Telegram
+  </Accordion>
+
+  <Accordion title="Can I use TheOptimizer in Claude, ChatGPT, or another AI app?">
+    Yes, through MCP. Go to **Settings → MCP & API keys** to connect Claude, ChatGPT, Gemini, Perplexity, Le Chat, Hermes Agent, or Meta's Muse. Other apps work too if they accept a custom MCP server and sign in with OAuth.
+
+    For Claude and ChatGPT, we recommend the TheOptimizer plugin. It includes the connection plus guides for reports, launches, and rules. See [MCP & API keys](/account-settings/mcp-and-api-keys).
+  </Accordion>
+
+  <Accordion title="Can a connected AI app change my campaigns?">
+    Only if you allow it. When you connect an app, you choose whether it can only view your data or also **Make changes**, and on which ad networks. You can remove an app at any time in **Settings → MCP & API keys**, and it loses access within a few minutes.
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Creatives
+
+<AccordionGroup>
+  <Accordion title="Can I import creatives from Google Drive or Dropbox?">
+    Yes. Connect [Google Drive](/integrations/google-drive) or [Dropbox](/integrations/dropbox) in **Connections → Integrations**, under **Media**. You can then import images and videos into the Media Library or while you build a campaign, without downloading them first.
+  </Accordion>
+
+  <Accordion title="What is the difference between the Media Library, Ad Library, and Inspiration?">
+    - [Media Library](/creative-library/guide) stores the images, videos, and headlines you use in your ads. It was called the Creative Library before.
+    - [Ad Library](/ad-library/overview) shows how your own creatives perform across campaigns and ad accounts on Facebook, TikTok, and Snapchat.
+    - [Inspiration](/inspiration/overview) shows other brands' ads and creators' posts, so you can follow competitors and save ideas.
   </Accordion>
 </AccordionGroup>
 
@@ -112,12 +234,14 @@ This page covers the most common questions about TheOptimizer, organized by topi
     The most common cause is that **Revenue from** is set to the wrong source. TheOptimizer can show revenue from the ad network (**Traffic source**) or from your tracker (**Tracker**). Open the profile menu in the top-right corner, choose **Profile**, and check **Revenue from** on your Account page. See [Revenue from](/account-settings/profile#revenue-from).
   </Accordion>
 
-  <Accordion title="Why do I see an asterisk (*) instead of a currency symbol on my totals?">
-    This means you have ad accounts using different currencies (for example, USD and EUR). TheOptimizer does not perform automatic currency conversion — the total is a simple sum across currencies. Filter by individual accounts if you need accurate per-currency totals.
+  <Accordion title="Why does the Totals row say “Money in USD” or another currency?">
+    Your selected ad accounts use different currencies. The money in the Totals row is converted to your organization's reporting currency at the latest daily rate. Each campaign, ad set, or ad row keeps its own account's currency. See [Working with multiple currencies](/campaign-manager/multiple-currencies).
   </Accordion>
 
   <Accordion title="Why is my data missing or showing empty stats?">
-    For newly connected accounts, the first data can take up to 30 minutes to appear. TheOptimizer also only pulls back 30 days of data by default — selecting a date range older than that will show empty stats. It can also take up to 20 minutes for the first data pull after you connect a new traffic source.
+    For newly connected accounts, the first data can take up to 30 minutes to appear. TheOptimizer pulls 30 days of history, so date ranges older than that show empty stats.
+
+    If an account that worked before stops showing new data, check the notification bell for connection issues, such as an expired token.
   </Accordion>
 
   <Accordion title="How do I change the time zone?">
@@ -132,7 +256,7 @@ This page covers the most common questions about TheOptimizer, organized by topi
   </Accordion>
 
   <Accordion title="My Facebook integration is showing permission issues. How do I fix it?">
-    Facebook occasionally invalidates authorized sessions, which can cause your integration to stop working. When this happens, you will receive an email with all the instructions needed to re-authorize the connection.
+    Facebook occasionally invalidates authorized sessions, which can cause your integration to stop working. When this happens, you get a notification in the app and an email with the steps to re-authorize the connection. See [Troubleshoot a connection](/ad-networks/facebook/integration/troubleshoot).
   </Accordion>
 </AccordionGroup>
 
@@ -152,11 +276,13 @@ This page covers the most common questions about TheOptimizer, organized by topi
   </Accordion>
 
   <Accordion title="How do I cancel my subscription?">
-    Cancel directly through the **Member Area**. Navigate to the membership login page to manage invoices and cancellation settings.
+    The account owner can cancel on the [Billing page](/account-settings/billing#cancel-your-subscription): click **Cancel subscription** on your plan card and follow the steps. You keep full access until the end of the period you already paid for, and you can click **Resume subscription** until then.
+
+    If you see a **Membership** page instead of Billing, your subscription is managed in the TheOptimizer Membership portal. Open the portal from that page to cancel.
   </Accordion>
 
   <Accordion title="What happens to my data if I cancel?">
-    Your campaign data, rules, and configurations remain accessible until the end of your current billing period. After that, data retention follows the standard policy outlined in the terms of service.
+    You keep full access until the end of your current billing period. After that, your account becomes read-only: your data, rules, and history are still there, but automation stops running. Reactivating your plan restores everything.
   </Accordion>
 </AccordionGroup>
 
@@ -166,19 +292,28 @@ This page covers the most common questions about TheOptimizer, organized by topi
 
 <AccordionGroup>
   <Accordion title="What tracking platforms are supported?">
-    TheOptimizer integrates with most major trackers, including ClickFlare (recommended), Voluum, RedTrack, Bemob, Binom, Everflow, Google Analytics 4, and others. See the full list in the **Integrations** section.
+    TheOptimizer integrates with ClickFlare (recommended), Voluum, RedTrack, Everflow, Binom, Bemob, Keitaro, Kintura, AdsBridge, CPV Lab, CloudThrive, FunnelFlux, and FunnelFlux Pro. You can also connect Google Analytics 4. See [Tracking platforms](/integrations/tracking-platforms).
   </Accordion>
 
   <Accordion title="My tracker is not on the supported list. Can I still use it?">
-    Yes. Use the **Google Sheets or CSV integration** — export your conversion and revenue data from your tracker into a Google Sheet, connect it to TheOptimizer, and the platform will sync from it automatically every 30 minutes. Alternatively, use the API to programmatically generate and push a CSV to TheOptimizer at regular intervals.
+    Yes, in two ways:
+
+    - **Google Sheets**: export your conversion and revenue data to a Google Sheet and connect it. TheOptimizer syncs from it every 30 minutes. See [Google Sheets](/integrations/google-analytics#google-sheets).
+    - **Bring Your Own Data**: define your own fields and send the data by CSV upload or API. See [Bring Your Own Data](/integrations/bring-your-own-data/connect).
   </Accordion>
 
   <Accordion title="How do I handle multiple currencies across my ad accounts?">
-    TheOptimizer does not perform automatic currency conversion — totals are displayed as a simple sum across currencies. To view accurate aggregated data, filter by individual accounts. You can also create **Custom Metrics** and manually apply exchange rates.
+    The Totals row converts amounts to your organization's reporting currency at the latest daily rate. Each row above it keeps its own account's currency. You can find the reporting currency in **Settings → Organization settings**.
+
+    To see unconverted figures in one currency, filter your ad accounts by their currency tag, which is added automatically. See [Working with multiple currencies](/campaign-manager/multiple-currencies).
   </Accordion>
 
   <Accordion title="Can I export my data?">
-    Yes. The **Campaigns** view has an export button at the bottom of the table. It exports everything currently displayed based on your active filters and date range.
+    Yes:
+
+    - **Campaigns**: use the export button at the bottom of the table to download a CSV of what is displayed, based on your filters and date range.
+    - **Reports**: click **Export** to download a CSV or Excel file. You can also [share a report](/reports/sharing) with a view-only link.
+    - **Dashboards**: [export a board as a PDF](/dashboard/overview#exporting-as-pdf).
   </Accordion>
 
   <Accordion title="Can I connect analytics tools like Google Analytics?">
@@ -186,6 +321,6 @@ This page covers the most common questions about TheOptimizer, organized by topi
   </Accordion>
 
   <Accordion title="Can I push my own data to TheOptimizer?">
-    Yes. TheOptimizer supports uploading conversions, revenue, and other custom data by uploading a CSV file either manually or automatically using the API.
+    Yes. With [Bring Your Own Data](/integrations/bring-your-own-data/connect), you can send conversions, revenue, and up to 50 custom fields, by uploading a CSV file or automatically through the API. You can use these metrics in reports and rules.
   </Accordion>
 </AccordionGroup>
