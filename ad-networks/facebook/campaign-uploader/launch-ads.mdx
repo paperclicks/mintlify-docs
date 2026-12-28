@@ -57,7 +57,7 @@ The header has three pickers:
 **Ad setup** applies to the whole draft. Pick one:
 
 - **New ads** (**Create ad**) — upload or pick images and videos, and set ad text per row.
-- **Existing posts** (**Existing post** or **Use existing post**) — select existing Facebook Page posts to run as ads. You set only **Ad name** and **Ad status**.
+- **Existing posts** (**Existing post** or **Use existing post**) — select existing Facebook Page posts to run as ads. You set **Ad name**, **Ad status**, **Pixel**, and **URL parameters**.
 - **Catalog** — select a product set from your catalog. The ad uses that product set in place of uploaded media.
 
 ---
@@ -94,9 +94,11 @@ The grid has these columns:
 | **Ad set** | The ad set the ad belongs to. Pick an existing ad set, or draft a new one |
 | **Ad** | The ad fields for that row |
 
-For new ads and catalog ads, the **Ad** column holds **Ad name**, **Primary text**, **Headline**, **Description**, **Call to action**, **Landing page**, **Facebook Page**, and **Ad status**.
+For new ads and catalog ads, the **Ad** column holds **Ad name**, **Primary text**, **Headline**, **Description**, **Call to action**, **Landing page**, **Facebook Page**, **Ad status**, **Pixel**, and **URL parameters**.
 
-For existing posts, the **Ad** column holds **Ad name** and **Ad status**. The post already has its own media and text.
+For existing posts, the **Ad** column holds **Ad name**, **Ad status**, **Pixel**, and **URL parameters**. The post already has its own media and text.
+
+Pick the campaign and ad set in the **Campaign** and **Ad set** columns.
 
 ### Ad formats
 
@@ -107,6 +109,18 @@ On a new-ads row, set the format on the **Creative** cell:
 - **Flexible** — Meta picks the best creative per person. Available for Sales and App promotion campaigns only
 
 See [Ad formats](/ad-networks/facebook/campaign-uploader/ad-formats) for how these formats work in the Campaign Creator.
+
+### Track your ads
+
+Pick a **Pixel** from the ad account. Leave it empty and Facebook uses the pixel on the ad set's conversion. If an ad has a pixel the ad account doesn't have, its cell shows the problem and publishing is blocked.
+
+Add **URL parameters** for your tracker, for example `utm_source=facebook&utm_campaign={{campaign.name}}`. Type **@** to insert a variable, or click **Build URL parameters**. URL parameters take the same variables as the Campaign Creator, including account IDs and Facebook's own parameters. See [URL parameters and variables](/ad-networks/facebook/campaign-uploader/simple-campaign#url-parameters-and-variables). If a variable has no value for an ad, its cell is flagged.
+
+### Use text variables
+
+**Primary text**, **Headline**, and **Description** take the same **@** variables as the Campaign Creator. Type **@**, pick a group and then a variable, and it appears as a chip. When the ad is published, each variable becomes that ad's own value in words.
+
+Ad text takes the **Campaign**, **Ad set**, **Ad**, and **Date** variables. If a variable has no value for an ad, its cell is flagged. See [Build a campaign](/ad-networks/facebook/campaign-uploader/simple-campaign) for how those variables read.
 
 ---
 
@@ -119,6 +133,7 @@ After the sheet has ads, the toolbar includes:
 - **Expand all** / **Collapse all** — open or close the extra ad fields under each row
 - **Group** — group uploaded images and videos into ads, split ads across ad sets, and spread ad sets across several campaigns
 - **Search ads** — find ads on the sheet
+- **Full screen** — give the sheet the whole window. The menu, top bar, account row, and hint line hide. The toolbar stays. The bottom bar folds to its tab, and **Drafts**, **Launched**, and **Review & publish** stay within reach. Click **Exit full screen** to go back. Full screen isn't available on phones or short screens.
 - Keyboard shortcuts — open the shortcuts list from the toolbar
 
 ### Group ads across ad sets and campaigns
@@ -132,18 +147,25 @@ After the sheet has ads, the toolbar includes:
 
 ## Edit several ads at once
 
-Select the ads, then change a cell in one of them, or click **Edit** to change every field in one dialog. You can also **Group**, duplicate, or **Delete** the selected ads. See [Edit ads in bulk](/ad-networks/facebook/ads-uploader/bulk-edit).
+Select the ads, then change a cell in one of them, or click **Edit** to change the ad fields in one dialog. You can also **Group**, duplicate, or **Delete** the selected ads. See [Edit ads in bulk](/ad-networks/facebook/ads-uploader/bulk-edit).
 
 ---
 
 ## Write ad text with AI
 
-On **Primary text**, **Headline**, or **Description**, click **Write**. The Ads Uploader generates three suggestions. You can add an optional instruction before it writes.
+In the **Edit ad** dialog, click **Generate with AI** on the media, **Primary text**, **Headline**, or **Description**. [Creative Lab](/ad-networks/facebook/campaign-uploader/creative-lab) opens on that ad.
 
-Click **Use** to fill the field, or click **+** to add a variation. The AI review bar then lets you keep or drop the generated texts.
+- **Add to this ad** puts the picks on this ad. Texts become extra variations. A single-image ad can replace its media.
+- **Create test** adds new ads after this one. This ad stays as it was.
+
+Each text in the dialog has its own row. Drag the corner to resize it. The row shows one variation at a time, and the preview follows the variation you are writing.
+
+When you open an ad under its row, click the expand button on a text column to grow it over the table. Drag the corner to resize the expanded column. Press `Esc` to close it.
+
+To write several ads at once, select them and click **Edit**. On **Primary text**, **Headline**, or **Description**, click **Write**. The Ads Uploader generates three suggestions. You can add an optional instruction before it writes. Click **Use** to fill the field, or click **+** to add a variation.
 
 <Note>
-  Write with AI uses your workspace's AI credits.
+  Write with AI and Creative Lab use your workspace's AI credits.
 </Note>
 
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Edit ads in bulk"
-description: "Set the campaign, ad set, ad text, landing page, and other fields for many Facebook ads at once, from the sheet or from one dialog."
+description: "Set the campaign, ad set, ad text, landing page, pixel, URL parameters, and other fields for many Facebook ads at once, from the sheet or from one dialog."
 sidebarTitle: "Edit ads in bulk"
 ---
 
@@ -37,7 +37,7 @@ You can also select a cell and the ones below it, then press `⌘D` or `Ctrl+D`.
 
 Click the arrow in a column's header:
 
-- **Edit in all (number) shown ads** opens the edit dialog for every ad in the sheet. If you have selected some ads, it opens for those only.
+- **Edit in all (number) shown ads** opens the edit dialog for every ad in the sheet. If you have selected some ads, it opens for those only. On **Campaign** or **Ad set**, it opens that column's picker. Campaign and ad set are picked in the grid.
 - **Select the whole column** highlights the column. Your next pick in that column applies to every highlighted row.
 - **Group by this column** shows the ads under their campaign or ad set, so it's easy to see what goes where. Grouping by **Ad set** shows each campaign heading over its ad set headings, with `new` or `existing` status, counts, and budgets that stay in view as you scroll. You can collapse or expand groups. Adding an ad below another joins its group.
 
@@ -47,16 +47,17 @@ Click the arrow in a column's header:
 
 ## Edit all fields in one dialog
 
-Select the ads and click **Edit** at the bottom of the sheet. The dialog has every field in one place: campaign, ad set, ad name, ad status, Facebook Page, ad format, media, primary text, headline, description, call to action, and landing page. The preview on the right shows how each ad will look.
+Select the ads and click **Edit** at the bottom of the sheet. The dialog has the ad fields in one place: ad name, ad status, Facebook Page, ad format, media, primary text, headline, description, call to action, landing page, pixel, and URL parameters. Pick the campaign and ad set in the grid. The preview on the right shows how each ad will look.
 
 <Frame>
   <img src="/images/facebook/launch-ads/bulk-edit.png" alt="The Edit 6 ads dialog with the Facebook Page, primary text, headline, call to action, and landing page filled in, and the ad preview on the right" />
 </Frame>
 
 - **Only the fields you change are updated.** The others stay as they are on each ad.
-- **Ad names can fill themselves in.** Click **+** in **Ad name** to add the media name, a number, the headline, the campaign, the ad set, or the date.
-- **Add variation** adds more versions of the primary text, headline, or description to each ad.
-- **Copy settings from an ad** fills the ad fields from an ad you already have.
+- **Ad names can fill themselves in.** Click **+** in **Ad name** to add a placeholder from the Campaign Creator's list, such as the media name, a number, the headline, the campaign, the ad set, or the date. The name fills in from each ad as this edit leaves it.
+- Each text has its own row. Drag the corner to resize it. The row shows one variation at a time, and the preview follows the variation you are writing. **Add variation** adds more versions of the primary text, headline, or description to each ad.
+- **Copy settings from an ad or preset** fills the ad fields from an ad in the account or from an ad preset. The media stays. Copied settings go into the ads straight away.
+- On **Primary text**, **Headline**, or **Description**, click **Write** to generate three suggestions. See [Write ad text with AI](/ad-networks/facebook/campaign-uploader/launch-ads#write-ad-text-with-ai).
 
 Click **Done** to apply the changes, or **Discard** to leave the ads as they were.
 
@@ -67,7 +68,8 @@ Click **Done** to apply the changes, or **Discard** to leave the ads as they wer
 After a bulk edit you can still change one ad:
 
 - Click the arrow at the start of a row to open its fields under it, or click **Expand all** to open every ad.
-- Click the pencil in the **Ad** column to open the ad in a dialog with its preview.
+- On an opened ad, click the expand button on a text column to grow it over the table. Drag the corner to resize the expanded column.
+- Click the pencil in the **Ad** column to open the ad in the **Edit ad** dialog with its preview. Pick the campaign and ad set in the grid. To fill the ad from a preset or from an existing ad, use **Copy settings from an ad or preset**. See [Presets and copied settings](/ad-networks/facebook/ads-uploader/presets-and-settings).
 
 <Frame>
   <img src="/images/facebook/launch-ads/expand-all.png" alt="The sheet with Expand all on, showing each ad's primary text, headline, call to action, landing page, Facebook Page, and status under its row" />
