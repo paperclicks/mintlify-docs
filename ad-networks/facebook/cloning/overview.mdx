@@ -4,7 +4,7 @@ description: "Clone Facebook campaigns, ad sets, and ads — individually or in 
 sidebarTitle: "Cloning"
 ---
 
-Cloning lets you duplicate Facebook campaigns, ad sets, and ads with full control over the destination and key settings. You can clone a single item or select dozens at once and clone them all in one operation — across ad accounts, across campaigns, or within the same campaign.
+Cloning lets you duplicate Facebook campaigns, ad sets, and ads with full control over the destination and key settings. You can clone a single item or select up to 100 at once and clone them all in one operation — across ad accounts, across campaigns, or within the same campaign.
 
 Cloning is available at all three levels: **Campaign**, **Ad Set**, and **Ad**.
 
@@ -35,6 +35,10 @@ Clone a set of ads into a different ad set to test a new destination URL, new ad
 <Frame>
   <img src="/images/facebook/cloning/bulk-cloning.png" alt="Bulk cloning — 10 ads selected, Clone button visible in the bulk action bar" />
 </Frame>
+
+### Bulk clone limits
+
+You can clone up to 100 campaigns, ad sets or ads at once, with up to 500 clones in total (the number selected times the number of clones). If you select more than 100, the form says so and **Clone** stays off until you clone them in smaller groups. If the total would go over 500, the form says so and **Clone** stays off until you lower the number of clones or select fewer items.
 
 ---
 
@@ -92,6 +96,14 @@ The sheet has three tabs, **Campaign**, **Ad sets** and **Ads**. Each one edits 
   <img src="/images/facebook/cloning/edit-and-clone-campaign.png" alt="Edit & Clone sheet on the Campaign tab with the Campaign name, Tags, Account & copies, Schedule, Budget and Rules cards" />
 </Frame>
 
+### Editing several items at once
+
+When you clone several campaigns, ad sets or ads, each field starts as **Keep as is**. Only the fields you set change. Everything else stays as it is on each item. Where the items differ, the field notes that each keeps its own unless you set it here.
+
+**Ad text**, **Custom audiences**, **Promoted products**, and EU advertiser (**Beneficiary**) settings are only in the form when you clone one item.
+
+**Clones in several ad accounts:** if the clones go to more than one ad account, **Facebook page**, **Instagram account**, **Pixel**, and **Pixel and conversion event** are set once for each ad account, because each account has its own list. To set one for all, pick a **Destination Account**. Leave **Destination Account** empty to clone each campaign into its own ad account.
+
 ### Campaign tab
 
 | Card | What it changes |
@@ -117,13 +129,13 @@ Changes on this tab apply to every ad set in the copy. The tab shows how many ad
 
 - **Ad set names**, **Tags** and **Status** set the name, tags and status of every copied ad set. **Status** can keep each ad set's own status.
 - The cards below them hold the ad set settings:
-  - **Conversions**: where the ad sets convert and what they optimize for. Click **Show More Options** to set **Attribution model** (`Standard` or `Incremental`) and **Conversion count** (`All conversions` or `First conversion`). **Incremental** is unavailable when an ad set or its campaign uses a bid cap. Switch the bid strategy to cost per result goal, highest volume, or min ROAS to use it. When the selected ad sets have different values, the field shows **Mixed** until you choose one.
+  - **Conversions**: where the ad sets convert and what they optimize for. Click **Show More Options** to set **Attribution model** (`Standard` or `Incremental`) and **Conversion count** (`All conversions` or `First conversion`). **Incremental** is unavailable when an ad set or its campaign uses a bid cap. Switch the bid strategy to cost per result goal, highest volume, or min ROAS to use it. When you clone one item and the selected ad sets have different values, the field shows **Mixed** until you choose one.
   - **Budget & Schedule**: the ad sets' budget, bidding, spending limits and hours.
-  - **Audience**: locations, demographics and custom audiences. A list of 20 or more ZIP codes shows as one row with its total, and is cloned with the ad set. A Meta location cluster appears as **Bulk locations saved in Facebook** and stays attached when you clone.
-  - **Beneficiary**: who the ads in the European Union benefit, and who pays for them.
+  - **Audience**: locations and demographics. When you clone one item, the card also includes custom audiences. A list of 20 or more ZIP codes shows as one row with its total, and is cloned with the ad set. A Meta location cluster appears as **Bulk locations saved in Facebook** and stays attached when you clone.
+  - **Beneficiary**: who the ads in the European Union benefit, and who pays for them. This card is in the form when you clone one item.
   - **Placements**, and **Devices and platforms**.
 
-Settings that all the ad sets share are filled in. Settings that differ between them are empty. Anything you change goes to every ad set.
+When you clone one campaign, ad set or ad, settings that all the ad sets share are filled in. Settings that differ between them are empty. Anything you change goes to every ad set. When you clone several items, each field starts as **Keep as is** instead.
 
 When you clone an ad set, you can change its budget from its own: set a new one, or increase or decrease it. When you clone several ad sets, one budget change applies to all of them, as long as each has its own budget of the same kind.
 
@@ -137,16 +149,16 @@ Changes on this tab apply to every ad in the copy.
 
 - **Ad names**, **Tags** and **Status** set the name, tags and status of every copied ad. **Status** can keep each ad's own.
 - **Identity** changes the Facebook Page and Instagram account. This matters when you clone to a new ad account after a restriction, where the original page may be restricted too.
-- **Ad text** changes the primary text, headline and description. Choose **Add to the ad's texts** to keep each ad's own texts and add yours, up to five of each, or **Replace the ad's texts** to use only the texts you type. With **Replace**, a field you leave empty keeps the ad's own text.
+- **Ad text** changes the primary text, headline and description. This card is in the form when you clone one item. Choose **Add to the ad's texts** to keep each ad's own texts and add yours, up to five of each, or **Replace the ad's texts** to use only the texts you type. With **Replace**, a field you leave empty keeps the ad's own text.
 - **Destination** changes the website URL, display link and call to action.
-- **Creative settings** shows and edits **Multi-advertiser** (`On` / `Off`), **AI disclosure** (`Disclose` / `Do not disclose`), and Meta's Advantage+ creative enhancements. Only settings you change are sent — where selected ads differ, the card shows **Mixed** (or names the differing enhancements) and each ad keeps its own setting unless you set one. Ads showing an existing post keep the post's settings.
+- **Creative settings** shows and edits **Multi-advertiser** (`On` / `Off`), **AI disclosure** (`Disclose` / `Do not disclose`), and Meta's Advantage+ creative enhancements. Only settings you change are sent — where selected ads differ, the card shows **Mixed** (or names the differing enhancements) and each ad keeps its own setting unless you set one. When you clone several items, those fields start as **Keep as is**. Ads showing an existing post keep the post's settings.
 - **Tracking** changes the pixel and the URL parameters.
 
 <Frame>
   <img src="/images/facebook/cloning/edit-and-clone-creative-settings.png" alt="Creative settings card on the Ads tab with Multi-advertiser, AI disclosure and the Advantage+ creative enhancements" />
 </Frame>
 
-As on the other tabs, settings that all the ads share are filled in, and a change goes to every ad. Where the ads differ, the card says so and each ad keeps its own value unless you set one. Cloned ads reuse the original images and videos, so nothing is re-uploaded.
+As on the other tabs, when you clone one item, settings that all the ads share are filled in, and a change goes to every ad. Where the ads differ, the card says so and each ad keeps its own value unless you set one. When you clone several items, each field starts as **Keep as is**. Cloned ads reuse the original images and videos, so nothing is re-uploaded.
 
 Click **Clone** at the bottom of the sheet when you're done. If something stops the clone, such as a required field that's empty, the sheet says why next to the **Clone** button.
 
@@ -176,7 +188,7 @@ The clone form reopens with:
 
 - **Only what failed:** only the failed campaigns, ad sets, or ads are selected, with the clone count set to how many failed.
 - **Your previous edits restored:** names, destination account, status, schedule, budget, rules, tags, edited settings, and destination or new ad set are already filled in.
-- **Why it failed:** a **Why it failed** notice at the top of the form lists the failure reasons so you can see what to fix before cloning again.
+- **Why it failed:** a **Why it failed** notice at the top of the form lists each failure reason once, the most common first, with the items it affected.
 
 If part of the clone was already created before it failed, the form notes that cloning again creates a new clone and leaves what was already created in place. If different sources failed different numbers of times, check the clone count before submitting. Clones started before this update have no saved form and reopen from the original instead.
 
