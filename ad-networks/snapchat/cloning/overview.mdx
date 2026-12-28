@@ -1,0 +1,190 @@
+---
+title: "Cloning Campaigns, Ad Squads & Ads"
+sidebarTitle: "Cloning"
+description: "Clone Snapchat campaigns, ad squads, and ads, one at a time or in bulk, and edit spend caps, dates, budget, bidding, locations, audience, placement, ad text, destination, and tracking in Edit & Clone before the clones are created."
+---
+
+Clone Snapchat campaigns, ad squads, and ads from the Campaign Manager. You can clone an item as it is, or use **Edit & Clone** to change its settings before the clones are created. Snapchat has three levels: **Campaign**, **Ad squads**, and **Ads**.
+
+---
+
+## When to use cloning
+
+- **Move a campaign to another Snapchat ad account.** Clone the campaign into the new account and pick that account's Snap Pixel, Snap App, audiences, and Public Profile in the same step.
+- **Test new bids, audiences, placements, ad text, or landing pages.** Clone a campaign, ad squad, or ad and change only what you want to test.
+- **Clone several campaigns, ad squads, or ads at once.** Select them together and make each change once for all of them.
+- **Clone ads on their own.** Clone them into the same ad squad, another existing ad squad, or a new ad squad.
+- **Clone ads Snapchat rejected in review.** Change the headline, call to action, or destination so the clone can go through a new review.
+
+---
+
+## Single vs. bulk cloning
+
+**Single clone**: hover over a campaign, ad squad, or ad in the Campaign Manager and click **Clone**. Choose **Clone** to clone it as it is, or **Edit & Clone** to adjust settings first. When you clone an ad, the dialog starts on its own ad squad.
+
+**Bulk clone**: check the boxes on several campaigns, ad squads, or ads in the Campaign Manager, then choose the clone action in the bulk action bar at the bottom of the screen. If you don't see it, click **⋯** in the bar. The **Edit & Clone** sheet opens with the campaigns, ad squads, or ads you selected.
+
+You can edit ad squads and ads for up to 20 campaigns at a time. Above that, their ad squads and ads are cloned as they are.
+
+---
+
+## Where the clones go
+
+| You clone | Where it can go |
+| --- | --- |
+| **Campaign** | The same Snapchat ad account or another Snapchat ad account. |
+| **Ad squad** | The same campaign or another campaign with the same objective in the same ad account. |
+| **Ad** | The same ad squad, another existing ad squad, or a new ad squad in a matching-objective campaign in the same ad account. |
+
+An ad squad or an ad stays in its own ad account. To clone an ad squad or an ad into another ad account, clone its campaign.
+
+When you clone an ad, **Destination & copies** lets you choose **Use existing ad squad** or **Create ad squad**. With **Create ad squad**, name the new ad squad and pick an ad squad under **Copy settings from**. The new ad squad starts with that ad squad's settings, like its audience, budget, and placements. Only the ads you clone go into it.
+
+Snap Pixels, Snap Apps, audiences, and Public Profiles belong to an ad account. When you clone a campaign into another ad account, pick ones from that account. An ad squad whose pixel, Snap App, or audiences aren't in the destination ad account is left out of the clone until you pick replacements from that account.
+
+---
+
+## Edit & Clone
+
+The sheet has three tabs: **Campaign**, **Ad squads**, and **Ads**. A change on a tab applies to each item of that level in the clone. When you clone an ad squad or an ad, the sheet shows only the levels you are cloning.
+
+Settings that the selected campaigns, ad squads, or ads share are filled in. Where they differ, each campaign, ad squad, or ad keeps its own value unless you set a new one. You only see the settings those items have. For example, **Snap Pixel** shows when an ad squad uses a pixel, and **Story cover headline** shows on Story ads.
+
+### Campaign tab
+
+| Field | What it changes |
+| --- | --- |
+| **Campaign name** | How the cloned campaigns are named. Type `@` to insert a token. |
+| **Tags** | The clones' tags in TheOptimizer. |
+| **Destination Account** | The Snapchat ad account the cloned campaigns go into. |
+| **Number of copies** | How many clones to create of each selected campaign. |
+| **Campaign Status** | Whether the cloned campaigns start **Active** or **Paused**. |
+| **Rules** | Which of the campaign's [rules](/automation/rules-guide) the clones get. Shown when the campaign has rules. |
+
+If the selected campaigns are in different ad accounts, pick a **Destination Account** before you clone.
+
+<Warning>
+Check **Campaign Status** before you clone. When you clone several campaigns, it starts as **Active**, so the clones start running as soon as they're created. Pick **Paused** to review them first.
+</Warning>
+
+#### Budget & spend caps
+
+- **Daily spend cap** and **Lifetime spend cap** limit what the campaign's ad squads spend together. Leave a cap empty for no cap.
+- A daily cap must be at least a quarter of the ad squads' daily budgets together.
+- **Adjust Budget** changes each ad squad's budget from its own amount.
+
+#### Campaign dates
+
+- **Start** and **End** set when the campaign may run. Ad squads only run between those dates.
+- A start that has passed starts the clone right away. Leave **End** empty for no end.
+- The end must be after the start.
+
+#### Schedule
+
+Turn on **Schedule** to set **Start** and **End** on the ad squads. Off, the clones keep the schedule their ad squads have. The same **Schedule** card is on the **Ad squads** tab.
+
+### Ad squads tab
+
+Changes on this tab apply to each ad squad in the clone.
+
+- **Ad squad name** or **Ad squad names**, **Tags**, and **Status** set the name, tags, and status of the cloned ad squads. Type `@` in the name to insert a token.
+
+#### Budget & schedule
+
+- **Budget type** is **Daily** or **Lifetime**. **Lifetime** needs an end date.
+- **Budget** is the amount each cloned ad squad spends.
+- If the selected ad squads mix daily and lifetime budgets, pick a **Budget type** too.
+- If the ad squads share their campaign's budget, the tab says so, and you change spend on the **Campaign** tab.
+- **Adjust budget** changes each cloned ad squad's budget from its own amount. Set the amount in **Budget** or in **Adjust budget**. The sheet takes one of those changes.
+- **Schedule** sets **Start** and **End** for the cloned ad squads.
+
+#### Bidding & optimization
+
+- **Optimization goal** lists the goals Snapchat accepts for the objective of the selected campaigns.
+- **Snap Pixel** or **Snap App** is the pixel or app the goal measures. Pick one from the destination ad account.
+- **Bid strategy** is **Auto-bid**, **Max bid**, or **Target cost**. The optimization goal decides which of those Snapchat accepts.
+- **Bid** is the amount for ad squads that don't use **Auto-bid**.
+
+#### Locations
+
+- **Countries** are the countries the cloned ad squads reach.
+- **Regions** limit a country to the regions you pick. A country with none picked is reached whole.
+- Cities, zip codes, metros, and excluded places stay as they are.
+- An ad squad in several countries needs exactly one language.
+
+#### Audience
+
+A setting left empty reaches everyone.
+
+- **Age**, **Gender**, **Languages**, and **Devices** set who the cloned ad squads reach.
+- **Interests** reach people by interest.
+- **Audiences** and **Excluded audiences** include or exclude Snapchat audiences. Pick audiences from the destination ad account.
+
+#### Placement
+
+Leave **Automatic placements** on, or pick **Choose placements** and the positions **Between friends' Stories** and **Between Publisher, Creator and Spotlight content**.
+
+### Ads tab
+
+Changes on this tab apply to each ad in the clone. Images and videos are cloned as they are.
+
+- **Ad name** or **Ad names**, **Tags**, and **Status** set the name, tags, and status of the cloned ads. Type `@` in the name to insert a token.
+
+#### Ad text
+
+- **Public Profile** is the profile the ad shows. Pick one from the destination ad account.
+- **Brand name** and **Headline** are the ad's text.
+- **Story cover headline** is the headline on a Story's tile in Discover.
+- **Call to action** is the ad's button.
+
+#### Destination
+
+- **Website URL** is the page a web ad opens. It must start with `https://`.
+- **App name**, **Deep link**, **App Store id**, and **Google Play package** are the app an app ad opens.
+
+#### Tracking
+
+- **Impression tracking URLs** and **Swipe up tracking URLs** are the addresses Snapchat calls. Enter one `https://` URL per line.
+
+Click **Clone** at the bottom of the sheet when you are done.
+
+---
+
+## Pre-send checks
+
+Before the clones are sent, the sheet stops the clone or shows a warning when:
+
+- **Rejected ads** were turned down in review and nothing on the **Ads** tab changes their text, button, or link. Snapchat won't take them again unchanged. Change the headline, call to action, or destination first. A tracking-only change leaves the creative as it was. When you clone into another ad account, the clone is a new ad with its own review.
+- **Lifetime budgets** are under Snapchat's minimum of 5 a day for the days the ad squad runs. Raise the budget or end it sooner. A lifetime budget also needs an end date.
+- **Ended campaigns** or **ended ad squads** have an end date that has already passed. Set a new end date, or remove it.
+- **Daily spend caps** are below a quarter of the ad squads' daily budgets together.
+- **Snap Pixels**, **Snap Apps**, or **audiences** are missing, or they aren't in the destination ad account. Pick ones from that account.
+- **Languages** are missing or more than one is set on an ad squad that reaches several countries. Pick exactly one language.
+
+---
+
+## Clone results
+
+A **Clone finished** notification tells you when the clone is done. Open it from the notification bell to see **Clone results**.
+
+The **Clone results** dialog lists what was created for each clone: the campaign, its ad squads, and its ads, each with the original it came from and its new Snapchat ID. Each created item has a grey outlined level badge with Snapchat's icon for that level.
+
+When you clone one campaign, ad squad, or ad, that source appears as a plain section in the dialog. Errors and warnings appear as plain sections too.
+
+When you bulk clone several campaigns, ad squads, or ads at once, each source appears as a collapsed card. The card header shows an outcome pill: **Done**, **Partly failed**, **Failed**, **Not cloned**, or **Running**. Sources with problems sort to the top so you can spot issues first. Click a card to expand its created items and any error details.
+
+While a clone is still running, you don't have to wait for it: click **Run in background** at the bottom of the dialog, or close it. The clone keeps going, and you're notified when it's done.
+
+You can open the results again later from the notification bell. If a level of the clone is empty, the results say why. A clone only counts as failed when nothing was created.
+
+### Retry a failed clone
+
+If a clone fails or partly fails, click **Retry** on the failed clone notification in the notification bell or at the bottom of the **Clone results** dialog. You can click **Retry** from any page in the app.
+
+The clone form reopens with:
+
+- **Only what failed:** only the failed campaigns, ad squads, or ads are selected, with the clone count set to how many failed.
+- **Your previous edits restored:** names, destination account, status, schedule, budget, rules, tags, edited settings, and destination or new ad squad are already filled in.
+- **Why it failed:** a **Why it failed** notice at the top of the form lists the failure reasons so you can see what to fix before cloning again.
+
+If part of the clone was already created before it failed, the form notes that cloning again creates a new clone and leaves what was already created in place. If different sources failed different numbers of times, check the clone count before submitting. Clones started before the Retry update have no saved form and reopen from the original instead.

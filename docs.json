@@ -171,7 +171,13 @@
                   {
                     "group": "Campaign Creator",
                     "pages": [
-                      "ad-networks/snapchat/campaign-uploader/campaign-creator"
+                      "ad-networks/snapchat/campaign-uploader/campaign-creator",
+                      {
+                        "group": "Cloning Campaigns, Ad Squads & Ads",
+                        "pages": [
+                          "ad-networks/snapchat/cloning/overview"
+                        ]
+                      }
                     ]
                   }
                 ]
