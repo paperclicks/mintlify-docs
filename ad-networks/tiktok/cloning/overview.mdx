@@ -20,13 +20,25 @@ Edit & Clone works with Manual, dynamic creative, Smart+, and Upgraded Smart+ ca
 
 ## Single vs. bulk cloning
 
-**Single clone**: hover over a campaign, ad group, or ad in the Campaign Manager and click **Clone** below its name. In the dialog, click **Clone** to copy the item as it is, or **Edit & Clone** to change its settings first.
+**Single clone**: hover over a campaign, ad group, or ad in the Campaign Manager and click **Clone** below its name. In the dialog, click **Clone** to clone the item as it is, or **Edit & Clone** to change its settings first. When you clone an ad, the dialog starts on its own ad group. To clone into another campaign, pick the campaign and an ad group in it; **Clone** stays off until you do.
 
-**Bulk clone**: check the boxes on several campaigns, ad groups, or ads, then choose the clone action in the bulk action bar at the bottom of the screen. If you don't see it, click **⋯** in the bar. The sheet opens with every item you selected.
+**Bulk clone**: check the boxes on several campaigns, ad groups, or ads, then choose the clone action in the bulk action bar at the bottom of the screen. If you don't see it, click **⋯** in the bar. The bulk form opens with every item you selected. Each field starts as **Keep as is**; only the fields you change are applied to the clones. If you select a single item, the clone dialog opens instead.
 
 <Frame>
   <img src="/images/tiktok/cloning/bulk-select-campaigns.png" alt="Three TikTok campaigns selected in the Campaign Manager, with Clone Campaign in the bulk action bar menu" />
 </Frame>
+
+### Bulk clone limits
+
+You can clone up to 100 campaigns, ad groups, or ads at once, with up to 500 clones in total (the number selected times the number of clones). If you select more than 100, the form says so and **Clone** stays off until you clone them in smaller groups. If the total would go over 500, the form says so and **Clone** stays off until you lower the number of clones or select fewer items.
+
+### Clones in several ad accounts
+
+When the clones go to more than one ad account, set the settings that belong to an ad account once per account: pixels, optimization events, audiences, identities, Instant Pages, and tracking pixels.
+
+<Note>
+From January 1, 2027, TikTok no longer allows creating or cloning non-Search Legacy Manual campaigns with a Sales, App Promotion, or Lead Generation objective, including new ad groups and ads under them. Create these as Smart+ campaigns instead.
+</Note>
 
 ---
 
@@ -53,6 +65,8 @@ An ad in a dynamic creative ad group can't be cloned on its own. Clone its ad gr
 The sheet has three tabs: **Campaign**, **Ad groups**, and **Ads**. A change on a tab applies to every item of that level in the copy. When you clone an ad group or an ad, the sheet shows only the levels you're cloning.
 
 You only see the settings your campaigns have. For example, a Smart+ campaign has no age or gender setting.
+
+When you clone one campaign, ad group, or ad, settings that the selected items share are filled in. Where they differ, each item keeps its own value unless you set a new one. When you clone several items, each field starts as **Keep as is**. Only the fields you change are applied.
 
 ### Campaign tab
 

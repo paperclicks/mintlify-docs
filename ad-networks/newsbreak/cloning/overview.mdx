@@ -19,13 +19,21 @@ Clone NewsBreak campaigns, ad sets, and ads from the Campaign Manager. You can c
 
 ## Single vs. bulk cloning
 
-**Single clone**: hover over a campaign, ad set, or ad in the Campaign Manager and click **Clone**. Choose **Clone** to clone it as it is, or **Edit & Clone** to adjust settings first. When you clone an ad, the dialog starts on its own ad set.
+**Single clone**: hover over a campaign, ad set, or ad in the Campaign Manager and click **Clone**. Choose **Clone** to clone it as it is, or **Edit & Clone** to adjust settings first. When you clone an ad, the dialog starts on its own ad set. To clone into another campaign, pick the campaign and an ad set in it; **Clone** stays off until you do.
 
-**Bulk clone**: check the boxes on several campaigns, ad sets, or ads in the Campaign Manager, then choose the clone action in the bulk action bar at the bottom of the screen. If you don't see it, click **⋯** in the bar. The **Edit & Clone** sheet opens with the campaigns, ad sets, or ads you selected.
+**Bulk clone**: check the boxes on several campaigns, ad sets, or ads, then choose the clone action in the bulk action bar at the bottom of the screen. If you don't see it, click **⋯** in the bar. The bulk form opens with every item you selected. Each field starts as **Keep as is**; only the fields you change are applied to the clones. If you select a single item, the clone dialog opens instead.
 
 <Frame>
   <img src="/images/newsbreak/cloning/bulk-select-campaigns.png" alt="Three NewsBreak campaigns selected in the Campaign Manager, with Clone Campaign in the bulk action bar menu" />
 </Frame>
+
+### Bulk clone limits
+
+You can clone up to 100 campaigns, ad sets, or ads at once, with up to 500 clones in total (the number selected times the number of clones). If you select more than 100, the form says so and **Clone** stays off until you clone them in smaller groups. If the total would go over 500, the form says so and **Clone** stays off until you lower the number of clones or select fewer items.
+
+### Clones in several ad accounts
+
+When the clones go to more than one ad account, set the conversion event once per account.
 
 ---
 
@@ -47,7 +55,7 @@ Conversion events belong to the destination ad account. When you clone into anot
 
 The sheet has three tabs: **Campaign**, **Ad sets**, and **Ads**. A change on a tab applies to each item of that level in the clone. When you clone an ad set or an ad, the sheet shows only the levels you are cloning.
 
-Settings that the selected campaigns, ad sets, or ads share are filled in. Where they differ, each campaign, ad set, or ad keeps its own value unless you set a new one.
+When you clone one campaign, ad set, or ad, settings that the selected items share are filled in. Where they differ, each campaign, ad set, or ad keeps its own value unless you set a new one. When you clone several items, each field starts as **Keep as is**. Only the fields you change are applied.
 
 ### Campaign tab
 
